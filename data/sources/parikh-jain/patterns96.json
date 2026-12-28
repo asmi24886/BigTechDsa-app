@@ -1,0 +1,738 @@
+{
+  "Sliding Window": {
+    "Sliding Window": [
+      {
+        "name": "Longest Substring Without Repeating Characters",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "3",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+      },
+      {
+        "name": "Minimum Window Substring",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "76",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/"
+      },
+      {
+        "name": "Longest Repeating Character Replacement",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "424",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+      },
+      {
+        "name": "Permutation in String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "567",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutation-in-string/"
+      },
+      {
+        "name": "Fruit Into Baskets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "904",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/"
+      },
+      {
+        "name": "Max Consecutive Ones III",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1004",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/"
+      }
+    ]
+  },
+  "Two Pointers": {
+    "Two Pointers": [
+      {
+        "name": "Container With Most Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "11",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/container-with-most-water/"
+      },
+      {
+        "name": "3Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "15",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/3sum/"
+      },
+      {
+        "name": "Trapping Rain Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "42",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/"
+      },
+      {
+        "name": "Valid Palindrome",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "125",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-palindrome/"
+      },
+      {
+        "name": "Two Sum II - Input Array Is Sorted",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "167",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+      },
+      {
+        "name": "Boats to Save People",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "881",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/"
+      }
+    ]
+  },
+  "Binary Search": {
+    "Binary Search": [
+      {
+        "name": "Search in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "33",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Find First and Last Position of Element in Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "34",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"
+      },
+      {
+        "name": "Find Minimum in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "153",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Binary Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "704",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-search/"
+      },
+      {
+        "name": "Koko Eating Bananas",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "875",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/"
+      },
+      {
+        "name": "Capacity To Ship Packages Within D Days",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1011",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/"
+      }
+    ]
+  },
+  "Hashing + Prefix Sum": {
+    "Hashing + Prefix Sum": [
+      {
+        "name": "Two Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum/"
+      },
+      {
+        "name": "Group Anagrams",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "49",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/group-anagrams/"
+      },
+      {
+        "name": "Longest Consecutive Sequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "128",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/"
+      },
+      {
+        "name": "Subarray Sum Equals K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "560",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/"
+      },
+      {
+        "name": "Contiguous Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "525",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/contiguous-array/"
+      },
+      {
+        "name": "Subarray Sums Divisible by K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "974",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sums-divisible-by-k/"
+      }
+    ]
+  },
+  "Monotonic Stack": {
+    "Monotonic Stack": [
+      {
+        "name": "Largest Rectangle in Histogram",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "84",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+      },
+      {
+        "name": "Next Greater Element I",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "496",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/"
+      },
+      {
+        "name": "Next Greater Element II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "503",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/"
+      },
+      {
+        "name": "Daily Temperatures",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "739",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/daily-temperatures/"
+      },
+      {
+        "name": "Online Stock Span",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "901",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/online-stock-span/"
+      },
+      {
+        "name": "Sum of Subarray Minimums",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "907",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-minimums/"
+      }
+    ]
+  },
+  "Heap / Top K": {
+    "Heap / Top K": [
+      {
+        "name": "Kth Largest Element in an Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "215",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+      },
+      {
+        "name": "Find Median from Data Stream",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "295",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/"
+      },
+      {
+        "name": "Top K Frequent Elements",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "347",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/"
+      },
+      {
+        "name": "Kth Smallest Element in a Sorted Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "378",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/"
+      },
+      {
+        "name": "Task Scheduler",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "621",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/task-scheduler/"
+      },
+      {
+        "name": "Kth Largest Element in a Stream",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "703",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+      }
+    ]
+  },
+  "Intervals": {
+    "Intervals": [
+      {
+        "name": "Merge Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "56",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-intervals/"
+      },
+      {
+        "name": "Insert Interval",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "57",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/insert-interval/"
+      },
+      {
+        "name": "Non-overlapping Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "435",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/"
+      },
+      {
+        "name": "Minimum Number of Arrows to Burst Balloons",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "452",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/"
+      },
+      {
+        "name": "Interval List Intersections",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "986",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/interval-list-intersections/"
+      },
+      {
+        "name": "Remove Covered Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1288",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-covered-intervals/"
+      }
+    ]
+  },
+  "BFS": {
+    "BFS": [
+      {
+        "name": "Binary Tree Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "102",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+      },
+      {
+        "name": "Word Ladder",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "127",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-ladder/"
+      },
+      {
+        "name": "Binary Tree Right Side View",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "199",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-right-side-view/"
+      },
+      {
+        "name": "Rotting Oranges",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "994",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotting-oranges/"
+      },
+      {
+        "name": "Shortest Path in Binary Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1091",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-path-in-binary-matrix/"
+      },
+      {
+        "name": "Open the Lock",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "752",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/open-the-lock/"
+      }
+    ]
+  },
+  "DFS / Backtracking": {
+    "DFS / Backtracking": [
+      {
+        "name": "Combination Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "39",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum/"
+      },
+      {
+        "name": "Combination Sum II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "40",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/"
+      },
+      {
+        "name": "Permutations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "46",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutations/"
+      },
+      {
+        "name": "Subsets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "78",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets/"
+      },
+      {
+        "name": "Word Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "79",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search/"
+      },
+      {
+        "name": "Palindrome Partitioning",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "131",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/"
+      }
+    ]
+  },
+  "Trees": {
+    "Trees": [
+      {
+        "name": "Validate Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "98",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/"
+      },
+      {
+        "name": "Maximum Depth of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "104",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+      },
+      {
+        "name": "Binary Tree Maximum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "124",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+      },
+      {
+        "name": "Kth Smallest Element in a BST",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "230",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+      },
+      {
+        "name": "Lowest Common Ancestor of a Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "236",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+      },
+      {
+        "name": "Diameter of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "543",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/"
+      }
+    ]
+  },
+  "Linked List": {
+    "Linked List": [
+      {
+        "name": "Remove Nth Node From End of List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "19",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+      },
+      {
+        "name": "Merge Two Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "21",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/"
+      },
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "23",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/"
+      },
+      {
+        "name": "Linked List Cycle",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "141",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/"
+      },
+      {
+        "name": "Reorder List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "143",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reorder-list/"
+      },
+      {
+        "name": "Reverse Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "206",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/"
+      }
+    ]
+  },
+  "Union Find": {
+    "Union Find": [
+      {
+        "name": "Number of Provinces",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "547",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-provinces/"
+      },
+      {
+        "name": "Redundant Connection",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "684",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/redundant-connection/"
+      },
+      {
+        "name": "Accounts Merge",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "721",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/accounts-merge/"
+      },
+      {
+        "name": "Most Stones Removed with Same Row or Column",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "947",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/"
+      },
+      {
+        "name": "Satisfiability of Equality Equations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "990",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/satisfiability-of-equality-equations/"
+      },
+      {
+        "name": "Number of Operations to Make Network Connected",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1319",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/"
+      }
+    ]
+  },
+  "Topological Sort": {
+    "Topological Sort": [
+      {
+        "name": "Course Schedule",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "207",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule/"
+      },
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "210",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/"
+      },
+      {
+        "name": "Minimum Height Trees",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "310",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-height-trees/"
+      },
+      {
+        "name": "Find Eventual Safe States",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "802",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/"
+      },
+      {
+        "name": "Parallel Courses",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1136",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/parallel-courses/"
+      },
+      {
+        "name": "Sort Items by Groups Respecting Dependencies",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1203",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/"
+      }
+    ]
+  },
+  "Trie": {
+    "Trie": [
+      {
+        "name": "Implement Trie (Prefix Tree)",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "208",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+      },
+      {
+        "name": "Design Add and Search Words Data Structure",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "211",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/design-add-and-search-words-data-structure/"
+      },
+      {
+        "name": "Word Search II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "212",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search-ii/"
+      },
+      {
+        "name": "Replace Words",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "648",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/replace-words/"
+      },
+      {
+        "name": "Map Sum Pairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "677",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/map-sum-pairs/"
+      },
+      {
+        "name": "Search Suggestions System",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1268",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-suggestions-system/"
+      }
+    ]
+  },
+  "Greedy": {
+    "Greedy": [
+      {
+        "name": "Jump Game II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "45",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game-ii/"
+      },
+      {
+        "name": "Jump Game",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "55",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game/"
+      },
+      {
+        "name": "Gas Station",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "134",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/gas-station/"
+      },
+      {
+        "name": "Queue Reconstruction by Height",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "406",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/queue-reconstruction-by-height/"
+      },
+      {
+        "name": "Partition Labels",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "763",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/partition-labels/"
+      },
+      {
+        "name": "Two City Scheduling",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "1029",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-city-scheduling/"
+      }
+    ]
+  },
+  "Dynamic Programming": {
+    "Dynamic Programming": [
+      {
+        "name": "Climbing Stairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "70",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/climbing-stairs/"
+      },
+      {
+        "name": "House Robber",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "198",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber/"
+      },
+      {
+        "name": "House Robber II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "213",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber-ii/"
+      },
+      {
+        "name": "Longest Increasing Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "300",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/"
+      },
+      {
+        "name": "Coin Change",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "322",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/coin-change/"
+      },
+      {
+        "name": "Min Cost Climbing Stairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "leetcodeId": "746",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/"
+      }
+    ]
+  }
+}

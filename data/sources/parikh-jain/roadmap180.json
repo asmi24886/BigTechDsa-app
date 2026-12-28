@@ -1,0 +1,1382 @@
+{
+  "Sliding Window": {
+    "Sliding Window": [
+      {
+        "name": "Longest Substring Without Repeating Characters",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "3",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+      },
+      {
+        "name": "Minimum Window Substring",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "76",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/"
+      },
+      {
+        "name": "Minimum Size Subarray Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "209",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/"
+      },
+      {
+        "name": "Longest Repeating Character Replacement",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "424",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+      },
+      {
+        "name": "Permutation in String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "567",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutation-in-string/"
+      },
+      {
+        "name": "Fruit Into Baskets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "904",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/"
+      }
+    ]
+  },
+  "Two Pointers": {
+    "Two Pointers": [
+      {
+        "name": "Container With Most Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "11",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/container-with-most-water/"
+      },
+      {
+        "name": "3Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "15",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/3sum/"
+      },
+      {
+        "name": "3Sum Closest",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "16",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/3sum-closest/"
+      },
+      {
+        "name": "4Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "18",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/4sum/"
+      },
+      {
+        "name": "Trapping Rain Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "42",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/"
+      },
+      {
+        "name": "Two Sum II - Input Array Is Sorted",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "167",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+      }
+    ]
+  },
+  "Fast/Slow Pointers (Linked List)": {
+    "Fast/Slow Pointers (Linked List)": [
+      {
+        "name": "Linked List Cycle",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "141",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/"
+      },
+      {
+        "name": "Linked List Cycle II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "142",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/linked-list-cycle-ii/"
+      },
+      {
+        "name": "Remove Nth Node From End of List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "19",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+      },
+      {
+        "name": "Middle of the Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "876",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/"
+      },
+      {
+        "name": "Intersection of Two Linked Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "160",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/"
+      },
+      {
+        "name": "Palindrome Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "234",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/"
+      }
+    ]
+  },
+  "Binary Search on Sorted Data": {
+    "Binary Search on Sorted Data": [
+      {
+        "name": "Search in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "33",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Find First and Last Position of Element in Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "34",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"
+      },
+      {
+        "name": "Search Insert Position",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "35",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-insert-position/"
+      },
+      {
+        "name": "Find Minimum in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "153",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Find Peak Element",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "162",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-peak-element/"
+      },
+      {
+        "name": "Binary Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "704",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-search/"
+      }
+    ]
+  },
+  "Binary Search on Answer": {
+    "Binary Search on Answer": [
+      {
+        "name": "Koko Eating Bananas",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "875",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/"
+      },
+      {
+        "name": "Capacity To Ship Packages Within D Days",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1011",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/"
+      },
+      {
+        "name": "Split Array Largest Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "410",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/split-array-largest-sum/"
+      },
+      {
+        "name": "Minimize Max Distance to Gas Station",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "774",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimize-max-distance-to-gas-station/"
+      },
+      {
+        "name": "Find the Smallest Divisor Given a Threshold",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1283",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/"
+      },
+      {
+        "name": "Minimum Number of Days to Make m Bouquets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1482",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/"
+      }
+    ]
+  },
+  "Hashing / Frequency Maps": {
+    "Hashing / Frequency Maps": [
+      {
+        "name": "Two Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum/"
+      },
+      {
+        "name": "Group Anagrams",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "49",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/group-anagrams/"
+      },
+      {
+        "name": "Longest Consecutive Sequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "128",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/"
+      },
+      {
+        "name": "Contains Duplicate",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "217",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/contains-duplicate/"
+      },
+      {
+        "name": "Valid Anagram",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "242",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-anagram/"
+      },
+      {
+        "name": "Top K Frequent Elements",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "347",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/"
+      }
+    ]
+  },
+  "Prefix Sum / Running Sum": {
+    "Prefix Sum / Running Sum": [
+      {
+        "name": "Range Sum Query - Immutable",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "303",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/"
+      },
+      {
+        "name": "Subarray Sum Equals K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "560",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/"
+      },
+      {
+        "name": "Find Pivot Index",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "724",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-pivot-index/"
+      },
+      {
+        "name": "Binary Subarrays With Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "930",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/"
+      },
+      {
+        "name": "Subarray Sums Divisible by K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "974",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sums-divisible-by-k/"
+      },
+      {
+        "name": "Continuous Subarray Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "523",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/continuous-subarray-sum/"
+      }
+    ]
+  },
+  "Difference Array / Range Updates": {
+    "Difference Array / Range Updates": [
+      {
+        "name": "Range Addition",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "370",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/range-addition/"
+      },
+      {
+        "name": "Car Pooling",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1094",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/car-pooling/"
+      },
+      {
+        "name": "Corporate Flight Bookings",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1109",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/corporate-flight-bookings/"
+      },
+      {
+        "name": "Check if All the Integers in a Range Are Covered",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1893",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/check-if-all-the-integers-in-a-range-are-covered/"
+      },
+      {
+        "name": "Describe the Painting",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1943",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/describe-the-painting/"
+      },
+      {
+        "name": "Shifting Letters II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "2381",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shifting-letters-ii/"
+      }
+    ]
+  },
+  "Monotonic Stack": {
+    "Monotonic Stack": [
+      {
+        "name": "Daily Temperatures",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "739",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/daily-temperatures/"
+      },
+      {
+        "name": "Next Greater Element I",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "496",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/"
+      },
+      {
+        "name": "Next Greater Element II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "503",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/"
+      },
+      {
+        "name": "Largest Rectangle in Histogram",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "84",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+      },
+      {
+        "name": "Maximal Rectangle",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "85",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/"
+      },
+      {
+        "name": "Online Stock Span",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "901",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/online-stock-span/"
+      }
+    ]
+  },
+  "Monotonic Queue / Deque": {
+    "Monotonic Queue / Deque": [
+      {
+        "name": "Sliding Window Maximum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "239",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/"
+      },
+      {
+        "name": "Shortest Subarray with Sum at Least K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "862",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/"
+      },
+      {
+        "name": "Constrained Subsequence Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1425",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/constrained-subsequence-sum/"
+      },
+      {
+        "name": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1438",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/"
+      },
+      {
+        "name": "Max Value of Equation",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1499",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/max-value-of-equation/"
+      },
+      {
+        "name": "Jump Game VI",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1696",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game-vi/"
+      }
+    ]
+  },
+  "Heap / Top K": {
+    "Heap / Top K": [
+      {
+        "name": "Kth Largest Element in an Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "215",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+      },
+      {
+        "name": "Top K Frequent Elements",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "347",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/"
+      },
+      {
+        "name": "Top K Frequent Words",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "692",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/top-k-frequent-words/"
+      },
+      {
+        "name": "Kth Largest Element in a Stream",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "703",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+      },
+      {
+        "name": "K Closest Points to Origin",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "973",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/"
+      },
+      {
+        "name": "Last Stone Weight",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1046",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/last-stone-weight/"
+      }
+    ]
+  },
+  "Intervals": {
+    "Intervals": [
+      {
+        "name": "Merge Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "56",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-intervals/"
+      },
+      {
+        "name": "Insert Interval",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "57",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/insert-interval/"
+      },
+      {
+        "name": "Meeting Rooms",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "252",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/meeting-rooms/"
+      },
+      {
+        "name": "Meeting Rooms II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "253",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/meeting-rooms-ii/"
+      },
+      {
+        "name": "Non-overlapping Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "435",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/"
+      },
+      {
+        "name": "Minimum Number of Arrows to Burst Balloons",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "452",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/"
+      }
+    ]
+  },
+  "Greedy Scheduling / Sorting": {
+    "Greedy Scheduling / Sorting": [
+      {
+        "name": "Jump Game II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "45",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game-ii/"
+      },
+      {
+        "name": "Jump Game",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "55",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game/"
+      },
+      {
+        "name": "Queue Reconstruction by Height",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "406",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/queue-reconstruction-by-height/"
+      },
+      {
+        "name": "Task Scheduler",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "621",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/task-scheduler/"
+      },
+      {
+        "name": "Partition Labels",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "763",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/partition-labels/"
+      },
+      {
+        "name": "Gas Station",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "134",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/gas-station/"
+      }
+    ]
+  },
+  "Linked List Manipulation": {
+    "Linked List Manipulation": [
+      {
+        "name": "Merge Two Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "21",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/"
+      },
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "23",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/"
+      },
+      {
+        "name": "Swap Nodes in Pairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "24",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/swap-nodes-in-pairs/"
+      },
+      {
+        "name": "Reverse Nodes in k-Group",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "25",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/"
+      },
+      {
+        "name": "Reverse Linked List II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "92",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-linked-list-ii/"
+      },
+      {
+        "name": "Copy List with Random Pointer",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "138",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+      }
+    ]
+  },
+  "Tree DFS": {
+    "Tree DFS": [
+      {
+        "name": "Maximum Depth of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "104",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+      },
+      {
+        "name": "Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "112",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-sum/"
+      },
+      {
+        "name": "Path Sum II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "113",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-sum-ii/"
+      },
+      {
+        "name": "Diameter of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "543",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/"
+      },
+      {
+        "name": "Binary Tree Maximum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "124",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+      },
+      {
+        "name": "Invert Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "226",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/invert-binary-tree/"
+      }
+    ]
+  },
+  "Tree BFS / Level Order": {
+    "Tree BFS / Level Order": [
+      {
+        "name": "Binary Tree Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "102",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+      },
+      {
+        "name": "Binary Tree Zigzag Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "103",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+      },
+      {
+        "name": "Binary Tree Right Side View",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "199",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-right-side-view/"
+      },
+      {
+        "name": "Find Largest Value in Each Tree Row",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "515",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-largest-value-in-each-tree-row/"
+      },
+      {
+        "name": "Average of Levels in Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "637",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/average-of-levels-in-binary-tree/"
+      },
+      {
+        "name": "Populating Next Right Pointers in Each Node",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "116",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/"
+      }
+    ]
+  },
+  "BST Problems": {
+    "BST Problems": [
+      {
+        "name": "Validate Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "98",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/"
+      },
+      {
+        "name": "Recover Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "99",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/recover-binary-search-tree/"
+      },
+      {
+        "name": "Kth Smallest Element in a BST",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "230",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+      },
+      {
+        "name": "Lowest Common Ancestor of a Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "235",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+      },
+      {
+        "name": "Delete Node in a BST",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "450",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-bst/"
+      },
+      {
+        "name": "Search in a Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "700",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-in-a-binary-search-tree/"
+      }
+    ]
+  },
+  "Backtracking Basics": {
+    "Backtracking Basics": [
+      {
+        "name": "Permutations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "46",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutations/"
+      },
+      {
+        "name": "Permutations II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "47",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutations-ii/"
+      },
+      {
+        "name": "Combinations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "77",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combinations/"
+      },
+      {
+        "name": "Subsets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "78",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets/"
+      },
+      {
+        "name": "Subsets II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "90",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets-ii/"
+      },
+      {
+        "name": "Combination Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "39",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum/"
+      }
+    ]
+  },
+  "Backtracking with Constraints": {
+    "Backtracking with Constraints": [
+      {
+        "name": "Combination Sum II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "40",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/"
+      },
+      {
+        "name": "Letter Combinations of a Phone Number",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "17",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+      },
+      {
+        "name": "Word Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "79",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search/"
+      },
+      {
+        "name": "Palindrome Partitioning",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "131",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/"
+      },
+      {
+        "name": "N-Queens",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "51",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/n-queens/"
+      },
+      {
+        "name": "N-Queens II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "52",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/n-queens-ii/"
+      }
+    ]
+  },
+  "Graph BFS / DFS": {
+    "Graph BFS / DFS": [
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "200",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-islands/"
+      },
+      {
+        "name": "Max Area of Island",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "695",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/max-area-of-island/"
+      },
+      {
+        "name": "Flood Fill",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "733",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/flood-fill/"
+      },
+      {
+        "name": "Rotting Oranges",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "994",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotting-oranges/"
+      },
+      {
+        "name": "Shortest Path in Binary Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1091",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-path-in-binary-matrix/"
+      },
+      {
+        "name": "Number of Closed Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1254",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-closed-islands/"
+      }
+    ]
+  },
+  "Topological Sort / DAG": {
+    "Topological Sort / DAG": [
+      {
+        "name": "Course Schedule",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "207",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule/"
+      },
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "210",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/"
+      },
+      {
+        "name": "Find Eventual Safe States",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "802",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/"
+      },
+      {
+        "name": "Course Schedule IV",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1462",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-iv/"
+      },
+      {
+        "name": "Sort Items by Groups Respecting Dependencies",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1203",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/"
+      },
+      {
+        "name": "Find All Possible Recipes from Given Supplies",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "2115",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/"
+      }
+    ]
+  },
+  "Union Find / DSU": {
+    "Union Find / DSU": [
+      {
+        "name": "Number of Provinces",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "547",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-provinces/"
+      },
+      {
+        "name": "Redundant Connection",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "684",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/redundant-connection/"
+      },
+      {
+        "name": "Number of Operations to Make Network Connected",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1319",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/"
+      },
+      {
+        "name": "Remove Max Number of Edges to Keep Graph Fully Traversable",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1579",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/"
+      },
+      {
+        "name": "Satisfiability of Equality Equations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "990",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/satisfiability-of-equality-equations/"
+      },
+      {
+        "name": "Smallest String With Swaps",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1202",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/"
+      }
+    ]
+  },
+  "Shortest Path": {
+    "Shortest Path": [
+      {
+        "name": "Network Delay Time",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "743",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/network-delay-time/"
+      },
+      {
+        "name": "Cheapest Flights Within K Stops",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "787",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+      },
+      {
+        "name": "Path with Maximum Probability",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1514",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-with-maximum-probability/"
+      },
+      {
+        "name": "Path With Minimum Effort",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1631",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/"
+      },
+      {
+        "name": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1334",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/"
+      },
+      {
+        "name": "Number of Ways to Arrive at Destination",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1976",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/"
+      }
+    ]
+  },
+  "MST / Graph Greedy": {
+    "MST / Graph Greedy": [
+      {
+        "name": "Min Cost to Connect All Points",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1584",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/min-cost-to-connect-all-points/"
+      },
+      {
+        "name": "Connecting Cities With Minimum Cost",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1135",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/connecting-cities-with-minimum-cost/"
+      },
+      {
+        "name": "Optimize Water Distribution in a Village",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1168",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/optimize-water-distribution-in-a-village/"
+      },
+      {
+        "name": "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1489",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/"
+      },
+      {
+        "name": "Swim in Rising Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "778",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/swim-in-rising-water/"
+      },
+      {
+        "name": "Path With Maximum Minimum Value",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1102",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-with-maximum-minimum-value/"
+      }
+    ]
+  },
+  "Trie": {
+    "Trie": [
+      {
+        "name": "Implement Trie (Prefix Tree)",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "208",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+      },
+      {
+        "name": "Design Add and Search Words Data Structure",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "211",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/design-add-and-search-words-data-structure/"
+      },
+      {
+        "name": "Word Search II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "212",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search-ii/"
+      },
+      {
+        "name": "Replace Words",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "648",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/replace-words/"
+      },
+      {
+        "name": "Map Sum Pairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "677",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/map-sum-pairs/"
+      },
+      {
+        "name": "Search Suggestions System",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1268",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-suggestions-system/"
+      }
+    ]
+  },
+  "Bit Manipulation": {
+    "Bit Manipulation": [
+      {
+        "name": "Single Number",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "136",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/single-number/"
+      },
+      {
+        "name": "Single Number II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "137",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/single-number-ii/"
+      },
+      {
+        "name": "Number of 1 Bits",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "191",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/"
+      },
+      {
+        "name": "Counting Bits",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "338",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/counting-bits/"
+      },
+      {
+        "name": "Missing Number",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "268",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/missing-number/"
+      },
+      {
+        "name": "Reverse Bits",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "190",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-bits/"
+      }
+    ]
+  },
+  "1D DP Basics": {
+    "1D DP Basics": [
+      {
+        "name": "Climbing Stairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "70",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/climbing-stairs/"
+      },
+      {
+        "name": "House Robber",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "198",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber/"
+      },
+      {
+        "name": "House Robber II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "213",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber-ii/"
+      },
+      {
+        "name": "Coin Change",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "322",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/coin-change/"
+      },
+      {
+        "name": "Perfect Squares",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "279",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/perfect-squares/"
+      },
+      {
+        "name": "Longest Increasing Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "300",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/"
+      }
+    ]
+  },
+  "Knapsack / Subset DP": {
+    "Knapsack / Subset DP": [
+      {
+        "name": "Partition Equal Subset Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "416",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/"
+      },
+      {
+        "name": "Target Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "494",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/target-sum/"
+      },
+      {
+        "name": "Coin Change II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "518",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/coin-change-ii/"
+      },
+      {
+        "name": "Ones and Zeroes",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "474",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/ones-and-zeroes/"
+      },
+      {
+        "name": "Last Stone Weight II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1049",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/last-stone-weight-ii/"
+      },
+      {
+        "name": "Profitable Schemes",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "879",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/profitable-schemes/"
+      }
+    ]
+  },
+  "Grid DP": {
+    "Grid DP": [
+      {
+        "name": "Unique Paths",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "62",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/unique-paths/"
+      },
+      {
+        "name": "Unique Paths II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "63",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/"
+      },
+      {
+        "name": "Minimum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "64",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/"
+      },
+      {
+        "name": "Maximal Square",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "221",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximal-square/"
+      },
+      {
+        "name": "Minimum Falling Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "931",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-falling-path-sum/"
+      },
+      {
+        "name": "Triangle",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "120",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/triangle/"
+      }
+    ]
+  },
+  "String DP / Sequence DP": {
+    "String DP / Sequence DP": [
+      {
+        "name": "Longest Common Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1143",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/"
+      },
+      {
+        "name": "Edit Distance",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "72",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/edit-distance/"
+      },
+      {
+        "name": "Distinct Subsequences",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "115",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/distinct-subsequences/"
+      },
+      {
+        "name": "Delete Operation for Two Strings",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "583",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/delete-operation-for-two-strings/"
+      },
+      {
+        "name": "Interleaving String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "97",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/interleaving-string/"
+      },
+      {
+        "name": "Minimum Insertion Steps to Make a String Palindrome",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "leetcodeId": "1312",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/"
+      }
+    ]
+  }
+}

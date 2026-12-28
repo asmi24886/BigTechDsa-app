@@ -1,0 +1,178 @@
+[
+  {
+    "key": "neetcode",
+    "label": "NeetCode",
+    "color": "#f59e0b",
+    "lists": [
+      {
+        "name": "NeetCode",
+        "badge": "NC",
+        "url": "https://neetcode.io/practice/practice/allNC",
+        "file": "neetcode.json"
+      }
+    ]
+  },
+  {
+    "key": "thita",
+    "label": "Thita",
+    "color": "#10b981",
+    "lists": [
+      {
+        "name": "Thita",
+        "badge": "TH",
+        "url": "https://thita.ai/dsa-patterns-sheet",
+        "file": "thita.json"
+      }
+    ]
+  },
+  {
+    "key": "algomaster",
+    "label": "AlgoMaster",
+    "color": "#3b82f6",
+    "lists": [
+      {
+        "name": "AlgoMaster",
+        "badge": "AM",
+        "url": "https://algomaster.io/practice/dsa-patterns",
+        "file": "algomaster.json"
+      }
+    ]
+  },
+  {
+    "key": "algoexpert",
+    "label": "AlgoExpert",
+    "color": "#ef4444",
+    "lists": [
+      {
+        "name": "AlgoExpert",
+        "badge": "AE",
+        "url": "https://www.algoexpert.io/questions",
+        "file": "algoexpert.json"
+      }
+    ]
+  },
+  {
+    "key": "educative",
+    "label": "Educative",
+    "color": "#ec4899",
+    "lists": [
+      {
+        "name": "Educative",
+        "badge": "ED",
+        "url": "https://www.educative.io/courses/grokking-coding-interview",
+        "file": "educative-coding-interview.json"
+      },
+      {
+        "name": "Educative DP",
+        "badge": "EDP",
+        "url": "https://www.educative.io/courses/grokking-dynamic-programming-interview",
+        "file": "educative-dynamic-programming.json"
+      }
+    ]
+  },
+  {
+    "key": "striver",
+    "label": "TUF (Striver)",
+    "color": "#8b5cf6",
+    "lists": [
+      {
+        "name": "Striver",
+        "badge": "TU",
+        "url": "https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z",
+        "file": "striver.json"
+      }
+    ]
+  },
+  {
+    "key": "layrs",
+    "label": "Layrs",
+    "color": "#eab308",
+    "lists": [
+      {
+        "name": "Layrs",
+        "badge": "L",
+        "url": "https://layrs.ai",
+        "file": "layrs.json"
+      }
+    ]
+  },
+  {
+    "key": "parikhjain",
+    "label": "Parikh Jain",
+    "color": "#06b6d4",
+    "lists": [
+      {
+        "name": "Parikh Jain: OA roadmap (30 patterns)",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7504072472653180928-leNh",
+        "file": "parikh-jain/roadmap180.json"
+      },
+      {
+        "name": "Parikh Jain: Zero to Hired curriculum",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "file": "parikh-jain/curriculum180.json"
+      },
+      {
+        "name": "Parikh Jain: 30-day revision",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_trust-me-revising-dsa-for-your-interviews-activity-7507651430355365888--zEv",
+        "file": "parikh-jain/revision30day.json"
+      },
+      {
+        "name": "Parikh Jain: OA roadmap (120)",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-preparation-roadmap-from-zero-to-oa-activity-7519640257978335232-aGko",
+        "file": "parikh-jain/roadmap120.json"
+      },
+      {
+        "name": "Parikh Jain: 16 patterns",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_let-me-save-you-50-hours-of-jumping-between-activity-7445353693698289664-C4ml",
+        "file": "parikh-jain/patterns96.json"
+      },
+      {
+        "name": "Parikh Jain: 12-week plan",
+        "badge": "PJ",
+        "url": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "file": "parikh-jain/week12.json"
+      },
+      {
+        "name": "Parikh Jain: Patterns by difficulty",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "file": "parikh-jain/difficulty84.json"
+      },
+      {
+        "name": "Parikh Jain: Trees, graphs & DP groups",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "file": "parikh-jain/treegraph90.json"
+      },
+      {
+        "name": "Parikh Jain: Greedy, backtracking & trees",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "file": "parikh-jain/greedy70.json"
+      },
+      {
+        "name": "Parikh Jain: Pattern triggers",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "file": "parikh-jain/triggers60.json"
+      },
+      {
+        "name": "Parikh Jain: Self-test",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "file": "parikh-jain/selftest65.json"
+      },
+      {
+        "name": "Parikh Jain: Advanced techniques",
+        "badge": "PJ",
+        "url": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "file": "parikh-jain/techniques24.json"
+      }
+    ]
+  }
+]

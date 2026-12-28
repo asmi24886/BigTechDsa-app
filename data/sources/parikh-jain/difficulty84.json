@@ -1,0 +1,674 @@
+{
+  "Two Pointers": {
+    "Two Pointers": [
+      {
+        "name": "Two Sum II - Input Array Is Sorted",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "167",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+      },
+      {
+        "name": "Remove Duplicates from Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "26",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+      },
+      {
+        "name": "3Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "15",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/3sum/"
+      },
+      {
+        "name": "Trapping Rain Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "42",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/"
+      }
+    ]
+  },
+  "Binary Search": {
+    "Binary Search": [
+      {
+        "name": "Binary Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "704",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-search/"
+      },
+      {
+        "name": "Search in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "33",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Search a 2D Matrix II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "240",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix-ii/"
+      },
+      {
+        "name": "Split Array Largest Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "410",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/split-array-largest-sum/"
+      }
+    ]
+  },
+  "Heap / Top K": {
+    "Heap / Top K": [
+      {
+        "name": "Kth Largest Element in an Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "215",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+      },
+      {
+        "name": "Top K Frequent Elements",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "347",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/"
+      },
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "23",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/"
+      },
+      {
+        "name": "Find Median from Data Stream",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "295",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/"
+      }
+    ]
+  },
+  "Tree DFS": {
+    "Tree DFS": [
+      {
+        "name": "Maximum Depth of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "104",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+      },
+      {
+        "name": "Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "112",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-sum/"
+      },
+      {
+        "name": "Binary Tree Maximum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "124",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+      },
+      {
+        "name": "Serialize and Deserialize Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "297",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+      }
+    ]
+  },
+  "Tree BFS / Level Order": {
+    "Tree BFS / Level Order": [
+      {
+        "name": "Binary Tree Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "102",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+      },
+      {
+        "name": "Binary Tree Zigzag Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "103",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+      },
+      {
+        "name": "Binary Tree Right Side View",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "199",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-right-side-view/"
+      },
+      {
+        "name": "Word Ladder",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "127",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-ladder/"
+      }
+    ]
+  },
+  "Backtracking": {
+    "Backtracking": [
+      {
+        "name": "Subsets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "78",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets/"
+      },
+      {
+        "name": "Permutations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "46",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutations/"
+      },
+      {
+        "name": "Combination Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "39",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum/"
+      },
+      {
+        "name": "N-Queens",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "51",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/n-queens/"
+      }
+    ]
+  },
+  "1D DP": {
+    "1D DP": [
+      {
+        "name": "Climbing Stairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "70",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/climbing-stairs/"
+      },
+      {
+        "name": "House Robber",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "198",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber/"
+      },
+      {
+        "name": "Word Break",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "139",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-break/"
+      },
+      {
+        "name": "Longest Increasing Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "300",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/"
+      }
+    ]
+  },
+  "Knapsack DP": {
+    "Knapsack DP": [
+      {
+        "name": "Partition Equal Subset Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "416",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/"
+      },
+      {
+        "name": "Coin Change",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "322",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/coin-change/"
+      },
+      {
+        "name": "Target Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "494",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/target-sum/"
+      },
+      {
+        "name": "Ones and Zeroes",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "474",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/ones-and-zeroes/"
+      }
+    ]
+  },
+  "Grid DP": {
+    "Grid DP": [
+      {
+        "name": "Unique Paths",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "62",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/unique-paths/"
+      },
+      {
+        "name": "Minimum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "64",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/"
+      },
+      {
+        "name": "Maximal Square",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "221",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximal-square/"
+      },
+      {
+        "name": "Dungeon Game",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "174",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/dungeon-game/"
+      }
+    ]
+  },
+  "Monotonic Stack": {
+    "Monotonic Stack": [
+      {
+        "name": "Next Greater Element I",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "496",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/"
+      },
+      {
+        "name": "Daily Temperatures",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "739",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/daily-temperatures/"
+      },
+      {
+        "name": "Largest Rectangle in Histogram",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "84",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+      },
+      {
+        "name": "Maximal Rectangle",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "85",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/"
+      }
+    ]
+  },
+  "Hashing": {
+    "Hashing": [
+      {
+        "name": "Two Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "1",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum/"
+      },
+      {
+        "name": "Group Anagrams",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "49",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/group-anagrams/"
+      },
+      {
+        "name": "Longest Consecutive Sequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "128",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/"
+      },
+      {
+        "name": "Longest Substring with At Most K Distinct Characters",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "340",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/"
+      }
+    ]
+  },
+  "Linked List": {
+    "Linked List": [
+      {
+        "name": "Reverse Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "206",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/"
+      },
+      {
+        "name": "Reverse Linked List II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "92",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-linked-list-ii/"
+      },
+      {
+        "name": "Reverse Nodes in k-Group",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "25",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/"
+      },
+      {
+        "name": "Copy List with Random Pointer",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "138",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+      }
+    ]
+  },
+  "Fast/Slow Pointers": {
+    "Fast/Slow Pointers": [
+      {
+        "name": "Middle of the Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "876",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/"
+      },
+      {
+        "name": "Linked List Cycle",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "141",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/"
+      },
+      {
+        "name": "Linked List Cycle II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "142",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/linked-list-cycle-ii/"
+      },
+      {
+        "name": "Find the Duplicate Number",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "287",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/"
+      }
+    ]
+  },
+  "Intervals": {
+    "Intervals": [
+      {
+        "name": "Meeting Rooms",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "252",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/meeting-rooms/"
+      },
+      {
+        "name": "Merge Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "56",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-intervals/"
+      },
+      {
+        "name": "Meeting Rooms II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "253",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/meeting-rooms-ii/"
+      },
+      {
+        "name": "Insert Interval",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "57",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/insert-interval/"
+      }
+    ]
+  },
+  "Graph BFS / DFS": {
+    "Graph BFS / DFS": [
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "200",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-islands/"
+      },
+      {
+        "name": "Max Area of Island",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "695",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/max-area-of-island/"
+      },
+      {
+        "name": "Word Ladder",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "127",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-ladder/"
+      },
+      {
+        "name": "Bus Routes",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "815",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/bus-routes/"
+      }
+    ]
+  },
+  "Topological Sort": {
+    "Topological Sort": [
+      {
+        "name": "Course Schedule",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "207",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule/"
+      },
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "210",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/"
+      },
+      {
+        "name": "Alien Dictionary",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "269",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/alien-dictionary/"
+      },
+      {
+        "name": "Parallel Courses",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "1136",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/parallel-courses/"
+      }
+    ]
+  },
+  "Union Find": {
+    "Union Find": [
+      {
+        "name": "Number of Provinces",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "547",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-provinces/"
+      },
+      {
+        "name": "Redundant Connection",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "684",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/redundant-connection/"
+      },
+      {
+        "name": "Accounts Merge",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "721",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/accounts-merge/"
+      },
+      {
+        "name": "Number of Operations to Make Network Connected",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "1319",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/"
+      }
+    ]
+  },
+  "Trie": {
+    "Trie": [
+      {
+        "name": "Implement Trie (Prefix Tree)",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "208",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+      },
+      {
+        "name": "Design Add and Search Words Data Structure",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "211",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/design-add-and-search-words-data-structure/"
+      },
+      {
+        "name": "Word Search II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "212",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search-ii/"
+      },
+      {
+        "name": "Stream of Characters",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "1032",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/stream-of-characters/"
+      }
+    ]
+  },
+  "Greedy": {
+    "Greedy": [
+      {
+        "name": "Jump Game",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "55",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game/"
+      },
+      {
+        "name": "Jump Game II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "45",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game-ii/"
+      },
+      {
+        "name": "Gas Station",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "134",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/gas-station/"
+      },
+      {
+        "name": "Task Scheduler",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "621",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/task-scheduler/"
+      }
+    ]
+  },
+  "String DP": {
+    "String DP": [
+      {
+        "name": "Longest Palindromic Substring",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "5",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/"
+      },
+      {
+        "name": "Longest Common Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "1143",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/"
+      },
+      {
+        "name": "Edit Distance",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "72",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/edit-distance/"
+      },
+      {
+        "name": "Regular Expression Matching",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "10",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/regular-expression-matching/"
+      }
+    ]
+  },
+  "Prefix Sum": {
+    "Prefix Sum": [
+      {
+        "name": "Running Sum of 1d Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "1480",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/"
+      },
+      {
+        "name": "Subarray Sum Equals K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "560",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/"
+      },
+      {
+        "name": "Contiguous Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "525",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/contiguous-array/"
+      },
+      {
+        "name": "Subarray Sums Divisible by K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_dsa-patterns-by-difficulty-cheatsheet-easy-activity-7472896104192208897-iZ05",
+        "leetcodeId": "974",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sums-divisible-by-k/"
+      }
+    ]
+  }
+}

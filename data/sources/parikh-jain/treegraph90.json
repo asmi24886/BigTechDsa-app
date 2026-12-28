@@ -1,0 +1,629 @@
+{
+  "Tree Traversal Patterns (DFS & BFS)": {
+    "Tree BFS - Level Order Traversal": [
+      {
+        "name": "Binary Tree Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "102",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+      },
+      {
+        "name": "Binary Tree Zigzag Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "103",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+      },
+      {
+        "name": "Binary Tree Right Side View",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "199",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-right-side-view/"
+      }
+    ],
+    "Tree DFS - Recursive Preorder Traversal": [
+      {
+        "name": "Same Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "100",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/same-tree/"
+      },
+      {
+        "name": "Construct Binary Tree from Preorder and Inorder Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "105",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
+      },
+      {
+        "name": "Flatten Binary Tree to Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "114",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/"
+      }
+    ],
+    "Tree DFS - Recursive Inorder Traversal": [
+      {
+        "name": "Binary Tree Inorder Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "94",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/"
+      },
+      {
+        "name": "Validate Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "98",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/"
+      },
+      {
+        "name": "Kth Smallest Element in a BST",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "230",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+      }
+    ],
+    "Tree DFS - Recursive Postorder Traversal": [
+      {
+        "name": "Maximum Depth of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "104",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+      },
+      {
+        "name": "Binary Tree Maximum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "124",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+      },
+      {
+        "name": "Diameter of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "543",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/"
+      }
+    ],
+    "Tree - Lowest Common Ancestor (LCA)": [
+      {
+        "name": "Lowest Common Ancestor of a BST",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "235",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+      },
+      {
+        "name": "Lowest Common Ancestor of a Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "236",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+      },
+      {
+        "name": "Lowest Common Ancestor of Deepest Leaves",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1123",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-deepest-leaves/"
+      }
+    ],
+    "Tree - Serialization and Deserialization": [
+      {
+        "name": "Serialize and Deserialize Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "297",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+      },
+      {
+        "name": "Subtree of Another Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "572",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subtree-of-another-tree/"
+      },
+      {
+        "name": "Find Duplicate Subtrees",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "652",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-duplicate-subtrees/"
+      }
+    ]
+  },
+  "Graph Traversal Patterns (DFS & BFS)": {
+    "Graph DFS - Connected Components / Island Counting": [
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "200",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-islands/"
+      },
+      {
+        "name": "Max Area of Island",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "695",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/max-area-of-island/"
+      },
+      {
+        "name": "Number of Closed Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1254",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-closed-islands/"
+      }
+    ],
+    "Graph BFS - Connected Components / Island Counting": [
+      {
+        "name": "01 Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "542",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/01-matrix/"
+      },
+      {
+        "name": "Rotting Oranges",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "994",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotting-oranges/"
+      },
+      {
+        "name": "Shortest Path in Binary Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1091",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-path-in-binary-matrix/"
+      }
+    ],
+    "Graph DFS - Cycle Detection (Directed Graph)": [
+      {
+        "name": "Course Schedule",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "207",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule/"
+      },
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "210",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/"
+      },
+      {
+        "name": "Find Eventual Safe States",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "802",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/"
+      }
+    ],
+    "Graph BFS - Topological Sort (Kahn's Algorithm)": [
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "210",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/"
+      },
+      {
+        "name": "Alien Dictionary",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "269",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/alien-dictionary/"
+      },
+      {
+        "name": "Parallel Courses",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1136",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/parallel-courses/"
+      }
+    ],
+    "Graph - Deep Copy / Cloning": [
+      {
+        "name": "Clone Graph",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "133",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/clone-graph/"
+      },
+      {
+        "name": "Copy List with Random Pointer",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "138",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+      },
+      {
+        "name": "Clone N-ary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1490",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/clone-n-ary-tree/"
+      }
+    ],
+    "Graph - Shortest Path (Dijkstra's Algorithm)": [
+      {
+        "name": "Network Delay Time",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "743",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/network-delay-time/"
+      },
+      {
+        "name": "Path With Minimum Effort",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1631",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/"
+      },
+      {
+        "name": "Find the Safest Path in a Grid",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "2812",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-the-safest-path-in-a-grid/"
+      }
+    ],
+    "Graph - Shortest Path (Bellman-Ford / BFS+K)": [
+      {
+        "name": "Cheapest Flights Within K Stops",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "787",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+      },
+      {
+        "name": "Shortest Path with Alternating Colors",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1129",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-path-with-alternating-colors/"
+      },
+      {
+        "name": "Number of Ways to Arrive at Destination",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1976",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/"
+      }
+    ],
+    "Graph - Union-Find (Disjoint Set Union - DSU)": [
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "200",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-islands/"
+      },
+      {
+        "name": "Redundant Connection",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "684",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/redundant-connection/"
+      },
+      {
+        "name": "Accounts Merge",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "721",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/accounts-merge/"
+      }
+    ],
+    "Strongly Connected Components (Kosaraju / Tarjan)": [
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "210",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/"
+      },
+      {
+        "name": "Critical Connections in a Network",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1192",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/critical-connections-in-a-network/"
+      },
+      {
+        "name": "Maximum Employees to Be Invited to a Meeting",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "2127",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting/"
+      }
+    ],
+    "Bridges & Articulation Points (Tarjan low-link)": [
+      {
+        "name": "Critical Connections in a Network",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1192",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/critical-connections-in-a-network/"
+      },
+      {
+        "name": "Longest Cycle in a Graph",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "2360",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-cycle-in-a-graph/"
+      },
+      {
+        "name": "Palindrome Partitioning",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "131",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/"
+      }
+    ],
+    "Minimum Spanning Tree (Kruskal / Prim / DSU + heap)": [
+      {
+        "name": "Connecting Cities With Minimum Cost",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1135",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/connecting-cities-with-minimum-cost/"
+      },
+      {
+        "name": "Min Cost to Connect All Points",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1584",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/min-cost-to-connect-all-points/"
+      },
+      {
+        "name": "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1489",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/"
+      }
+    ],
+    "Bidirectional BFS (BFS optimization for known source & target)": [
+      {
+        "name": "Word Ladder",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "127",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-ladder/"
+      },
+      {
+        "name": "Word Ladder II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "126",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-ladder-ii/"
+      },
+      {
+        "name": "Bus Routes",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "815",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/bus-routes/"
+      }
+    ]
+  },
+  "Dynamic Programming (DP) Patterns": {
+    "DP - 1D Array (Fibonacci Style)": [
+      {
+        "name": "Climbing Stairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "70",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/climbing-stairs/"
+      },
+      {
+        "name": "House Robber",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "198",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber/"
+      },
+      {
+        "name": "Fibonacci Number",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "509",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/fibonacci-number/"
+      }
+    ],
+    "DP - 1D Array (Kadane's Algorithm for Max/Min Subarray)": [
+      {
+        "name": "Maximum Subarray",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "53",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-subarray/"
+      },
+      {
+        "name": "Maximum Sum Circular Subarray",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "918",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-sum-circular-subarray/"
+      },
+      {
+        "name": "Maximum Product Subarray",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "152",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/"
+      }
+    ],
+    "DP - 1D Array (Coin Change / Unbounded Knapsack Style)": [
+      {
+        "name": "Coin Change",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "322",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/coin-change/"
+      },
+      {
+        "name": "Coin Change II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "518",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/coin-change-ii/"
+      },
+      {
+        "name": "Combination Sum IV",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "377",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum-iv/"
+      }
+    ],
+    "DP - 1D Array (0/1 Knapsack Subset Sum Style)": [
+      {
+        "name": "Partition Equal Subset Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "416",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/"
+      },
+      {
+        "name": "Target Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "494",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/target-sum/"
+      },
+      {
+        "name": "Last Stone Weight II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1049",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/last-stone-weight-ii/"
+      }
+    ],
+    "DP - 1D Array (Word Break Style)": [
+      {
+        "name": "Word Break",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "139",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-break/"
+      },
+      {
+        "name": "Word Break II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "140",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-break-ii/"
+      },
+      {
+        "name": "Palindrome Partitioning",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "131",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/"
+      }
+    ],
+    "DP - 2D Array (Longest Common Subsequence - LCS)": [
+      {
+        "name": "Longest Common Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1143",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/"
+      },
+      {
+        "name": "Minimum Insertion Steps to Make a String Palindrome",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1312",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/"
+      },
+      {
+        "name": "Shortest Common Supersequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "1092",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-common-supersequence/"
+      }
+    ],
+    "DP - 2D Array (Edit Distance / Levenshtein Distance)": [
+      {
+        "name": "Edit Distance",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "72",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/edit-distance/"
+      },
+      {
+        "name": "Delete Operation for Two Strings",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "583",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/delete-operation-for-two-strings/"
+      },
+      {
+        "name": "Minimum ASCII Delete Sum for Two Strings",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "712",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/"
+      }
+    ],
+    "DP - 2D Array (Unique Paths on Grid)": [
+      {
+        "name": "Unique Paths",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "62",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/unique-paths/"
+      },
+      {
+        "name": "Minimum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "64",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/"
+      },
+      {
+        "name": "Minimum Falling Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "931",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-falling-path-sum/"
+      }
+    ],
+    "DP - Interval DP": [
+      {
+        "name": "Burst Balloons",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "312",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/burst-balloons/"
+      },
+      {
+        "name": "Remove Boxes",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "546",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-boxes/"
+      },
+      {
+        "name": "Palindrome Partitioning II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-these-30-groups-of-90-tree-graph-activity-7391685865791467521-m9Gk",
+        "leetcodeId": "132",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning-ii/"
+      }
+    ]
+  }
+}

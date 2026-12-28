@@ -1,0 +1,1144 @@
+{
+  "Arrays & Hashing": [
+    {
+      "name": "Array Basics (One Pass)",
+      "signal": "Scan once while keeping a running value such as a maximum or a counter."
+    },
+    {
+      "name": "Consecutive Runs",
+      "signal": "Track the current streak and reset it when the rule breaks."
+    },
+    {
+      "name": "Rotate, Shift & Rearrange",
+      "signal": "Move elements to computed positions, often with reversal or index arithmetic."
+    },
+    {
+      "name": "Simulation (Follow the Rules)",
+      "signal": "No hidden trick: model the state and apply each step carefully."
+    },
+    {
+      "name": "Matrix: Rotate, Transpose & Shift",
+      "signal": "Map each cell to its new row and column, often in place."
+    },
+    {
+      "name": "Matrix: Spiral & Diagonal Traversal",
+      "signal": "Visit cells in an unusual order using boundaries or the row + column index."
+    },
+    {
+      "name": "Matrix: Row & Column Tracking",
+      "signal": "Keep a count, maximum or set for every row and column."
+    },
+    {
+      "name": "Matrix: Neighbours & Small Windows",
+      "signal": "Inspect the cells around each position or a small fixed square."
+    },
+    {
+      "name": "Matrix: Movement Simulation",
+      "signal": "Follow a robot, ball or piece through a grid step by step."
+    },
+    {
+      "name": "Matrix: Bounding Rectangles",
+      "signal": "Find the smallest rectangle that covers the marked cells."
+    },
+    {
+      "name": "Prefix Sum: Range Queries",
+      "signal": "Precompute totals so any range can be answered in constant time."
+    },
+    {
+      "name": "Prefix Sum: Left vs Right Split",
+      "signal": "Compare the total on the left of each index with the total on the right."
+    },
+    {
+      "name": "Prefix & Suffix Arrays (Best From Each Side)",
+      "signal": "Precompute the best value or run length from both directions, then combine them."
+    },
+    {
+      "name": "Prefix Sum + Hash Map (Subarray Sum)",
+      "signal": "Look up an earlier prefix whose difference or remainder matches the target."
+    },
+    {
+      "name": "Prefix Sum + Hash Map (Remainders)",
+      "signal": "Two prefixes with matching remainders enclose a subarray with the required remainder."
+    },
+    {
+      "name": "Prefix Parity Mask + Hash Map",
+      "signal": "Store odd/even counts as bits and match prefixes with equal or nearly equal masks."
+    },
+    {
+      "name": "Difference Array (Range Updates)",
+      "signal": "Mark where a change starts and ends, then take a running sum."
+    },
+    {
+      "name": "Frequency Counting: Letters & Words",
+      "signal": "Compare letter or word counts between strings."
+    },
+    {
+      "name": "Letter Supply (Can It Be Built?)",
+      "signal": "Check whether the available letters are enough to form a word or palindrome."
+    },
+    {
+      "name": "Frequency Counting: Numbers",
+      "signal": "Count how often each value appears, then test the counts."
+    },
+    {
+      "name": "Majority Element (Boyer-Moore Voting)",
+      "signal": "Find a value that appears more than n/2 or n/3 times using constant space."
+    },
+    {
+      "name": "Group by a Signature (Anagrams)",
+      "signal": "Turn each item into a key so that equivalent items land in the same bucket."
+    },
+    {
+      "name": "Mapping & Substitution",
+      "signal": "Map characters or values to others and check that the mapping is consistent."
+    },
+    {
+      "name": "Complement & Pair Counting (Two Sum Style)",
+      "signal": "For each element, look up how many earlier elements complete the pair."
+    },
+    {
+      "name": "Set Membership & Uniqueness",
+      "signal": "Use a set to test whether something exists or has been seen before."
+    },
+    {
+      "name": "Compare Collections (Set Intersection & Difference)",
+      "signal": "Find what two or more collections share, or what only one of them has."
+    },
+    {
+      "name": "Store Positions (Value to Indices)",
+      "signal": "Remember where each value occurs, often just the first and last index."
+    },
+    {
+      "name": "Log & Record Aggregation",
+      "signal": "Group records by user or item, then rank or summarise them."
+    },
+    {
+      "name": "Contribution Technique",
+      "signal": "Count how much each element adds to the final answer instead of listing every subarray."
+    },
+    {
+      "name": "Substring Enumeration & Divide and Conquer",
+      "signal": "Fix a start or a splitting character and explore every valid substring."
+    },
+    {
+      "name": "Cyclic Sort / Index as Hash",
+      "signal": "Values lie in 1..n, so each value has a correct index."
+    },
+    {
+      "name": "Sorting Algorithms",
+      "signal": "Implement the classic sorts and know their trade-offs."
+    },
+    {
+      "name": "Merge Sort Counting (Inversions)",
+      "signal": "Count cross pairs while merging two sorted halves."
+    },
+    {
+      "name": "Sort & Compare Neighbours",
+      "signal": "After sorting, the closest or widest pair is always adjacent."
+    },
+    {
+      "name": "Custom Sort Order",
+      "signal": "Define a comparator or rank, then sort by it."
+    },
+    {
+      "name": "Counting & Bucket Sort",
+      "signal": "Values have a small range, so count them or place them in buckets."
+    },
+    {
+      "name": "String Matching (KMP / Z-Function)",
+      "signal": "Reuse prefix information so a mismatch never restarts from the beginning."
+    },
+    {
+      "name": "Rolling Hash & Fixed-Length Codes",
+      "signal": "Hash each window of a string so windows can be compared quickly."
+    },
+    {
+      "name": "Digit-by-Digit Arithmetic",
+      "signal": "Add or multiply numbers stored as strings or arrays while handling the carry."
+    },
+    {
+      "name": "Number & Text Conversion",
+      "signal": "Convert between numbers and another written form, handling edge cases."
+    },
+    {
+      "name": "String Parsing & Formatting",
+      "signal": "Build or read text according to exact layout rules."
+    }
+  ],
+  "Two Pointers": [
+    {
+      "name": "Converging: Pair Sum on Sorted Data",
+      "signal": "Start at both ends and move the pointer that brings the sum closer to the target."
+    },
+    {
+      "name": "3Sum / K-Sum",
+      "signal": "Fix one or more elements, then run two pointers on the rest and skip duplicates."
+    },
+    {
+      "name": "Converging: Greedy Choice at Both Ends",
+      "signal": "Discard the worse end because it can never lead to a better answer."
+    },
+    {
+      "name": "Converging: Build Sorted Output",
+      "signal": "The largest values are at the ends, so fill the result from the outside in."
+    },
+    {
+      "name": "Palindrome Check (Move Inward)",
+      "signal": "Compare the two ends and move toward the middle."
+    },
+    {
+      "name": "Expand Around the Center",
+      "signal": "Treat every index as a middle and grow outward."
+    },
+    {
+      "name": "In-Place String Reversal",
+      "signal": "Swap from both ends, sometimes for each word or section."
+    },
+    {
+      "name": "Next Permutation Pattern",
+      "signal": "Find the first drop from the right, swap, then reverse the suffix."
+    },
+    {
+      "name": "Read / Write Pointers (In-Place Filter)",
+      "signal": "One pointer reads every element and the other marks where to write."
+    },
+    {
+      "name": "Partitioning (Dutch National Flag)",
+      "signal": "Split elements into regions by value while scanning once."
+    },
+    {
+      "name": "Merge Two Sorted Sequences",
+      "signal": "Advance the pointer that points to the smaller value."
+    },
+    {
+      "name": "Two-String Matching (Subsequence)",
+      "signal": "Walk two strings together and advance when characters match."
+    },
+    {
+      "name": "Fast & Slow on Numbers and Arrays",
+      "signal": "Treat values as links and detect a cycle with two speeds."
+    }
+  ],
+  "Sliding Window": [
+    {
+      "name": "Fixed-Size Window",
+      "signal": "The window length is given; add the new element and remove the old one."
+    },
+    {
+      "name": "Fixed-Size Window + Frequency Map",
+      "signal": "Keep letter or value counts for a window of known length."
+    },
+    {
+      "name": "Group Together / Circular Window",
+      "signal": "The final arrangement is a window, so count what must change inside it."
+    },
+    {
+      "name": "Longest Window: Distinct Characters",
+      "signal": "Grow the window and shrink it when a repeat or too many distinct values appear."
+    },
+    {
+      "name": "Longest Window: Limited Changes",
+      "signal": "The window may contain at most K bad elements or a limited cost."
+    },
+    {
+      "name": "Sort, Then Slide",
+      "signal": "Sort first so that a valid group becomes a continuous window."
+    },
+    {
+      "name": "Shortest Valid Window",
+      "signal": "Grow until the window is valid, then shrink it as far as possible."
+    },
+    {
+      "name": "Count Valid Windows",
+      "signal": "Each right end adds as many subarrays as there are valid left ends."
+    },
+    {
+      "name": "Exactly K = At Most K - At Most K-1",
+      "signal": "Counting exactly K is hard directly, so subtract two easier counts."
+    },
+    {
+      "name": "Monotonic Queue (Window Max / Min)",
+      "signal": "Keep only useful candidates in a deque so the best is always at the front."
+    },
+    {
+      "name": "Ordered Set / Two Heaps in a Window",
+      "signal": "The window needs its median, neighbours or ranked elements."
+    }
+  ],
+  "Stack & Queue": [
+    {
+      "name": "Build a Stack or Queue",
+      "signal": "Implement one structure using arrays, linked lists or the other structure."
+    },
+    {
+      "name": "Stack with Extra Operations (Min Stack)",
+      "signal": "Store extra information beside each entry so special queries stay fast."
+    },
+    {
+      "name": "Valid Parentheses",
+      "signal": "Push open brackets and match them, or just track the balance."
+    },
+    {
+      "name": "Adjacent Removal (String Reduction)",
+      "signal": "The newest character can cancel the one before it, possibly in a chain."
+    },
+    {
+      "name": "Collisions & Fleets",
+      "signal": "Items moving toward each other are resolved against the top of the stack."
+    },
+    {
+      "name": "Nested Structure Decoding",
+      "signal": "Save the outer state when entering a level and restore it on exit."
+    },
+    {
+      "name": "Expression Evaluation (Calculator)",
+      "signal": "Use stacks for numbers and operators and respect precedence."
+    },
+    {
+      "name": "Infix / Prefix / Postfix Conversion",
+      "signal": "Convert between notations using an operator stack."
+    },
+    {
+      "name": "Monotonic Stack: Next Greater / Smaller",
+      "signal": "Pop while the new element answers the question for the items on the stack."
+    },
+    {
+      "name": "Monotonic Stack: Subarray Min / Max Totals",
+      "signal": "Find how far each element stays the minimum or maximum, then sum its contribution."
+    },
+    {
+      "name": "Monotonic Stack: Largest Rectangle",
+      "signal": "Find the nearest smaller bar on each side."
+    },
+    {
+      "name": "Monotonic Stack: Smallest / Largest Sequence",
+      "signal": "Pop a worse earlier choice while you can still afford to remove it."
+    },
+    {
+      "name": "Monotonic Stack: Pair & Order Pattern",
+      "signal": "Keep candidate starts or middle values that a later element can pair with."
+    },
+    {
+      "name": "Stack & Queue Simulation",
+      "signal": "Replay the pushes, pops or arrivals exactly as described."
+    }
+  ],
+  "Binary Search": [
+    {
+      "name": "Classic Search & Lower / Upper Bound",
+      "signal": "Find a value or the first position where a condition becomes true."
+    },
+    {
+      "name": "Search a Numeric Formula",
+      "signal": "The answer is a number and a formula tells you whether it is too large."
+    },
+    {
+      "name": "Missing or Single Element by Index",
+      "signal": "Compare the value with its index to decide which half is damaged."
+    },
+    {
+      "name": "Rotated Sorted Array",
+      "signal": "At least one half is always sorted; decide which half can hold the answer."
+    },
+    {
+      "name": "Peak Finding",
+      "signal": "Move toward the higher neighbour."
+    },
+    {
+      "name": "Sorted Matrix Search",
+      "signal": "Use sorted rows and columns to discard a row, a column or half the matrix."
+    },
+    {
+      "name": "On Answer: Minimise the Maximum / Capacity",
+      "signal": "Guess a limit and greedily check whether it is enough."
+    },
+    {
+      "name": "On Answer: Maximise the Minimum / Amount",
+      "signal": "Guess a value and check whether everyone can still get at least that much."
+    },
+    {
+      "name": "On Answer: Earliest Time / Speed",
+      "signal": "More time always helps, so search for the first time that works."
+    },
+    {
+      "name": "Kth Smallest by Counting",
+      "signal": "Guess a value and count how many items are at or below it."
+    },
+    {
+      "name": "Partition Two Sorted Arrays",
+      "signal": "Split both arrays so the left side holds exactly half or K elements."
+    },
+    {
+      "name": "Sort / Prefix, Then Search per Query",
+      "signal": "Prepare sorted data or prefix sums once and answer each query by search."
+    }
+  ],
+  "Linked List": [
+    {
+      "name": "Basics: Traverse, Insert & Delete",
+      "signal": "Move through nodes and rewire one link at a time."
+    },
+    {
+      "name": "Fast & Slow Pointers (Cycle & Middle)",
+      "signal": "Two speeds find a cycle or the middle in one pass."
+    },
+    {
+      "name": "Fixed Gap (Nth From the End)",
+      "signal": "Keep two pointers N nodes apart, or align two lists by length."
+    },
+    {
+      "name": "In-Place Reversal",
+      "signal": "Reverse links for the whole list, a range or a group."
+    },
+    {
+      "name": "Reverse the Second Half",
+      "signal": "Find the middle, reverse the rest and walk both halves together."
+    },
+    {
+      "name": "Remove Nodes (Dummy Head)",
+      "signal": "A dummy node makes deleting the head the same as any other node."
+    },
+    {
+      "name": "Merge & Sort Lists",
+      "signal": "Splice nodes in sorted order, with merge sort for a full sort."
+    },
+    {
+      "name": "Split & Regroup Nodes",
+      "signal": "Send nodes to separate chains, then join the chains."
+    },
+    {
+      "name": "Numbers as Linked Lists",
+      "signal": "Add digit by digit while passing a carry."
+    },
+    {
+      "name": "Doubly Linked & Multilevel Lists",
+      "signal": "Keep both next and previous links correct."
+    },
+    {
+      "name": "Deep Copy with Extra Pointers",
+      "signal": "Clone nodes while mapping each original to its copy."
+    }
+  ],
+  "Trees": [
+    {
+      "name": "Basics & Traversal Orders",
+      "signal": "Preorder, inorder and postorder, both recursive and iterative."
+    },
+    {
+      "name": "Level Order (BFS by Level)",
+      "signal": "Process one full level at a time and summarise it."
+    },
+    {
+      "name": "Tree Views & Vertical Order",
+      "signal": "Group nodes by column or keep the first or last node of each level."
+    },
+    {
+      "name": "Connect & Rewire Nodes",
+      "signal": "Change pointers to link neighbours, flatten or flip the tree."
+    },
+    {
+      "name": "Compare & Transform Trees",
+      "signal": "Recurse on two trees or two sides at the same time."
+    },
+    {
+      "name": "Height, Depth & Balance",
+      "signal": "Each node returns its height or size to its parent."
+    },
+    {
+      "name": "Root-to-Node Paths (Pass State Down)",
+      "signal": "Carry the path sum, maximum or string down the recursion."
+    },
+    {
+      "name": "Diameter & Best Path Through a Node",
+      "signal": "Combine the best left and right branches at each node."
+    },
+    {
+      "name": "Subtree Results (Postorder)",
+      "signal": "Solve both children first, then combine sums, counts or decisions."
+    },
+    {
+      "name": "Prune Nodes (Postorder)",
+      "signal": "Handle the children first, then decide whether the current node stays."
+    },
+    {
+      "name": "Lowest Common Ancestor",
+      "signal": "Find where the paths to two nodes meet."
+    },
+    {
+      "name": "Binary Lifting",
+      "signal": "Precompute the 1st, 2nd, 4th, 8th... ancestor so long climbs take few jumps."
+    },
+    {
+      "name": "Tree as a Graph (Parent Links)",
+      "signal": "Add parent links and search outward in every direction."
+    },
+    {
+      "name": "Construct a Tree",
+      "signal": "Use traversal order or a midpoint to choose each root."
+    },
+    {
+      "name": "Serialize & Encode Trees",
+      "signal": "Turn a tree into text or another tree and rebuild it."
+    },
+    {
+      "name": "BST: Search, Insert & Delete",
+      "signal": "Use the ordering to follow one branch at each step."
+    },
+    {
+      "name": "BST: Inorder Gives Sorted Order",
+      "signal": "An inorder walk visits values in sorted order."
+    },
+    {
+      "name": "BST: Two Sum & Merging",
+      "signal": "Run two inorder walks at once, or combine two BSTs."
+    },
+    {
+      "name": "BST: Largest Valid Subtree",
+      "signal": "Each node returns whether it is a BST along with its range and size."
+    },
+    {
+      "name": "Ordered Set / Calendar Booking",
+      "signal": "A sorted map finds neighbours and overlaps quickly."
+    },
+    {
+      "name": "Trie: Prefix Search",
+      "signal": "Share common prefixes to look up words letter by letter."
+    },
+    {
+      "name": "Trie: Word Building & Replacement",
+      "signal": "Use a dictionary trie to split, replace or build words."
+    },
+    {
+      "name": "Trie: Suffixes & Reversed Words",
+      "signal": "Store reversed words or prefix-suffix pairs."
+    },
+    {
+      "name": "Trie: Folder Paths",
+      "signal": "Each folder name is one trie edge."
+    },
+    {
+      "name": "Trie: Maximum XOR",
+      "signal": "Store numbers bit by bit and prefer the opposite bit."
+    },
+    {
+      "name": "Range Queries with Updates (Fenwick / Segment Tree)",
+      "signal": "Values change between range queries, so prefix sums are not enough."
+    },
+    {
+      "name": "Counting Smaller / Larger (Fenwick Tree)",
+      "signal": "Process elements in order and count earlier values by rank."
+    }
+  ],
+  "Heap / Priority Queue": [
+    {
+      "name": "Heap Basics & Implementation",
+      "signal": "Understand the heap property and how items move up and down."
+    },
+    {
+      "name": "Top K / Kth Element",
+      "signal": "Keep a heap of size K, or use quickselect."
+    },
+    {
+      "name": "Top K by Frequency",
+      "signal": "Count first, then rank by count."
+    },
+    {
+      "name": "K-Way Merge",
+      "signal": "Hold the next item from each sorted list and keep taking the smallest."
+    },
+    {
+      "name": "Kth Smallest Pair or Sum",
+      "signal": "Explore combinations in increasing order starting from the best one."
+    },
+    {
+      "name": "Two Heaps (Median & Two Sides)",
+      "signal": "Use one heap for each side of a boundary."
+    },
+    {
+      "name": "Repeatedly Take the Largest or Smallest",
+      "signal": "Pop the extreme value, change it and push it back."
+    },
+    {
+      "name": "Meeting Rooms & Resource Allocation",
+      "signal": "A heap of end times shows which room or server is free next."
+    },
+    {
+      "name": "Task Scheduling by Time",
+      "signal": "Sort by start time and pick the best available task from a heap."
+    },
+    {
+      "name": "Rearrange So Equal Items Are Apart",
+      "signal": "Always place the most frequent item that is currently allowed."
+    },
+    {
+      "name": "Greedy with Undo (Regret Heap)",
+      "signal": "Accept everything, and drop the worst past choice when a limit is broken."
+    },
+    {
+      "name": "Fix One Factor, Heap the Other",
+      "signal": "Sort by one attribute and keep the best K of the other in a heap."
+    },
+    {
+      "name": "Heap or Sorted Set for Position Queries",
+      "signal": "Keep pending items ordered and resolve them as you sweep."
+    }
+  ],
+  "Graphs": [
+    {
+      "name": "Basics & Representation",
+      "signal": "Build adjacency lists and know the basic traversals and degrees."
+    },
+    {
+      "name": "Flood Fill & Islands",
+      "signal": "Visit each connected region of a grid once and measure it."
+    },
+    {
+      "name": "Search Inward from the Border",
+      "signal": "Start at the edges to find the regions that are not enclosed."
+    },
+    {
+      "name": "Connected Components & Reachability",
+      "signal": "Count groups or find what one node can reach."
+    },
+    {
+      "name": "DFS Path Exploration",
+      "signal": "Follow every path, undoing choices or combining results on the way back."
+    },
+    {
+      "name": "Clone a Graph or Tree",
+      "signal": "Map each original node to its copy while traversing."
+    },
+    {
+      "name": "Multi-Source BFS",
+      "signal": "Start from all sources at once so distances spread evenly."
+    },
+    {
+      "name": "BFS Shortest Path on a Grid or Graph",
+      "signal": "Every move costs the same, so the first arrival is the shortest."
+    },
+    {
+      "name": "BFS on States",
+      "signal": "A state is more than a position, such as keys held, moves used or a full board."
+    },
+    {
+      "name": "Word Ladder (Implicit Graph)",
+      "signal": "Words are nodes and one-letter changes are edges."
+    },
+    {
+      "name": "Cycle Detection",
+      "signal": "Use visit states for directed graphs or parent tracking for undirected ones."
+    },
+    {
+      "name": "Topological Sort (Ordering)",
+      "signal": "Repeatedly take nodes that have no remaining prerequisites."
+    },
+    {
+      "name": "Topological Sort + DP",
+      "signal": "Process nodes in order while passing the best value forward."
+    },
+    {
+      "name": "Peel Leaves / Tree Centers",
+      "signal": "Remove leaves layer by layer or use the diameter to find the center."
+    },
+    {
+      "name": "Dijkstra: Classic Shortest Path",
+      "signal": "Edge weights are non-negative; always expand the closest node."
+    },
+    {
+      "name": "Dijkstra: Minimise the Worst Step",
+      "signal": "The path cost is its largest or smallest step, not the sum."
+    },
+    {
+      "name": "Dijkstra: Waiting Time on a Grid",
+      "signal": "A cell opens at a certain time, so arrival time includes waiting."
+    },
+    {
+      "name": "0-1 BFS",
+      "signal": "Edges cost 0 or 1; push free moves to the front of a deque."
+    },
+    {
+      "name": "Bellman-Ford / Limited Stops",
+      "signal": "Relax all edges for a fixed number of rounds, or handle negative weights."
+    },
+    {
+      "name": "All-Pairs Shortest Path (Floyd-Warshall)",
+      "signal": "You need the distance between every pair on a small graph."
+    },
+    {
+      "name": "Union-Find: Connectivity & Redundant Edges",
+      "signal": "Merge groups and detect an edge that joins the same group."
+    },
+    {
+      "name": "Union-Find: Group Related Items",
+      "signal": "Join items that share a property, then process each group."
+    },
+    {
+      "name": "Union-Find: Sorted or Reverse Processing",
+      "signal": "Add edges in sorted order, or replay removals backwards."
+    },
+    {
+      "name": "Minimum Spanning Tree",
+      "signal": "Connect every node at the lowest total cost with Kruskal or Prim."
+    },
+    {
+      "name": "Bipartite Graphs, Coloring & Matching",
+      "signal": "Split nodes into two sides, or pair nodes from one side with the other."
+    },
+    {
+      "name": "Bridges, Articulation Points & SCCs",
+      "signal": "Use discovery and low-link times to find critical parts or strong components."
+    },
+    {
+      "name": "Eulerian Path",
+      "signal": "Use every edge exactly once."
+    }
+  ],
+  "Dynamic Programming": [
+    {
+      "name": "Fibonacci / Climbing Stairs",
+      "signal": "The answer at i depends on a fixed number of previous answers."
+    },
+    {
+      "name": "House Robber (Take or Skip)",
+      "signal": "Taking an item rules out its neighbours; choose take or skip at each step."
+    },
+    {
+      "name": "Paint House (Track Last Choice)",
+      "signal": "The current choice is restricted by the previous choice, so the last choice is part of the state."
+    },
+    {
+      "name": "Integer Splitting (Break a Number)",
+      "signal": "Build a number from smaller factors or parts and try every split."
+    },
+    {
+      "name": "Jumps & Moves (Position + State)",
+      "signal": "The state is a position plus something else, such as speed, last jump or finger location."
+    },
+    {
+      "name": "Stock Trading (State Machine)",
+      "signal": "Move between holding and not holding, with limits on transactions, cooldowns or fees."
+    },
+    {
+      "name": "Two-State Sequences (State Machine)",
+      "signal": "Scan once while keeping the best result for each of two states, such as up/down or plus/minus."
+    },
+    {
+      "name": "Kadane's Algorithm (Best Subarray Ending Here)",
+      "signal": "Extend the best subarray ending at i-1 or start again at i."
+    },
+    {
+      "name": "Counting Subarrays Ending Here",
+      "signal": "Count valid subarrays by how many end at each index."
+    },
+    {
+      "name": "0/1 Knapsack (Use Each Item Once)",
+      "signal": "Pick a subset under a sum or capacity limit, using each item at most once."
+    },
+    {
+      "name": "Unbounded Knapsack (Reuse Items)",
+      "signal": "Reach a target when each item can be used any number of times."
+    },
+    {
+      "name": "Bounded / Group Knapsack",
+      "signal": "Items come in groups or limited quantities; choose how much to take from each group."
+    },
+    {
+      "name": "Longest Common Subsequence / Substring",
+      "signal": "Compare prefixes of two sequences and match or skip an element."
+    },
+    {
+      "name": "Edit Distance (Transform or Merge Two Strings)",
+      "signal": "Convert, align or interleave two strings using operations on their prefixes."
+    },
+    {
+      "name": "Wildcard / Regex Matching",
+      "signal": "Match text to a pattern where a symbol can match zero or more characters."
+    },
+    {
+      "name": "Word Break (String Segmentation)",
+      "signal": "Build a string from left to right out of dictionary words."
+    },
+    {
+      "name": "Counting Subsequences",
+      "signal": "Count the subsequences that match a target or satisfy a rule."
+    },
+    {
+      "name": "Palindromic Subsequence",
+      "signal": "Compare both ends of a range and move inward."
+    },
+    {
+      "name": "Repeated String Fitting (Precomputed Jumps)",
+      "signal": "The same string repeats many times, so precompute the result of one pass from each start."
+    },
+    {
+      "name": "Longest Increasing Subsequence (Classic)",
+      "signal": "Extend an earlier smaller element; often improved with binary search or a range query."
+    },
+    {
+      "name": "Bitonic / Mountain Subsequence",
+      "signal": "Combine an increasing run from the left with a decreasing run from the right."
+    },
+    {
+      "name": "Sort First, Then LIS (Nesting & Stacking)",
+      "signal": "Items have two or more dimensions; sort by one and run LIS on the rest."
+    },
+    {
+      "name": "Longest Chain with a Custom Rule",
+      "signal": "Same shape as LIS, but the link rule is divisibility, one-letter change or similar."
+    },
+    {
+      "name": "Subsequence by Difference or Pair",
+      "signal": "The state includes the last difference, remainder or pair, usually in a hash map."
+    },
+    {
+      "name": "Grid Path Counting",
+      "signal": "Count the routes through a grid with restricted moves."
+    },
+    {
+      "name": "Grid Min / Max Path",
+      "signal": "Find the best path value through a grid, row by row or cell by cell."
+    },
+    {
+      "name": "Two Walkers on a Grid",
+      "signal": "Two paths move at the same time and share what they collect."
+    },
+    {
+      "name": "Squares & Submatrices",
+      "signal": "Each cell stores the largest shape ending there, built from its neighbours."
+    },
+    {
+      "name": "DFS + Memo on Increasing / Decreasing Moves",
+      "signal": "Moves only go up or down in value, so there are no cycles and DFS results can be cached."
+    },
+    {
+      "name": "Counting Walks with Limited Moves",
+      "signal": "Count routes using a fixed number of moves or limited fuel; positions can repeat."
+    },
+    {
+      "name": "Interval DP (Merge or Split a Range)",
+      "signal": "Solve a range by trying every split point or every last operation inside it."
+    },
+    {
+      "name": "Partition into Exactly K Parts",
+      "signal": "Split a sequence into K groups; the state is the index plus groups used."
+    },
+    {
+      "name": "Partition into Any Number of Parts",
+      "signal": "Choose where the last segment starts; the number of segments is free."
+    },
+    {
+      "name": "Weighted Interval Scheduling",
+      "signal": "Sort intervals, then combine each one with the best compatible earlier result."
+    },
+    {
+      "name": "Catalan Numbers (Enumerate All Splits)",
+      "signal": "Combine every left result with every right result around a chosen root or operator."
+    },
+    {
+      "name": "Game Theory (Optimal Play)",
+      "signal": "Two players alternate and both play optimally; store the best score difference or win/lose."
+    },
+    {
+      "name": "Worst-Case Guessing (Minimax)",
+      "signal": "Minimise the cost or number of attempts under the worst possible outcome."
+    },
+    {
+      "name": "Counting Strings with Transition Rules",
+      "signal": "Count sequences where rules limit which character can come next or how long a run can be."
+    },
+    {
+      "name": "Counting Permutations & Arrays",
+      "signal": "Count arrangements by placing one element at a time and tracking a small summary."
+    },
+    {
+      "name": "Probability & Expected Outcomes",
+      "signal": "Add up the probabilities of reaching each state."
+    },
+    {
+      "name": "Digit DP",
+      "signal": "Count numbers up to N digit by digit while tracking whether the prefix is still tight."
+    },
+    {
+      "name": "Bitmask: Assignment & Matching",
+      "signal": "Assign small sets to each other; the mask records what is already matched."
+    },
+    {
+      "name": "Bitmask: Split into Groups",
+      "signal": "Divide a small set into groups or batches; the mask records items already used."
+    },
+    {
+      "name": "Bitmask: Visit All / Cover All",
+      "signal": "The mask records which nodes, skills, letters or primes are covered so far."
+    },
+    {
+      "name": "Row / Profile DP on a Grid",
+      "signal": "Fill a narrow grid while the state describes the previous row or column."
+    },
+    {
+      "name": "Tree DP (Combine Child Results)",
+      "signal": "Each node returns a small set of states to its parent."
+    },
+    {
+      "name": "Tree DP: Rerooting",
+      "signal": "Compute the answer for one root, then move the root across each edge."
+    }
+  ],
+  "Backtracking": [
+    {
+      "name": "Recursion Basics",
+      "signal": "Solve a smaller version of the same problem first."
+    },
+    {
+      "name": "Subsets (Include / Exclude)",
+      "signal": "Each element is either taken or skipped."
+    },
+    {
+      "name": "Combinations & Combination Sum",
+      "signal": "Pick elements in order from a start index until a target is met."
+    },
+    {
+      "name": "Permutations & Orderings",
+      "signal": "Use every element once in every possible order."
+    },
+    {
+      "name": "Kth or Smallest Arrangement",
+      "signal": "Build one specific arrangement without generating them all."
+    },
+    {
+      "name": "Generate Strings Position by Position",
+      "signal": "Choose a character for each position and skip invalid ones."
+    },
+    {
+      "name": "Generate & Repair Parentheses",
+      "signal": "Track open and close counts to stay valid."
+    },
+    {
+      "name": "Split a String into Valid Parts",
+      "signal": "Try each valid prefix, then recurse on the rest."
+    },
+    {
+      "name": "Grid Path Search",
+      "signal": "Mark a cell, explore its neighbours, then unmark it."
+    },
+    {
+      "name": "Constraint Satisfaction (N-Queens / Sudoku)",
+      "signal": "Place one item at a time and reject conflicts early."
+    },
+    {
+      "name": "Fill Buckets / Tiling",
+      "signal": "Assign items to groups or space with strong pruning."
+    },
+    {
+      "name": "Meet in the Middle",
+      "signal": "Split a set that is too big to enumerate into halves, then combine the two result lists."
+    }
+  ],
+  "Greedy": [
+    {
+      "name": "Intervals: Merge & Insert",
+      "signal": "Sort by start and join intervals that overlap."
+    },
+    {
+      "name": "Intervals: Pick or Remove by End Time",
+      "signal": "Sort by end and keep the interval that finishes first."
+    },
+    {
+      "name": "Intervals: Line Sweep",
+      "signal": "Turn intervals into start and end events and process them in order."
+    },
+    {
+      "name": "Jump Game (Extend the Reach)",
+      "signal": "Track the farthest point reachable so far."
+    },
+    {
+      "name": "Gas Station & Balance Reset",
+      "signal": "Restart from the next position when the running total turns negative."
+    },
+    {
+      "name": "Sort & Match Two Groups",
+      "signal": "Sort both sides and pair them smallest first or largest first."
+    },
+    {
+      "name": "Sort by Difference or Ratio",
+      "signal": "Rank items by what choosing one option over another gains."
+    },
+    {
+      "name": "Sort & Take the Best First",
+      "signal": "Sort, then take items until the budget or limit runs out."
+    },
+    {
+      "name": "Trim or Change the Extremes",
+      "signal": "Only the smallest and largest few values matter."
+    },
+    {
+      "name": "Deadlines & Job Order",
+      "signal": "Sort by deadline or duration and process the most urgent first."
+    },
+    {
+      "name": "Make Array Increasing or Unique",
+      "signal": "Change each element just enough compared with the previous one."
+    },
+    {
+      "name": "Equalise Values",
+      "signal": "Move every element toward a common value at the lowest cost."
+    },
+    {
+      "name": "Two-Pass Neighbour Rules",
+      "signal": "Satisfy the left neighbour first, then the right one."
+    },
+    {
+      "name": "Consecutive Groups & Sequences",
+      "signal": "Always extend the smallest unfinished group."
+    },
+    {
+      "name": "Bit & Matrix Flips",
+      "signal": "Flip from left to right, because the leftmost wrong bit forces a move."
+    },
+    {
+      "name": "Best Digit or Letter Arrangement",
+      "signal": "Improve the most significant position first."
+    },
+    {
+      "name": "Construct or Undo Step by Step",
+      "signal": "Build a valid result directly, sometimes by working backwards."
+    },
+    {
+      "name": "Fewest Moves Between Values",
+      "signal": "Take the largest useful step, or notice that only parity matters."
+    }
+  ],
+  "Bit Manipulation": [
+    {
+      "name": "Basic Bit Operations",
+      "signal": "Read, set, clear or toggle one bit with a mask."
+    },
+    {
+      "name": "Count Set Bits",
+      "signal": "Use n & (n - 1) or reuse the count of a smaller number."
+    },
+    {
+      "name": "XOR Cancellation (Find the Unique)",
+      "signal": "Equal numbers cancel, leaving the one that is different."
+    },
+    {
+      "name": "Prefix XOR",
+      "signal": "The XOR of a range equals two prefix XORs combined."
+    },
+    {
+      "name": "Count Each Bit Separately",
+      "signal": "Bits are independent, so solve each position and add the results."
+    },
+    {
+      "name": "Build the Answer Bit by Bit",
+      "signal": "Decide from the highest bit because it outweighs all lower bits."
+    },
+    {
+      "name": "Subarray AND / OR",
+      "signal": "These values change only a few times as the subarray grows."
+    },
+    {
+      "name": "Arithmetic Without Operators",
+      "signal": "Rebuild addition or division from shifts and XOR."
+    }
+  ],
+  "Math & Geometry": [
+    {
+      "name": "Digit Manipulation",
+      "signal": "Take digits off with % 10 and / 10 and watch for overflow."
+    },
+    {
+      "name": "Primes, Factors & Sieve",
+      "signal": "Use a sieve or test divisors up to the square root."
+    },
+    {
+      "name": "GCD, LCM & Fractions",
+      "signal": "Reduce ratios or find a shared step size."
+    },
+    {
+      "name": "Number Bases & Powers",
+      "signal": "Write the number in another base or test for exact powers."
+    },
+    {
+      "name": "Lexicographic Numbers",
+      "signal": "Walk or count numbers as if they were words in a dictionary."
+    },
+    {
+      "name": "Find the Formula",
+      "signal": "Spot the arithmetic rule instead of simulating."
+    },
+    {
+      "name": "Combinatorics & Counting",
+      "signal": "Count arrangements with combinations, factorials or inclusion-exclusion."
+    },
+    {
+      "name": "Winning by Math",
+      "signal": "A simple rule on the numbers decides the winner."
+    },
+    {
+      "name": "Random Sampling",
+      "signal": "Every valid result must be equally likely."
+    },
+    {
+      "name": "Geometry: Lines & Slopes",
+      "signal": "Compare slopes or cross products to test alignment."
+    },
+    {
+      "name": "Geometry: Squares & Rectangles",
+      "signal": "Use corners, diagonals and overlap ranges."
+    },
+    {
+      "name": "Geometry: Circles & Angles",
+      "signal": "Compare squared distances or sort by angle."
+    },
+    {
+      "name": "Geometry: Polygons & Convex Hull",
+      "signal": "Use the sign of the cross product to detect turns."
+    },
+    {
+      "name": "Geometry: Manhattan Distance & Medians",
+      "signal": "Handle x and y separately, or rotate the axes."
+    }
+  ],
+  "Design": [
+    {
+      "name": "Hash Table Internals",
+      "signal": "Build hashing with buckets and collision handling."
+    },
+    {
+      "name": "Caches (LRU / LFU)",
+      "signal": "Combine a hash map with an ordered list for constant-time eviction."
+    },
+    {
+      "name": "Hash Map + Array or List for O(1)",
+      "signal": "Pair two structures so insert, delete and lookup are all fast."
+    },
+    {
+      "name": "Circular Queues & Deques",
+      "signal": "Use a ring buffer, linked list or two halves."
+    },
+    {
+      "name": "Timestamps & Versioned Data",
+      "signal": "Store values with times and search for the right version."
+    },
+    {
+      "name": "Rankings & Feeds",
+      "signal": "Keep scores or posts ordered as they change."
+    },
+    {
+      "name": "Counters, Slots & Records",
+      "signal": "Model a small real system with maps, sets and counters."
+    },
+    {
+      "name": "Text Editors & Browser History",
+      "signal": "Use two stacks or a cursor to move back and forth."
+    },
+    {
+      "name": "Board Games & Spreadsheets",
+      "signal": "Update only the affected rows, columns or cells."
+    },
+    {
+      "name": "Iterators & Encoding",
+      "signal": "Produce values lazily, or turn data into text and back."
+    }
+  ]
+}

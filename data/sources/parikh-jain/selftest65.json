@@ -1,0 +1,392 @@
+{
+  "Arrays and Hashing Basics": {
+    "Arrays and Hashing Basics": [
+      {
+        "name": "Two Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum/"
+      },
+      {
+        "name": "Product of Array Except Self",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/"
+      },
+      {
+        "name": "Contains Duplicate",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/contains-duplicate/"
+      },
+      {
+        "name": "Majority Element",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/majority-element/"
+      },
+      {
+        "name": "Sort Colors",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sort-colors/"
+      }
+    ]
+  },
+  "Two Pointer Techniques": {
+    "Two Pointer Techniques": [
+      {
+        "name": "3Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/3sum/"
+      },
+      {
+        "name": "Container With Most Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/container-with-most-water/"
+      },
+      {
+        "name": "Move Zeroes",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/move-zeroes/"
+      },
+      {
+        "name": "Remove Duplicates from Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+      },
+      {
+        "name": "Valid Palindrome",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-palindrome/"
+      }
+    ]
+  },
+  "Sliding Window": {
+    "Sliding Window": [
+      {
+        "name": "Longest Substring Without Repeating Characters",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+      },
+      {
+        "name": "Subarray Sum Equals K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/"
+      },
+      {
+        "name": "Minimum Window Substring",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/"
+      },
+      {
+        "name": "Sliding Window Maximum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/"
+      },
+      {
+        "name": "String Compression",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/string-compression/"
+      }
+    ]
+  },
+  "Binary Search on Sorted or Answer Space": {
+    "Binary Search on Sorted or Answer Space": [
+      {
+        "name": "Search in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Find First and Last Position of Element in Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"
+      },
+      {
+        "name": "Median of Two Sorted Arrays",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+      },
+      {
+        "name": "Find Peak Element",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-peak-element/"
+      },
+      {
+        "name": "Koko Eating Bananas",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/"
+      }
+    ]
+  },
+  "Matrix and Grid Traversal": {
+    "Matrix and Grid Traversal": [
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-islands/"
+      },
+      {
+        "name": "Rotting Oranges",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotting-oranges/"
+      },
+      {
+        "name": "Spiral Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/spiral-matrix/"
+      },
+      {
+        "name": "Rotate Image",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotate-image/"
+      },
+      {
+        "name": "Valid Sudoku",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-sudoku/"
+      }
+    ]
+  },
+  "Intervals and Timeline Scans": {
+    "Intervals and Timeline Scans": [
+      {
+        "name": "Merge Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-intervals/"
+      },
+      {
+        "name": "Meeting Rooms II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/meeting-rooms-ii/"
+      },
+      {
+        "name": "Best Time to Buy and Sell Stock",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+      },
+      {
+        "name": "Best Time to Buy and Sell Stock II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/"
+      },
+      {
+        "name": "Daily Temperatures",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/daily-temperatures/"
+      }
+    ]
+  },
+  "Linked List Patterns": {
+    "Linked List Patterns": [
+      {
+        "name": "Add Two Numbers",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/add-two-numbers/"
+      },
+      {
+        "name": "Merge Two Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/"
+      },
+      {
+        "name": "Reverse Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/"
+      },
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/"
+      },
+      {
+        "name": "Copy List with Random Pointer",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+      }
+    ]
+  },
+  "Stack Based Problems": {
+    "Stack Based Problems": [
+      {
+        "name": "Valid Parentheses",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-parentheses/"
+      },
+      {
+        "name": "Trapping Rain Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/"
+      },
+      {
+        "name": "Decode String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/decode-string/"
+      },
+      {
+        "name": "Basic Calculator",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/basic-calculator/"
+      },
+      {
+        "name": "Simplify Path",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/simplify-path/"
+      }
+    ]
+  },
+  "Graphs and Topological Order": {
+    "Graphs and Topological Order": [
+      {
+        "name": "Course Schedule",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule/"
+      },
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/"
+      },
+      {
+        "name": "Word Ladder",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-ladder/"
+      },
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-islands/"
+      },
+      {
+        "name": "Rotting Oranges",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotting-oranges/"
+      }
+    ]
+  },
+  "Classic DP on Arrays": {
+    "Classic DP on Arrays": [
+      {
+        "name": "Climbing Stairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/climbing-stairs/"
+      },
+      {
+        "name": "House Robber",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber/"
+      },
+      {
+        "name": "Coin Change",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/coin-change/"
+      },
+      {
+        "name": "Maximum Subarray",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-subarray/"
+      },
+      {
+        "name": "Jump Game",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_solve-this-self-testing-dsa-cheatsheet-with-activity-7439544210074198017-vYcB",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game/"
+      }
+    ]
+  }
+}

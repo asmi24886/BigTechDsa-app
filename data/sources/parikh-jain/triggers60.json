@@ -1,0 +1,470 @@
+{
+  "Two Pointers": {
+    "Two Pointers": [
+      {
+        "name": "Two Sum II - Input Array Is Sorted",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "167",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+      },
+      {
+        "name": "3Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "15",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/3sum/"
+      },
+      {
+        "name": "Container With Most Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "11",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/container-with-most-water/"
+      },
+      {
+        "name": "Trapping Rain Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "42",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/"
+      },
+      {
+        "name": "Remove Duplicates from Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "26",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+      }
+    ]
+  },
+  "Sliding Window": {
+    "Sliding Window": [
+      {
+        "name": "Longest Substring Without Repeating Characters",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "3",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+      },
+      {
+        "name": "Longest Repeating Character Replacement",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "424",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+      },
+      {
+        "name": "Permutation in String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "567",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutation-in-string/"
+      },
+      {
+        "name": "Minimum Window Substring",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "76",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/"
+      },
+      {
+        "name": "Sliding Window Maximum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "239",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/"
+      }
+    ]
+  },
+  "Prefix Sum": {
+    "Prefix Sum": [
+      {
+        "name": "Range Sum Query - Immutable",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "303",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/"
+      },
+      {
+        "name": "Subarray Sum Equals K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "560",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/"
+      },
+      {
+        "name": "Product of Array Except Self",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "238",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/"
+      },
+      {
+        "name": "Contiguous Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "525",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/contiguous-array/"
+      },
+      {
+        "name": "Subarray Sums Divisible by K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "974",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sums-divisible-by-k/"
+      }
+    ]
+  },
+  "Binary Search": {
+    "Binary Search": [
+      {
+        "name": "Binary Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "704",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-search/"
+      },
+      {
+        "name": "Search in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "33",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Find Minimum in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "153",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Koko Eating Bananas",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "875",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/"
+      },
+      {
+        "name": "Split Array Largest Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "410",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/split-array-largest-sum/"
+      }
+    ]
+  },
+  "Heap": {
+    "Heap": [
+      {
+        "name": "Kth Largest Element in an Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "215",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+      },
+      {
+        "name": "Top K Frequent Elements",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "347",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/"
+      },
+      {
+        "name": "K Closest Points to Origin",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "973",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/"
+      },
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "23",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/"
+      },
+      {
+        "name": "Find Median from Data Stream",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "295",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/"
+      }
+    ]
+  },
+  "Monotonic Stack": {
+    "Monotonic Stack": [
+      {
+        "name": "Next Greater Element I",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "496",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/"
+      },
+      {
+        "name": "Daily Temperatures",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "739",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/daily-temperatures/"
+      },
+      {
+        "name": "Next Greater Element II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "503",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/"
+      },
+      {
+        "name": "Online Stock Span",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "901",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/online-stock-span/"
+      },
+      {
+        "name": "Largest Rectangle in Histogram",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "84",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+      }
+    ]
+  },
+  "Intervals": {
+    "Intervals": [
+      {
+        "name": "Merge Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "56",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-intervals/"
+      },
+      {
+        "name": "Insert Interval",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "57",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/insert-interval/"
+      },
+      {
+        "name": "Non-overlapping Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "435",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/"
+      },
+      {
+        "name": "Minimum Number of Arrows to Burst Balloons",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "452",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/"
+      },
+      {
+        "name": "Meeting Rooms II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "253",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/meeting-rooms-ii/"
+      }
+    ]
+  },
+  "BFS": {
+    "BFS": [
+      {
+        "name": "Binary Tree Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "102",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+      },
+      {
+        "name": "Rotting Oranges",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "994",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotting-oranges/"
+      },
+      {
+        "name": "01 Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "542",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/01-matrix/"
+      },
+      {
+        "name": "Shortest Path in Binary Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "1091",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-path-in-binary-matrix/"
+      },
+      {
+        "name": "Word Ladder",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "127",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-ladder/"
+      }
+    ]
+  },
+  "Topological Sort": {
+    "Topological Sort": [
+      {
+        "name": "Course Schedule",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "207",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule/"
+      },
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "210",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/"
+      },
+      {
+        "name": "Find Eventual Safe States",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "802",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/"
+      },
+      {
+        "name": "Find All Possible Recipes from Given Supplies",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "2115",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/"
+      },
+      {
+        "name": "Alien Dictionary",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "269",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/alien-dictionary/"
+      }
+    ]
+  },
+  "DFS / Union-Find": {
+    "DFS / Union-Find": [
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "200",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-islands/"
+      },
+      {
+        "name": "Max Area of Island",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "695",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/max-area-of-island/"
+      },
+      {
+        "name": "Number of Provinces",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "547",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-provinces/"
+      },
+      {
+        "name": "Redundant Connection",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "684",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/redundant-connection/"
+      },
+      {
+        "name": "Accounts Merge",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "721",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/accounts-merge/"
+      }
+    ]
+  },
+  "Backtracking": {
+    "Backtracking": [
+      {
+        "name": "Subsets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "78",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets/"
+      },
+      {
+        "name": "Permutations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "46",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutations/"
+      },
+      {
+        "name": "Combination Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "39",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum/"
+      },
+      {
+        "name": "Word Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "79",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search/"
+      },
+      {
+        "name": "N-Queens",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "51",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/n-queens/"
+      }
+    ]
+  },
+  "DP": {
+    "DP": [
+      {
+        "name": "Climbing Stairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "70",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/climbing-stairs/"
+      },
+      {
+        "name": "House Robber",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "198",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber/"
+      },
+      {
+        "name": "Coin Change",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "322",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/coin-change/"
+      },
+      {
+        "name": "Longest Increasing Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "300",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/"
+      },
+      {
+        "name": "Longest Common Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_most-oa-questions-tell-you-the-pattern-in-activity-7539555726743011328-hKCL",
+        "leetcodeId": "1143",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/"
+      }
+    ]
+  }
+}
