@@ -1,0 +1,3878 @@
+{
+  "Two Pointer Patterns": {
+    "Two Pointers - Converging (Sorted Array Target Sum)": [
+      {
+        "name": "3Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "15",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Container With Most Water",
+        "leetcodeUrl": "https://leetcode.com/problems/container-with-most-water/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "11",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Squares of a Sorted Array",
+        "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "977",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Two Sum II - Input Array Is Sorted",
+        "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "167",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "4Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/4sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "18",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "3Sum Closest",
+        "leetcodeUrl": "https://leetcode.com/problems/3sum-closest/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "16",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Boats to Save People",
+        "leetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "881",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "3Sum Smaller",
+        "leetcodeUrl": "https://leetcode.com/problems/3sum-smaller/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "259",
+        "difficulty": "Medium"
+      }
+    ],
+    "Two Pointers - Fast & Slow (Cycle Detection)": [
+      {
+        "name": "Happy Number",
+        "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "202",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Linked List Cycle",
+        "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "141",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Find the Duplicate Number",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "287",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Is Subsequence",
+        "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "392",
+        "difficulty": "Easy"
+      }
+    ],
+    "Two Pointers - Fixed Separation (Nth Node from End)": [
+      {
+        "name": "Remove Nth Node From End of List",
+        "leetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "19",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Delete the Middle Node of a Linked List",
+        "leetcodeUrl": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2095",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Middle of the Linked List",
+        "leetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "876",
+        "difficulty": "Easy"
+      }
+    ],
+    "Two Pointers - In-place Array Modification": [
+      {
+        "name": "Remove Element",
+        "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "27",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Separate Black and White Balls",
+        "leetcodeUrl": "https://leetcode.com/problems/separate-black-and-white-balls/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2938",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Remove Duplicates from Sorted Array II",
+        "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "80",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Remove Duplicates from Sorted Array",
+        "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "26",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Move Pieces to Obtain a String",
+        "leetcodeUrl": "https://leetcode.com/problems/move-pieces-to-obtain-a-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2337",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Move Zeroes",
+        "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "283",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Sort Colors",
+        "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "75",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Sort Array By Parity",
+        "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "905",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Intersection of Two Arrays",
+        "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "349",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "String Compression",
+        "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "443",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Trapping Rain Water",
+        "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "42",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Merge Strings Alternately",
+        "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1768",
+        "difficulty": "Easy"
+      }
+    ],
+    "Two Pointers - String Comparison with Backspaces": [
+      {
+        "name": "Backspace String Compare",
+        "leetcodeUrl": "https://leetcode.com/problems/backspace-string-compare/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "844",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Removing Stars From a String",
+        "leetcodeUrl": "https://leetcode.com/problems/removing-stars-from-a-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2390",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Crawler Log Folder",
+        "leetcodeUrl": "https://leetcode.com/problems/crawler-log-folder/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1598",
+        "difficulty": "Easy"
+      }
+    ],
+    "Two Pointers - Expanding From Center (Palindromes)": [
+      {
+        "name": "Palindromic Substrings",
+        "leetcodeUrl": "https://leetcode.com/problems/palindromic-substrings/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "647",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Palindromic Substring",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "5",
+        "difficulty": "Medium"
+      }
+    ],
+    "Two Pointers - String Reversal": [
+      {
+        "name": "Reverse String",
+        "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "344",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Reverse Words in a String",
+        "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "151",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Reverse String II",
+        "leetcodeUrl": "https://leetcode.com/problems/reverse-string-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "541",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Reverse Vowels of a String",
+        "leetcodeUrl": "https://leetcode.com/problems/reverse-vowels-of-a-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "345",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Reverse Integer",
+        "leetcodeUrl": "https://leetcode.com/problems/reverse-integer/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "7",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Sliding Window Patterns": {
+    "Sliding Window - Fixed Size (Subarray Calculation)": [
+      {
+        "name": "Calculate Compressed Mean",
+        "leetcodeUrl": "https://leetcode.com/problems/calculate-compressed-mean/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2985",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Find X-Sum of All K-Long Subarrays I",
+        "leetcodeUrl": "https://leetcode.com/problems/find-x-sum-of-all-k-long-subarrays-i/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "3318",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Find the Power of K-Size Subarrays I",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-power-of-k-size-subarrays-i/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "3254",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Average Subarray I",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "643",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Moving Average from Data Stream",
+        "leetcodeUrl": "https://leetcode.com/problems/moving-average-from-data-stream/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "346",
+        "difficulty": "Easy"
+      }
+    ],
+    "Sliding Window - Variable Size (Condition-Based)": [
+      {
+        "name": "Find Longest Special Substring That Occurs Thrice I",
+        "leetcodeUrl": "https://leetcode.com/problems/find-longest-special-substring-that-occurs-thrice-i/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2981",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Subarray of 1's After Deleting One Element",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1493",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1438",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Frequency of an Element After Performing Operations II",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "3347",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Maximum Frequency of an Element After Performing Operations I",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-i/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "3346",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Max Consecutive Ones III",
+        "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1004",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Good Subarray Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-good-subarray-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "3026",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Beauty of an Array After Applying Operation",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-beauty-of-an-array-after-applying-operation/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2779",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Continuous Subarrays",
+        "leetcodeUrl": "https://leetcode.com/problems/continuous-subarrays/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2762",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Sum of Distinct Subarrays With Length K",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2461",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Size Subarray Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "209",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Substring Without Repeating Characters",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "3",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Repeating Character Replacement",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "424",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Window Substring",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "76",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Subarray Product Less Than K",
+        "leetcodeUrl": "https://leetcode.com/problems/subarray-product-less-than-k/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "713",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Take K of Each Character From Left and Right",
+        "leetcodeUrl": "https://leetcode.com/problems/take-k-of-each-character-from-left-and-right/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2516",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Frequency of the Most Frequent Element",
+        "leetcodeUrl": "https://leetcode.com/problems/frequency-of-the-most-frequent-element/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1838",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Operations to Reduce X to Zero",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1658",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Contains Duplicate II",
+        "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "219",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Fruit Into Baskets",
+        "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "904",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Turbulent Subarray",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-turbulent-subarray/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "978",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Jump Game VII",
+        "leetcodeUrl": "https://leetcode.com/problems/jump-game-vii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1871",
+        "difficulty": "Medium"
+      }
+    ],
+    "Sliding Window - Monotonic Queue for Max/Min": [
+      {
+        "name": "Jump Game VI",
+        "leetcodeUrl": "https://leetcode.com/problems/jump-game-vi/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1696",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Shortest Subarray with Sum at Least K",
+        "leetcodeUrl": "https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "862",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Sliding Window Maximum",
+        "leetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "239",
+        "difficulty": "Hard"
+      }
+    ],
+    "Sliding Window - Character Frequency Matching": [
+      {
+        "name": "Permutation in String",
+        "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "567",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find All Anagrams in a String",
+        "leetcodeUrl": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "438",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Tree Traversal Patterns (DFS & BFS)": {
+    "Tree BFS - Level Order Traversal": [
+      {
+        "name": "Binary Tree Right Side View",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-tree-right-side-view/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "199",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Binary Tree Zigzag Level Order Traversal",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "103",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find Largest Value in Each Tree Row",
+        "leetcodeUrl": "https://leetcode.com/problems/find-largest-value-in-each-tree-row/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "515",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Level Sum of a Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1161",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Binary Tree Level Order Traversal",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "102",
+        "difficulty": "Medium"
+      }
+    ],
+    "Tree DFS - Recursive Preorder Traversal": [
+      {
+        "name": "Symmetric Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "101",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Flatten Binary Tree to Linked List",
+        "leetcodeUrl": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "114",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Binary Tree Paths",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-tree-paths/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "257",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Smallest String Starting From Leaf",
+        "leetcodeUrl": "https://leetcode.com/problems/smallest-string-starting-from-leaf/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "988",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Same Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/same-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "100",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Invert Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/invert-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "226",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Construct Binary Tree from Preorder and Inorder Traversal",
+        "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "105",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Count Good Nodes in Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1448",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Binary Tree Preorder Traversal",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "144",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Insert into a Binary Search Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "701",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Construct Quad Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/construct-quad-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "427",
+        "difficulty": "Medium"
+      }
+    ],
+    "Tree DFS - Recursive Inorder Traversal": [
+      {
+        "name": "Binary Tree Inorder Traversal",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "94",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Kth Smallest Element in a BST",
+        "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "230",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Validate Binary Search Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "98",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Binary Search Tree Iterator",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-search-tree-iterator/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "173",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find Mode in Binary Search Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/find-mode-in-binary-search-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "501",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Minimum Absolute Difference in BST",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-absolute-difference-in-bst/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "530",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Delete Node in a BST",
+        "leetcodeUrl": "https://leetcode.com/problems/delete-node-in-a-bst/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "450",
+        "difficulty": "Medium"
+      }
+    ],
+    "Tree DFS - Recursive Postorder Traversal": [
+      {
+        "name": "All Nodes Distance K in Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "863",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Binary Tree Postorder Traversal",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "145",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "House Robber III",
+        "leetcodeUrl": "https://leetcode.com/problems/house-robber-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "337",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Diameter of Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "543",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Height of Binary Tree After Subtree Removal Queries",
+        "leetcodeUrl": "https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2458",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Balanced Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "110",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Binary Tree Maximum Path Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "124",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Delete Nodes And Return Forest",
+        "leetcodeUrl": "https://leetcode.com/problems/delete-nodes-and-return-forest/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1110",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find Leaves of Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/find-leaves-of-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "366",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Depth of Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "104",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Delete Leaves With a Given Value",
+        "leetcodeUrl": "https://leetcode.com/problems/delete-leaves-with-a-given-value/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1325",
+        "difficulty": "Medium"
+      }
+    ],
+    "Tree - Lowest Common Ancestor (LCA) Finding": [
+      {
+        "name": "Lowest Common Ancestor of a Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "236",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Lowest Common Ancestor of a Binary Search Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "235",
+        "difficulty": "Medium"
+      }
+    ],
+    "Tree - Serialization and Deserialization": [
+      {
+        "name": "Serialize and Deserialize Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "297",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Subtree of Another Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/subtree-of-another-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "572",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Find Duplicate Subtrees",
+        "leetcodeUrl": "https://leetcode.com/problems/find-duplicate-subtrees/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "652",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Graph Traversal Patterns (DFS & BFS)": {
+    "Graph DFS - Connected Components / Island Counting": [
+      {
+        "name": "Max Area of Island",
+        "leetcodeUrl": "https://leetcode.com/problems/max-area-of-island/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "695",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Pacific Atlantic Water Flow",
+        "leetcodeUrl": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "417",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Surrounded Regions",
+        "leetcodeUrl": "https://leetcode.com/problems/surrounded-regions/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "130",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Number of Enclaves",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-enclaves/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1020",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Number of Closed Islands",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-closed-islands/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1254",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Count Sub Islands",
+        "leetcodeUrl": "https://leetcode.com/problems/count-sub-islands/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1905",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Flood Fill",
+        "leetcodeUrl": "https://leetcode.com/problems/flood-fill/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "733",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Detonate the Maximum Bombs",
+        "leetcodeUrl": "https://leetcode.com/problems/detonate-the-maximum-bombs/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2101",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Number of Provinces",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-provinces/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "547",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "200",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Keys and Rooms",
+        "leetcodeUrl": "https://leetcode.com/problems/keys-and-rooms/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "841",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Island Perimeter",
+        "leetcodeUrl": "https://leetcode.com/problems/island-perimeter/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "463",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Evaluate Division",
+        "leetcodeUrl": "https://leetcode.com/problems/evaluate-division/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "399",
+        "difficulty": "Medium"
+      }
+    ],
+    "Graph BFS - Connected Components / Island Counting": [
+      {
+        "name": "01 Matrix",
+        "leetcodeUrl": "https://leetcode.com/problems/01-matrix/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "542",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Word Ladder",
+        "leetcodeUrl": "https://leetcode.com/problems/word-ladder/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "127",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Shortest Path in Binary Matrix",
+        "leetcodeUrl": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1091",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Rotting Oranges",
+        "leetcodeUrl": "https://leetcode.com/problems/rotting-oranges/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "994",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Walls and Gates",
+        "leetcodeUrl": "https://leetcode.com/problems/walls-and-gates/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "286",
+        "difficulty": "Medium"
+      }
+    ],
+    "Graph DFS - Cycle Detection (Directed Graph)": [
+      {
+        "name": "Find Eventual Safe States",
+        "leetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "802",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "210",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "All Paths from Source Lead to Destination",
+        "leetcodeUrl": "https://leetcode.com/problems/all-paths-from-source-lead-to-destination/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1059",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Course Schedule",
+        "leetcodeUrl": "https://leetcode.com/problems/course-schedule/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "207",
+        "difficulty": "Medium"
+      }
+    ],
+    "Graph BFS - Topological Sort (Kahn's Algorithm)": [
+      {
+        "name": "Course Schedule",
+        "leetcodeUrl": "https://leetcode.com/problems/course-schedule/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "207",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "210",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Parallel Courses III",
+        "leetcodeUrl": "https://leetcode.com/problems/parallel-courses-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2050",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Minimum Height Trees",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-height-trees/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "310",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Largest Color Value in a Directed Graph",
+        "leetcodeUrl": "https://leetcode.com/problems/largest-color-value-in-a-directed-graph/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1857",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find All Possible Recipes from Given Supplies",
+        "leetcodeUrl": "https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2115",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Build a Matrix With Conditions",
+        "leetcodeUrl": "https://leetcode.com/problems/build-a-matrix-with-conditions/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2392",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Parallel Courses",
+        "leetcodeUrl": "https://leetcode.com/problems/parallel-courses/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1136",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Sequence Reconstruction",
+        "leetcodeUrl": "https://leetcode.com/problems/sequence-reconstruction/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "444",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Alien Dictionary",
+        "leetcodeUrl": "https://leetcode.com/problems/alien-dictionary/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "269",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Course Schedule IV",
+        "leetcodeUrl": "https://leetcode.com/problems/course-schedule-iv/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1462",
+        "difficulty": "Medium"
+      }
+    ],
+    "Graph - Deep Copy / Cloning": [
+      {
+        "name": "Clone Graph",
+        "leetcodeUrl": "https://leetcode.com/problems/clone-graph/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "133",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Copy List with Random Pointer",
+        "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "138",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Clone N-ary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/clone-n-ary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1490",
+        "difficulty": "Medium"
+      }
+    ],
+    "Graph - Shortest Path (Dijkstra's Algorithm)": [
+      {
+        "name": "Path With Minimum Effort",
+        "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1631",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Path with Maximum Probability",
+        "leetcodeUrl": "https://leetcode.com/problems/path-with-maximum-probability/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1514",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Number of Ways to Arrive at Destination",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1976",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Network Delay Time",
+        "leetcodeUrl": "https://leetcode.com/problems/network-delay-time/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "743",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Weighted Subgraph With the Required Paths",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-weighted-subgraph-with-the-required-paths/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2203",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Minimum Time to Visit a Cell In a Grid",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-time-to-visit-a-cell-in-a-grid/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2577",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Minimum Obstacle Removal to Reach Corner",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2290",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Swim in Rising Water",
+        "leetcodeUrl": "https://leetcode.com/problems/swim-in-rising-water/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "778",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Second Minimum Time to Reach Destination",
+        "leetcodeUrl": "https://leetcode.com/problems/second-minimum-time-to-reach-destination/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2045",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find the Safest Path in a Grid",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-safest-path-in-a-grid/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2812",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1334",
+        "difficulty": "Medium"
+      }
+    ],
+    "Graph - Shortest Path (Bellman-Ford / BFS+K)": [
+      {
+        "name": "Shortest Path with Alternating Colors",
+        "leetcodeUrl": "https://leetcode.com/problems/shortest-path-with-alternating-colors/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1129",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Cheapest Flights Within K Stops",
+        "leetcodeUrl": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "787",
+        "difficulty": "Medium"
+      }
+    ],
+    "Graph - Union-Find (Disjoint Set Union - DSU)": [
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "200",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Number of Provinces",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-provinces/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "547",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Redundant Connection",
+        "leetcodeUrl": "https://leetcode.com/problems/redundant-connection/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "684",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Sentence Similarity II",
+        "leetcodeUrl": "https://leetcode.com/problems/sentence-similarity-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "737",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Graph Valid Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/graph-valid-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "261",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Accounts Merge",
+        "leetcodeUrl": "https://leetcode.com/problems/accounts-merge/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "721",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "The Earliest Moment When Everyone Become Friends",
+        "leetcodeUrl": "https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1101",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Regions Cut By Slashes",
+        "leetcodeUrl": "https://leetcode.com/problems/regions-cut-by-slashes/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "959",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Most Stones Removed with Same Row or Column",
+        "leetcodeUrl": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "947",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Number of Connected Components in an Undirected Graph",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "323",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Largest Component Size by Common Factor",
+        "leetcodeUrl": "https://leetcode.com/problems/largest-component-size-by-common-factor/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "952",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Number of Islands II",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-islands-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "305",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Greatest Common Divisor Traversal",
+        "leetcodeUrl": "https://leetcode.com/problems/greatest-common-divisor-traversal/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2709",
+        "difficulty": "Hard"
+      }
+    ],
+    "Graph - Strongly Connected Components (Kosaraju / Tarjan)": [],
+    "Graph - Bridges & Articulation Points (Tarjan low-link)": [
+      {
+        "name": "Critical Connections in a Network",
+        "leetcodeUrl": "https://leetcode.com/problems/critical-connections-in-a-network/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1192",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1489",
+        "difficulty": "Hard"
+      }
+    ],
+    "Graph - Minimum Spanning Tree (Kruskal / Prim / DSU + heap)": [
+      {
+        "name": "Optimize Water Distribution in a Village",
+        "leetcodeUrl": "https://leetcode.com/problems/optimize-water-distribution-in-a-village/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1168",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Connecting Cities With Minimum Cost",
+        "leetcodeUrl": "https://leetcode.com/problems/connecting-cities-with-minimum-cost/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1135",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Min Cost to Connect All Points",
+        "leetcodeUrl": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1584",
+        "difficulty": "Medium"
+      }
+    ],
+    "Graph - Bidirectional BFS (BFS optimization for known source & target)": [
+      {
+        "name": "Word Ladder II",
+        "leetcodeUrl": "https://leetcode.com/problems/word-ladder-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "126",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Bus Routes",
+        "leetcodeUrl": "https://leetcode.com/problems/bus-routes/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "815",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Open the Lock",
+        "leetcodeUrl": "https://leetcode.com/problems/open-the-lock/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "752",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Dynamic Programming (DP) Patterns": {
+    "DP - 1D Array (Fibonacci Style)": [
+      {
+        "name": "Climbing Stairs",
+        "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "70",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "House Robber III",
+        "leetcodeUrl": "https://leetcode.com/problems/house-robber-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "337",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "House Robber II",
+        "leetcodeUrl": "https://leetcode.com/problems/house-robber-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "213",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Min Cost Climbing Stairs",
+        "leetcodeUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "746",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Fibonacci Number",
+        "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "509",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Delete and Earn",
+        "leetcodeUrl": "https://leetcode.com/problems/delete-and-earn/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "740",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Decode Ways",
+        "leetcodeUrl": "https://leetcode.com/problems/decode-ways/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "91",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "House Robber",
+        "leetcodeUrl": "https://leetcode.com/problems/house-robber/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "198",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "N-th Tribonacci Number",
+        "leetcodeUrl": "https://leetcode.com/problems/n-th-tribonacci-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1137",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Integer Break",
+        "leetcodeUrl": "https://leetcode.com/problems/integer-break/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "343",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Stone Game III",
+        "leetcodeUrl": "https://leetcode.com/problems/stone-game-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1406",
+        "difficulty": "Hard"
+      }
+    ],
+    "DP - 1D Array (Kadane's Algorithm for Max/Min Subarray)": [
+      {
+        "name": "Maximum Subarray",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "53",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Sum Circular Subarray",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "918",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Absolute Sum of Any Subarray",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1749",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Product Subarray",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "152",
+        "difficulty": "Medium"
+      }
+    ],
+    "DP - 1D Array (Coin Change / Unbounded Knapsack Style)": [
+      {
+        "name": "Coin Change",
+        "leetcodeUrl": "https://leetcode.com/problems/coin-change/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "322",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Coin Change II",
+        "leetcodeUrl": "https://leetcode.com/problems/coin-change-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "518",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Combination Sum IV",
+        "leetcodeUrl": "https://leetcode.com/problems/combination-sum-iv/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "377",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Perfect Squares",
+        "leetcodeUrl": "https://leetcode.com/problems/perfect-squares/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "279",
+        "difficulty": "Medium"
+      }
+    ],
+    "DP - 1D Array (0/1 Knapsack Subset Sum Style)": [
+      {
+        "name": "Target Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/target-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "494",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Partition Equal Subset Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/partition-equal-subset-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "416",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Last Stone Weight II",
+        "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1049",
+        "difficulty": "Medium"
+      }
+    ],
+    "DP - 1D Array (Word Break Style)": [
+      {
+        "name": "Word Break II",
+        "leetcodeUrl": "https://leetcode.com/problems/word-break-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "140",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Word Break",
+        "leetcodeUrl": "https://leetcode.com/problems/word-break/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "139",
+        "difficulty": "Medium"
+      }
+    ],
+    "DP - 2D Array (Longest Common Subsequence - LCS)": [
+      {
+        "name": "Longest Common Subsequence",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1143",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Shortest Common Supersequence",
+        "leetcodeUrl": "https://leetcode.com/problems/shortest-common-supersequence/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1092",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Minimum Insertion Steps to Make a String Palindrome",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1312",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Distinct Subsequences",
+        "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "115",
+        "difficulty": "Hard"
+      }
+    ],
+    "DP - 2D Array (Edit Distance / Levenshtein Distance)": [
+      {
+        "name": "Delete Operation for Two Strings",
+        "leetcodeUrl": "https://leetcode.com/problems/delete-operation-for-two-strings/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "583",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Edit Distance",
+        "leetcodeUrl": "https://leetcode.com/problems/edit-distance/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "72",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum ASCII Delete Sum for Two Strings",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "712",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Regular Expression Matching",
+        "leetcodeUrl": "https://leetcode.com/problems/regular-expression-matching/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "10",
+        "difficulty": "Hard"
+      }
+    ],
+    "DP - 2D Array (Unique Paths on Grid)": [
+      {
+        "name": "Triangle",
+        "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "120",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Unique Paths II",
+        "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "63",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Path Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "64",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Count Square Submatrices with All Ones",
+        "leetcodeUrl": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1277",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Unique Paths",
+        "leetcodeUrl": "https://leetcode.com/problems/unique-paths/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "62",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Falling Path Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-falling-path-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "931",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximal Square",
+        "leetcodeUrl": "https://leetcode.com/problems/maximal-square/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "221",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Interleaving String",
+        "leetcodeUrl": "https://leetcode.com/problems/interleaving-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "97",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Increasing Path in a Matrix",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "329",
+        "difficulty": "Hard"
+      }
+    ],
+    "DP - Interval DP": [
+      {
+        "name": "Remove Boxes",
+        "leetcodeUrl": "https://leetcode.com/problems/remove-boxes/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "546",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Burst Balloons",
+        "leetcodeUrl": "https://leetcode.com/problems/burst-balloons/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "312",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Stone Game",
+        "leetcodeUrl": "https://leetcode.com/problems/stone-game/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "877",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Stone Game II",
+        "leetcodeUrl": "https://leetcode.com/problems/stone-game-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1140",
+        "difficulty": "Medium"
+      }
+    ],
+    "DP - Catalan Numbers": [
+      {
+        "name": "Unique Binary Search Trees II",
+        "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "95",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Unique Binary Search Trees",
+        "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "96",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Different Ways to Add Parentheses",
+        "leetcodeUrl": "https://leetcode.com/problems/different-ways-to-add-parentheses/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "241",
+        "difficulty": "Medium"
+      }
+    ],
+    "DP - Longest Increasing Subsequence (LIS)": [
+      {
+        "name": "Longest Increasing Subsequence II",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2407",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Minimum Number of Removals to Make Mountain Array",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-removals-to-make-mountain-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1671",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Longest Increasing Subsequence",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "300",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Russian Doll Envelopes",
+        "leetcodeUrl": "https://leetcode.com/problems/russian-doll-envelopes/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "354",
+        "difficulty": "Hard"
+      }
+    ],
+    "DP - Stock problems": [
+      {
+        "name": "Best Time to Buy and Sell Stock",
+        "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "121",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Best Time to Buy and Sell Stock II",
+        "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "122",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Best Time to Buy and Sell Stock with Cooldown",
+        "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "309",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Best Time to Buy and Sell Stock IV",
+        "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "188",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Best Time to Buy and Sell Stock III",
+        "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "123",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Heap (Priority Queue) Patterns": {
+    "Heap - Top K Elements (Selection/Frequency)": [
+      {
+        "name": "K Closest Points to Origin",
+        "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "973",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Kth Largest Element in an Array",
+        "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "215",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Top K Frequent Elements",
+        "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "347",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Take Gifts From the Richest Pile",
+        "leetcodeUrl": "https://leetcode.com/problems/take-gifts-from-the-richest-pile/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2558",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Kth Largest Element in a Stream",
+        "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "703",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Last Stone Weight",
+        "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1046",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Relative Ranks",
+        "leetcodeUrl": "https://leetcode.com/problems/relative-ranks/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "506",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Sort Characters By Frequency",
+        "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "451",
+        "difficulty": "Medium"
+      }
+    ],
+    "Heap - Two Heaps for Median Finding": [
+      {
+        "name": "Finding MK Average",
+        "leetcodeUrl": "https://leetcode.com/problems/finding-mk-average/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1825",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find Median from Data Stream",
+        "leetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "295",
+        "difficulty": "Hard"
+      }
+    ],
+    "Heap - K-way Merge": [
+      {
+        "name": "Smallest Range Covering Elements from K Lists",
+        "leetcodeUrl": "https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "632",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "23",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find K Pairs with Smallest Sums",
+        "leetcodeUrl": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "373",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Kth Smallest Element in a Sorted Matrix",
+        "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "378",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design Twitter",
+        "leetcodeUrl": "https://leetcode.com/problems/design-twitter/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "355",
+        "difficulty": "Medium"
+      }
+    ],
+    "Heap - Scheduling / Minimum Cost (Greedy with Priority Queue)": [
+      {
+        "name": "Maximum Average Pass Ratio",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-average-pass-ratio/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1792",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Meeting Rooms II",
+        "leetcodeUrl": "https://leetcode.com/problems/meeting-rooms-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "253",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Cost to Hire K Workers",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-hire-k-workers/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "857",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Furthest Building You Can Reach",
+        "leetcodeUrl": "https://leetcode.com/problems/furthest-building-you-can-reach/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1642",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Reorganize String",
+        "leetcodeUrl": "https://leetcode.com/problems/reorganize-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "767",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Single-Threaded CPU",
+        "leetcodeUrl": "https://leetcode.com/problems/single-threaded-cpu/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1834",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "The Number of the Smallest Unoccupied Chair",
+        "leetcodeUrl": "https://leetcode.com/problems/the-number-of-the-smallest-unoccupied-chair/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1942",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Meeting Rooms III",
+        "leetcodeUrl": "https://leetcode.com/problems/meeting-rooms-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2402",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Minimum Interval to Include Each Query",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1851",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "IPO",
+        "leetcodeUrl": "https://leetcode.com/problems/ipo/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "502",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Longest Happy String",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-happy-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1405",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Backtracking Patterns": {
+    "Backtracking - Subsets (Include/Exclude)": [
+      {
+        "name": "Combinations",
+        "leetcodeUrl": "https://leetcode.com/problems/combinations/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "77",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Letter Combinations of a Phone Number",
+        "leetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "17",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Subsets",
+        "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "78",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Subsets II",
+        "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "90",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Sum of All Subset XOR Totals",
+        "leetcodeUrl": "https://leetcode.com/problems/sum-of-all-subset-xor-totals/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1863",
+        "difficulty": "Easy"
+      }
+    ],
+    "Backtracking - Permutations": [
+      {
+        "name": "Permutations",
+        "leetcodeUrl": "https://leetcode.com/problems/permutations/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "46",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Next Permutation",
+        "leetcodeUrl": "https://leetcode.com/problems/next-permutation/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "31",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Permutation Sequence",
+        "leetcodeUrl": "https://leetcode.com/problems/permutation-sequence/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "60",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Permutations II",
+        "leetcodeUrl": "https://leetcode.com/problems/permutations-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "47",
+        "difficulty": "Medium"
+      }
+    ],
+    "Backtracking - Combination Sum": [
+      {
+        "name": "Combination Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/combination-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "39",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Combination Sum II",
+        "leetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "40",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Partition to K Equal Sum Subsets",
+        "leetcodeUrl": "https://leetcode.com/problems/partition-to-k-equal-sum-subsets/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "698",
+        "difficulty": "Medium"
+      }
+    ],
+    "Backtracking - Parentheses Generation": [
+      {
+        "name": "Generate Parentheses",
+        "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "22",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Remove Invalid Parentheses",
+        "leetcodeUrl": "https://leetcode.com/problems/remove-invalid-parentheses/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "301",
+        "difficulty": "Hard"
+      }
+    ],
+    "Backtracking - Word Search / Path Finding in Grid": [
+      {
+        "name": "Check if Word Can Be Placed In Crossword",
+        "leetcodeUrl": "https://leetcode.com/problems/check-if-word-can-be-placed-in-crossword/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2018",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Word Search II",
+        "leetcodeUrl": "https://leetcode.com/problems/word-search-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "212",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Word Search",
+        "leetcodeUrl": "https://leetcode.com/problems/word-search/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "79",
+        "difficulty": "Medium"
+      }
+    ],
+    "Backtracking - N-Queens / Constraint Satisfaction": [
+      {
+        "name": "Sudoku Solver",
+        "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "37",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "N-Queens",
+        "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "51",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Matchsticks to Square",
+        "leetcodeUrl": "https://leetcode.com/problems/matchsticks-to-square/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "473",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "N-Queens II",
+        "leetcodeUrl": "https://leetcode.com/problems/n-queens-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "52",
+        "difficulty": "Hard"
+      }
+    ],
+    "Backtracking - Palindrome Partitioning": [
+      {
+        "name": "Palindrome Partitioning",
+        "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "131",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Pseudo-Palindromic Paths in a Binary Tree",
+        "leetcodeUrl": "https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1457",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Palindrome Partitioning II",
+        "leetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "132",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Greedy Patterns": {
+    "Greedy - Interval Merging/Scheduling": [
+      {
+        "name": "Divide Intervals Into Minimum Number of Groups",
+        "leetcodeUrl": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2406",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Insert Interval",
+        "leetcodeUrl": "https://leetcode.com/problems/insert-interval/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "57",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Merge Intervals",
+        "leetcodeUrl": "https://leetcode.com/problems/merge-intervals/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "56",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Non-overlapping Intervals",
+        "leetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "435",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Meeting Rooms",
+        "leetcodeUrl": "https://leetcode.com/problems/meeting-rooms/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "252",
+        "difficulty": "Easy"
+      }
+    ],
+    "Greedy - Line Sweep": [
+      {
+        "name": "Employee Free Time",
+        "leetcodeUrl": "https://leetcode.com/problems/employee-free-time/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "759",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Interval List Intersections",
+        "leetcodeUrl": "https://leetcode.com/problems/interval-list-intersections/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "986",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Partition Labels",
+        "leetcodeUrl": "https://leetcode.com/problems/partition-labels/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "763",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Car Pooling",
+        "leetcodeUrl": "https://leetcode.com/problems/car-pooling/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1094",
+        "difficulty": "Medium"
+      }
+    ],
+    "Greedy - Jump Game Reachability/Minimization": [
+      {
+        "name": "Jump Game II",
+        "leetcodeUrl": "https://leetcode.com/problems/jump-game-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "45",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Jump Game",
+        "leetcodeUrl": "https://leetcode.com/problems/jump-game/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "55",
+        "difficulty": "Medium"
+      }
+    ],
+    "Greedy - Buy/Sell Stock": [
+      {
+        "name": "Best Time to Buy and Sell Stock",
+        "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "121",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Best Time to Buy and Sell Stock II",
+        "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "122",
+        "difficulty": "Medium"
+      }
+    ],
+    "Greedy - Gas Station Circuit": [
+      {
+        "name": "Gas Station",
+        "leetcodeUrl": "https://leetcode.com/problems/gas-station/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "134",
+        "difficulty": "Medium"
+      }
+    ],
+    "Greedy - Task Scheduling (Frequency Based)": [
+      {
+        "name": "Reorganize String",
+        "leetcodeUrl": "https://leetcode.com/problems/reorganize-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "767",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Task Scheduler",
+        "leetcodeUrl": "https://leetcode.com/problems/task-scheduler/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "621",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Distant Barcodes",
+        "leetcodeUrl": "https://leetcode.com/problems/distant-barcodes/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1054",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Dota2 Senate",
+        "leetcodeUrl": "https://leetcode.com/problems/dota2-senate/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "649",
+        "difficulty": "Medium"
+      }
+    ],
+    "Greedy - Sorting Based": [
+      {
+        "name": "Queue Reconstruction by Height",
+        "leetcodeUrl": "https://leetcode.com/problems/queue-reconstruction-by-height/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "406",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Two City Scheduling",
+        "leetcodeUrl": "https://leetcode.com/problems/two-city-scheduling/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1029",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Assign Cookies",
+        "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "455",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Candy",
+        "leetcodeUrl": "https://leetcode.com/problems/candy/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "135",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Hand of Straights",
+        "leetcodeUrl": "https://leetcode.com/problems/hand-of-straights/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "846",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Merge Triplets to Form Target Triplet",
+        "leetcodeUrl": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1899",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Sort an Array",
+        "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "912",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Lemonade Change",
+        "leetcodeUrl": "https://leetcode.com/problems/lemonade-change/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "860",
+        "difficulty": "Easy"
+      }
+    ]
+  },
+  "Binary Search Patterns": {
+    "Binary Search - On Sorted Array/List": [
+      {
+        "name": "Search Insert Position",
+        "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "35",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "First Bad Version",
+        "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "278",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Binary Search",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "704",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Kth Missing Positive Number",
+        "leetcodeUrl": "https://leetcode.com/problems/kth-missing-positive-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1539",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Single Element in a Sorted Array",
+        "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "540",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Search a 2D Matrix",
+        "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "74",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Guess Number Higher or Lower",
+        "leetcodeUrl": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "374",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Sqrt(x)",
+        "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "69",
+        "difficulty": "Easy"
+      }
+    ],
+    "Binary Search - Find Min/Max in Rotated Sorted Array": [
+      {
+        "name": "Peak Index in a Mountain Array",
+        "leetcodeUrl": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "852",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find in Mountain Array",
+        "leetcodeUrl": "https://leetcode.com/problems/find-in-mountain-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1095",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find Minimum in Rotated Sorted Array",
+        "leetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "153",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Search in Rotated Sorted Array",
+        "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "33",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Search in Rotated Sorted Array II",
+        "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "81",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find Peak Element",
+        "leetcodeUrl": "https://leetcode.com/problems/find-peak-element/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "162",
+        "difficulty": "Medium"
+      }
+    ],
+    "Binary Search - On Answer / Condition Function": [
+      {
+        "name": "Koko Eating Bananas",
+        "leetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "875",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimize Max Distance to Gas Station",
+        "leetcodeUrl": "https://leetcode.com/problems/minimize-max-distance-to-gas-station/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "774",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Maximum Candies Allocated to K Children",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-candies-allocated-to-k-children/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2226",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Limit of Balls in a Bag",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-limit-of-balls-in-a-bag/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1760",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Number of Days to Make m Bouquets",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1482",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Capacity To Ship Packages Within D Days",
+        "leetcodeUrl": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1011",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Split Array Largest Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/split-array-largest-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "410",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Minimized Maximum of Products Distributed to Any Store",
+        "leetcodeUrl": "https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2064",
+        "difficulty": "Medium"
+      }
+    ],
+    "Binary Search - Find First/Last Occurrence": [
+      {
+        "name": "Find First and Last Position of Element in Sorted Array",
+        "leetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "34",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find K Closest Elements",
+        "leetcodeUrl": "https://leetcode.com/problems/find-k-closest-elements/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "658",
+        "difficulty": "Medium"
+      }
+    ],
+    "Binary Search - Median and Kth of Two Sorted Arrays": [
+      {
+        "name": "Kth Smallest Element in a Sorted Matrix",
+        "leetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "378",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Median of Two Sorted Arrays",
+        "leetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "4",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find K-th Smallest Pair Distance",
+        "leetcodeUrl": "https://leetcode.com/problems/find-k-th-smallest-pair-distance/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "719",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Stack Patterns": {
+    "Stack - Valid Parentheses Matching": [
+      {
+        "name": "Longest Valid Parentheses",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-valid-parentheses/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "32",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Valid Parentheses",
+        "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "20",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Minimum Add to Make Parentheses Valid",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "921",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Number of Swaps to Make the String Balanced",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1963",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Remove to Make Valid Parentheses",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1249",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Valid Parenthesis String",
+        "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "678",
+        "difficulty": "Medium"
+      }
+    ],
+    "Stack - Monotonic Stack": [
+      {
+        "name": "Daily Temperatures",
+        "leetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "739",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Final Prices With a Special Discount in a Shop",
+        "leetcodeUrl": "https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1475",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Find the Most Competitive Subsequence",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-most-competitive-subsequence/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1673",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Sum of Subarray Minimums",
+        "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "907",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Online Stock Span",
+        "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "901",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Next Greater Element I",
+        "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "496",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Maximum Width Ramp",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-width-ramp/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "962",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Next Greater Element II",
+        "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "503",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Remove K Digits",
+        "leetcodeUrl": "https://leetcode.com/problems/remove-k-digits/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "402",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Car Fleet",
+        "leetcodeUrl": "https://leetcode.com/problems/car-fleet/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "853",
+        "difficulty": "Medium"
+      }
+    ],
+    "Stack - Expression Evaluation (RPN/Infix)": [
+      {
+        "name": "Basic Calculator II",
+        "leetcodeUrl": "https://leetcode.com/problems/basic-calculator-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "227",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Basic Calculator III",
+        "leetcodeUrl": "https://leetcode.com/problems/basic-calculator-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "772",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Basic Calculator",
+        "leetcodeUrl": "https://leetcode.com/problems/basic-calculator/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "224",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Evaluate Reverse Polish Notation",
+        "leetcodeUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "150",
+        "difficulty": "Medium"
+      }
+    ],
+    "Stack - Simulation / Backtracking Helper": [
+      {
+        "name": "Asteroid Collision",
+        "leetcodeUrl": "https://leetcode.com/problems/asteroid-collision/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "735",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Decode String",
+        "leetcodeUrl": "https://leetcode.com/problems/decode-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "394",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Crawler Log Folder",
+        "leetcodeUrl": "https://leetcode.com/problems/crawler-log-folder/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1598",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Simplify Path",
+        "leetcodeUrl": "https://leetcode.com/problems/simplify-path/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "71",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Reconstruct Itinerary",
+        "leetcodeUrl": "https://leetcode.com/problems/reconstruct-itinerary/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "332",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Baseball Game",
+        "leetcodeUrl": "https://leetcode.com/problems/baseball-game/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "682",
+        "difficulty": "Easy"
+      }
+    ],
+    "Stack - Min Stack Design": [
+      {
+        "name": "Online Stock Span",
+        "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "901",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Frequency Stack",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-frequency-stack/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "895",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Min Stack",
+        "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "155",
+        "difficulty": "Medium"
+      }
+    ],
+    "Stack - Largest Rectangle in Histogram": [
+      {
+        "name": "Largest Rectangle in Histogram",
+        "leetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "84",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Maximal Rectangle",
+        "leetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "85",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Bit Manipulation Patterns": {
+    "Bitwise XOR - Finding Single/Missing Number": [
+      {
+        "name": "Single Number",
+        "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "136",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Single Number II",
+        "leetcodeUrl": "https://leetcode.com/problems/single-number-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "137",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find the Difference",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "389",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Missing Number",
+        "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "268",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Sum of Two Integers",
+        "leetcodeUrl": "https://leetcode.com/problems/sum-of-two-integers/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "371",
+        "difficulty": "Medium"
+      }
+    ],
+    "Bitwise AND - Counting Set Bits (Hamming Weight)": [
+      {
+        "name": "Power of Two",
+        "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "231",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Number of 1 Bits",
+        "leetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "191",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Reverse Bits",
+        "leetcodeUrl": "https://leetcode.com/problems/reverse-bits/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "190",
+        "difficulty": "Easy"
+      }
+    ],
+    "Bitwise DP - Counting Bits Optimization": [
+      {
+        "name": "Parallel Courses",
+        "leetcodeUrl": "https://leetcode.com/problems/parallel-courses/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1136",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Counting Bits",
+        "leetcodeUrl": "https://leetcode.com/problems/counting-bits/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "338",
+        "difficulty": "Easy"
+      }
+    ],
+    "Bitwise Operations - Power of Two/Four Check": [
+      {
+        "name": "Power of Four",
+        "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "342",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Power of Two",
+        "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "231",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Pow(x, n)",
+        "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "50",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Bitwise AND of Numbers Range",
+        "leetcodeUrl": "https://leetcode.com/problems/bitwise-and-of-numbers-range/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "201",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Array End",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-array-end/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "3133",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Linked List Manipulation Patterns": {
+    "Linked List - In-place Reversal": [
+      {
+        "name": "Palindrome Linked List",
+        "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "234",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Reverse Linked List II",
+        "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "92",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Reverse Nodes in k-Group",
+        "leetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "25",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Remove Duplicates from Sorted List II",
+        "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "82",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Reverse Linked List",
+        "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "206",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Remove Duplicates from Sorted List",
+        "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "83",
+        "difficulty": "Easy"
+      }
+    ],
+    "Linked List - Merging Two Sorted Lists": [
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "23",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Merge Two Sorted Lists",
+        "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "21",
+        "difficulty": "Easy"
+      }
+    ],
+    "Linked List - Addition of Numbers": [
+      {
+        "name": "Plus One Linked List",
+        "leetcodeUrl": "https://leetcode.com/problems/plus-one-linked-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "369",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Add Two Numbers",
+        "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2",
+        "difficulty": "Medium"
+      }
+    ],
+    "Linked List - Intersection Detection": [
+      {
+        "name": "Intersection of Two Linked Lists",
+        "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "160",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Minimum Index Sum of Two Lists",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-index-sum-of-two-lists/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "599",
+        "difficulty": "Easy"
+      }
+    ],
+    "Linked List - Reordering / Partitioning": [
+      {
+        "name": "Rotate List",
+        "leetcodeUrl": "https://leetcode.com/problems/rotate-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "61",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Partition List",
+        "leetcodeUrl": "https://leetcode.com/problems/partition-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "86",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Swap Nodes in Pairs",
+        "leetcodeUrl": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "24",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Reorder List",
+        "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "143",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Odd Even Linked List",
+        "leetcodeUrl": "https://leetcode.com/problems/odd-even-linked-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "328",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Insert Greatest Common Divisors in Linked List",
+        "leetcodeUrl": "https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2807",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Array/Matrix Manipulation Patterns": {
+    "Array/Matrix - In-place Rotation": [
+      {
+        "name": "Rotate Array",
+        "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "189",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Rotate Image",
+        "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "48",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Transpose Matrix",
+        "leetcodeUrl": "https://leetcode.com/problems/transpose-matrix/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "867",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Concatenation of Array",
+        "leetcodeUrl": "https://leetcode.com/problems/concatenation-of-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1929",
+        "difficulty": "Easy"
+      }
+    ],
+    "Array/Matrix - Spiral Traversal": [
+      {
+        "name": "Spiral Matrix",
+        "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "54",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Spiral Matrix IV",
+        "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix-iv/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2326",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Spiral Matrix II",
+        "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "59",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Spiral Matrix III",
+        "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "885",
+        "difficulty": "Medium"
+      }
+    ],
+    "Array/Matrix - Set Matrix Zeroes (In-place Marking)": [
+      {
+        "name": "Set Matrix Zeroes",
+        "leetcodeUrl": "https://leetcode.com/problems/set-matrix-zeroes/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "73",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Game of Life",
+        "leetcodeUrl": "https://leetcode.com/problems/game-of-life/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "289",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Diagonal Traverse",
+        "leetcodeUrl": "https://leetcode.com/problems/diagonal-traverse/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "498",
+        "difficulty": "Medium"
+      }
+    ],
+    "Array - Product Except Self (Prefix/Suffix Products)": [
+      {
+        "name": "Product of Array Except Self",
+        "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "238",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Mountain in Array",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-mountain-in-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "845",
+        "difficulty": "Medium"
+      }
+    ],
+    "Array - Plus One (Handling Carry)": [
+      {
+        "name": "Multiply Strings",
+        "leetcodeUrl": "https://leetcode.com/problems/multiply-strings/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "43",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Add Binary",
+        "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "67",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Plus One",
+        "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "66",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Add to Array-Form of Integer",
+        "leetcodeUrl": "https://leetcode.com/problems/add-to-array-form-of-integer/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "989",
+        "difficulty": "Easy"
+      }
+    ],
+    "Array - Merge Sorted Array (In-place from End)": [
+      {
+        "name": "Squares of a Sorted Array",
+        "leetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "977",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Merge Sorted Array",
+        "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "88",
+        "difficulty": "Easy"
+      }
+    ],
+    "Array - Cyclic Sort": [
+      {
+        "name": "Missing Number",
+        "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "268",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Find the Duplicate Number",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "287",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "First Missing Positive",
+        "leetcodeUrl": "https://leetcode.com/problems/first-missing-positive/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "41",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find All Numbers Disappeared in an Array",
+        "leetcodeUrl": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "448",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Find All Duplicates in an Array",
+        "leetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "442",
+        "difficulty": "Medium"
+      }
+    ],
+    "Hashing - Frequency Map / Counting": [
+      {
+        "name": "Two Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Group Anagrams",
+        "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "49",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Top K Frequent Elements",
+        "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "347",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Valid Anagram",
+        "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "242",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Sort Characters By Frequency",
+        "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "451",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Task Scheduler",
+        "leetcodeUrl": "https://leetcode.com/problems/task-scheduler/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "621",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Majority Element",
+        "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "169",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Majority Element II",
+        "leetcodeUrl": "https://leetcode.com/problems/majority-element-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "229",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Subarray Sum Equals K",
+        "leetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "560",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find the Town Judge",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-town-judge/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "997",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Verifying an Alien Dictionary",
+        "leetcodeUrl": "https://leetcode.com/problems/verifying-an-alien-dictionary/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "953",
+        "difficulty": "Easy"
+      }
+    ],
+    "Hashing - Previously Seen / Existence Check": [
+      {
+        "name": "Happy Number",
+        "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "202",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Intersection of Two Arrays",
+        "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "349",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Contains Duplicate II",
+        "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "219",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Longest Substring Without Repeating Characters",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "3",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find the Duplicate Number",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "287",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Linked List Cycle",
+        "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "141",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Contains Duplicate",
+        "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "217",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Valid Sudoku",
+        "leetcodeUrl": "https://leetcode.com/problems/valid-sudoku/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "36",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Consecutive Sequence",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "128",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design HashSet",
+        "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "705",
+        "difficulty": "Easy"
+      }
+    ],
+    "Prefix Sum - Subarray Sum / Range Query": [
+      {
+        "name": "Product of Array Except Self",
+        "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "238",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Size Subarray Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "209",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Max Consecutive Ones III",
+        "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1004",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Split Array Largest Sum",
+        "leetcodeUrl": "https://leetcode.com/problems/split-array-largest-sum/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "410",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Product of the Last K Numbers",
+        "leetcodeUrl": "https://leetcode.com/problems/product-of-the-last-k-numbers/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1352",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Frequency of the Most Frequent Element",
+        "leetcodeUrl": "https://leetcode.com/problems/frequency-of-the-most-frequent-element/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1838",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Range Sum Query 2D - Immutable",
+        "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-2d-immutable/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "304",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "String Manipulation Patterns": {
+    "String - Palindrome Check (Two Pointers / Reverse)": [
+      {
+        "name": "Valid Palindrome II",
+        "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "680",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Valid Palindrome",
+        "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "125",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Palindrome Number",
+        "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "9",
+        "difficulty": "Easy"
+      }
+    ],
+    "String - Anagram Check (Frequency Count/Sort)": [
+      {
+        "name": "Valid Anagram",
+        "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "242",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Group Anagrams",
+        "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "49",
+        "difficulty": "Medium"
+      }
+    ],
+    "String - Roman to Integer Conversion/ String to Integer (atoi)": [
+      {
+        "name": "String to Integer (atoi)",
+        "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "8",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Roman to Integer",
+        "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "13",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Integer to Roman",
+        "leetcodeUrl": "https://leetcode.com/problems/integer-to-roman/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "12",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Excel Sheet Column Title",
+        "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "168",
+        "difficulty": "Easy"
+      }
+    ],
+    "String - Multiply Strings/Add Strings (Manual Simulation)": [
+      {
+        "name": "Multiply Strings",
+        "leetcodeUrl": "https://leetcode.com/problems/multiply-strings/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "43",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Add Strings",
+        "leetcodeUrl": "https://leetcode.com/problems/add-strings/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "415",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Add Binary",
+        "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "67",
+        "difficulty": "Easy"
+      }
+    ],
+    "String Matching - Naive / KMP / Rabin-Karp": [
+      {
+        "name": "Find Beautiful Indices in the Given Array II",
+        "leetcodeUrl": "https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "3008",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Rotate String",
+        "leetcodeUrl": "https://leetcode.com/problems/rotate-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "796",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Repeated String Match",
+        "leetcodeUrl": "https://leetcode.com/problems/repeated-string-match/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "686",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Shortest Palindrome",
+        "leetcodeUrl": "https://leetcode.com/problems/shortest-palindrome/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "214",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find the Index of the First Occurrence in a String",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "28",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Longest Common Prefix",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "14",
+        "difficulty": "Easy"
+      }
+    ],
+    "String - Repeated Substring Pattern Detection": [
+      {
+        "name": "Find the Index of the First Occurrence in a String",
+        "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "28",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Repeated String Match",
+        "leetcodeUrl": "https://leetcode.com/problems/repeated-string-match/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "686",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Repeated Substring Pattern",
+        "leetcodeUrl": "https://leetcode.com/problems/repeated-substring-pattern/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "459",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Greatest Common Divisor of Strings",
+        "leetcodeUrl": "https://leetcode.com/problems/greatest-common-divisor-of-strings/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1071",
+        "difficulty": "Easy"
+      }
+    ]
+  },
+  "Design Patterns": {
+    "Design (General/Specific)": [
+      {
+        "name": "LFU Cache",
+        "leetcodeUrl": "https://leetcode.com/problems/lfu-cache/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "460",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Design Circular Queue",
+        "leetcodeUrl": "https://leetcode.com/problems/design-circular-queue/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "622",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Min Stack",
+        "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "155",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find Median from Data Stream",
+        "leetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "295",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Moving Average from Data Stream",
+        "leetcodeUrl": "https://leetcode.com/problems/moving-average-from-data-stream/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "346",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Tweet Counts Per Frequency",
+        "leetcodeUrl": "https://leetcode.com/problems/tweet-counts-per-frequency/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1348",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Encode and Decode Strings",
+        "leetcodeUrl": "https://leetcode.com/problems/encode-and-decode-strings/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "271",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design Most Recently Used Queue",
+        "leetcodeUrl": "https://leetcode.com/problems/design-most-recently-used-queue/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1756",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design Hit Counter",
+        "leetcodeUrl": "https://leetcode.com/problems/design-hit-counter/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "362",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design HashMap",
+        "leetcodeUrl": "https://leetcode.com/problems/design-hashmap/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "706",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Design a Stack With Increment Operation",
+        "leetcodeUrl": "https://leetcode.com/problems/design-a-stack-with-increment-operation/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1381",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Flatten Nested List Iterator",
+        "leetcodeUrl": "https://leetcode.com/problems/flatten-nested-list-iterator/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "341",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "All O`one Data Structure",
+        "leetcodeUrl": "https://leetcode.com/problems/all-oone-data-structure/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "432",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Detect Squares",
+        "leetcodeUrl": "https://leetcode.com/problems/detect-squares/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2013",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design a Text Editor",
+        "leetcodeUrl": "https://leetcode.com/problems/design-a-text-editor/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2296",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Design Compressed String Iterator",
+        "leetcodeUrl": "https://leetcode.com/problems/design-compressed-string-iterator/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "604",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Design Search Autocomplete System",
+        "leetcodeUrl": "https://leetcode.com/problems/design-search-autocomplete-system/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "642",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Flatten 2D Vector",
+        "leetcodeUrl": "https://leetcode.com/problems/flatten-2d-vector/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "251",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Smallest Number in Infinite Set",
+        "leetcodeUrl": "https://leetcode.com/problems/smallest-number-in-infinite-set/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2336",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Snapshot Array",
+        "leetcodeUrl": "https://leetcode.com/problems/snapshot-array/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1146",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Stock Price Fluctuation",
+        "leetcodeUrl": "https://leetcode.com/problems/stock-price-fluctuation/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2034",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Range Module",
+        "leetcodeUrl": "https://leetcode.com/problems/range-module/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "715",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Product of the Last K Numbers",
+        "leetcodeUrl": "https://leetcode.com/problems/product-of-the-last-k-numbers/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1352",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Time Based Key-Value Store",
+        "leetcodeUrl": "https://leetcode.com/problems/time-based-key-value-store/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "981",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Logger Rate Limiter",
+        "leetcodeUrl": "https://leetcode.com/problems/logger-rate-limiter/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "359",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Design Phone Directory",
+        "leetcodeUrl": "https://leetcode.com/problems/design-phone-directory/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "379",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design Snake Game",
+        "leetcodeUrl": "https://leetcode.com/problems/design-snake-game/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "353",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "RLE Iterator",
+        "leetcodeUrl": "https://leetcode.com/problems/rle-iterator/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "900",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Implement Stack using Queues",
+        "leetcodeUrl": "https://leetcode.com/problems/implement-stack-using-queues/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "225",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "LRU Cache",
+        "leetcodeUrl": "https://leetcode.com/problems/lru-cache/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "146",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Insert Delete GetRandom O(1)",
+        "leetcodeUrl": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "380",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Implement Queue using Stacks",
+        "leetcodeUrl": "https://leetcode.com/problems/implement-queue-using-stacks/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "232",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Design Circular Deque",
+        "leetcodeUrl": "https://leetcode.com/problems/design-circular-deque/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "641",
+        "difficulty": "Medium"
+      }
+    ],
+    "Tries": [
+      {
+        "name": "Implement Trie (Prefix Tree)",
+        "leetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "208",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design Add and Search Words Data Structure",
+        "leetcodeUrl": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "211",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design Search Autocomplete System",
+        "leetcodeUrl": "https://leetcode.com/problems/design-search-autocomplete-system/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "642",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Longest Word in Dictionary",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-word-in-dictionary/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "",
+        "difficulty": "Easy"
+      },
+      {
+        "name": "Word Squares",
+        "leetcodeUrl": "https://leetcode.com/problems/word-squares/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "425",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Prefix and Suffix Search",
+        "leetcodeUrl": "https://leetcode.com/problems/prefix-and-suffix-search/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "745",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Replace Words",
+        "leetcodeUrl": "https://leetcode.com/problems/replace-words/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "648",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Extra Characters in a String",
+        "leetcodeUrl": "https://leetcode.com/problems/extra-characters-in-a-string/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2707",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Segment Tree & Fenwick Tree Patterns": {
+    "Segment Tree - Range Sum with Point Update": [
+      {
+        "name": "Longest Increasing Subsequence II",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2407",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Range Module",
+        "leetcodeUrl": "https://leetcode.com/problems/range-module/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "715",
+        "difficulty": "Hard"
+      }
+    ],
+    "Fenwick Tree (BIT) - Prefix Queries / Inversions": [
+      {
+        "name": "Longest Increasing Subsequence II",
+        "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence-ii/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "2407",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Design Most Recently Used Queue",
+        "leetcodeUrl": "https://leetcode.com/problems/design-most-recently-used-queue/",
+        "source": "https://thita.ai/dsa-patterns-sheet",
+        "leetcodeId": "1756",
+        "difficulty": "Medium"
+      }
+    ]
+  }
+}

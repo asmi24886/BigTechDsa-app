@@ -1,17 +1,10 @@
 {
-  "name": "cs-topics-organizer",
+  "name": "big-tech-dsa",
   "version": "1.0.0",
-  "description": "",
-  "main": "parse.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
+  "private": true,
   "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
-    "cheerio": "^1.2.0",
-    "puppeteer": "^24.42.0"
+  "scripts": {
+    "build:data": "node scripts/build-data.js",
+    "check": "node scripts/build-data.js --check"
   }
 }

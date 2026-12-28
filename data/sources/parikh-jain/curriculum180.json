@@ -1,0 +1,1334 @@
+{
+  "Arrays/Hashing": {
+    "Arrays/Hashing": [
+      {
+        "name": "Two Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum/"
+      },
+      {
+        "name": "Contains Duplicate",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "217",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/contains-duplicate/"
+      },
+      {
+        "name": "Valid Anagram",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "242",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-anagram/"
+      },
+      {
+        "name": "Group Anagrams",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "49",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/group-anagrams/"
+      },
+      {
+        "name": "Top K Frequent Elements",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "347",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/"
+      },
+      {
+        "name": "Product of Array Except Self",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "238",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/"
+      },
+      {
+        "name": "Longest Consecutive Sequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "128",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/"
+      },
+      {
+        "name": "Valid Sudoku",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "36",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-sudoku/"
+      },
+      {
+        "name": "Majority Element",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "169",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/majority-element/"
+      },
+      {
+        "name": "Sort Colors",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "75",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sort-colors/"
+      }
+    ]
+  },
+  "Two Pointers": {
+    "Two Pointers": [
+      {
+        "name": "Valid Palindrome",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "125",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-palindrome/"
+      },
+      {
+        "name": "Two Sum II - Input Array Is Sorted",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "167",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+      },
+      {
+        "name": "3Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "15",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/3sum/"
+      },
+      {
+        "name": "Container With Most Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "11",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/container-with-most-water/"
+      },
+      {
+        "name": "Trapping Rain Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "42",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/"
+      },
+      {
+        "name": "Move Zeroes",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "283",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/move-zeroes/"
+      },
+      {
+        "name": "Remove Duplicates from Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "26",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+      },
+      {
+        "name": "Reverse String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "344",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-string/"
+      },
+      {
+        "name": "Squares of a Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "977",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/squares-of-a-sorted-array/"
+      },
+      {
+        "name": "Is Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "392",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/is-subsequence/"
+      }
+    ]
+  },
+  "Sliding Window": {
+    "Sliding Window": [
+      {
+        "name": "Best Time to Buy and Sell Stock",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "121",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+      },
+      {
+        "name": "Longest Substring Without Repeating Characters",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "3",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+      },
+      {
+        "name": "Longest Repeating Character Replacement",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "424",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+      },
+      {
+        "name": "Permutation in String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "567",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutation-in-string/"
+      },
+      {
+        "name": "Minimum Window Substring",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "76",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/"
+      },
+      {
+        "name": "Sliding Window Maximum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "239",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/"
+      },
+      {
+        "name": "Minimum Size Subarray Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "209",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/"
+      },
+      {
+        "name": "Max Consecutive Ones III",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1004",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/"
+      },
+      {
+        "name": "Fruit Into Baskets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "904",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/"
+      },
+      {
+        "name": "Find All Anagrams in a String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "438",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-all-anagrams-in-a-string/"
+      }
+    ]
+  },
+  "Prefix Sum": {
+    "Prefix Sum": [
+      {
+        "name": "Subarray Sum Equals K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "560",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/"
+      },
+      {
+        "name": "Range Sum Query - Immutable",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "303",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/"
+      },
+      {
+        "name": "Range Sum Query 2D - Immutable",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "304",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/range-sum-query-2d-immutable/"
+      },
+      {
+        "name": "Contiguous Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "525",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/contiguous-array/"
+      },
+      {
+        "name": "Subarray Sums Divisible by K",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "974",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subarray-sums-divisible-by-k/"
+      },
+      {
+        "name": "Continuous Subarray Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "523",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/continuous-subarray-sum/"
+      },
+      {
+        "name": "Find Pivot Index",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "724",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-pivot-index/"
+      },
+      {
+        "name": "Binary Subarrays With Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "930",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/"
+      },
+      {
+        "name": "XOR Queries of a Subarray",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1310",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/xor-queries-of-a-subarray/"
+      },
+      {
+        "name": "Sum of All Odd Length Subarrays",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1588",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sum-of-all-odd-length-subarrays/"
+      }
+    ]
+  },
+  "Linked Lists": {
+    "Linked Lists": [
+      {
+        "name": "Reverse Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "206",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/"
+      },
+      {
+        "name": "Merge Two Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "21",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/"
+      },
+      {
+        "name": "Linked List Cycle",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "141",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/"
+      },
+      {
+        "name": "Linked List Cycle II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "142",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/linked-list-cycle-ii/"
+      },
+      {
+        "name": "Remove Nth Node From End of List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "19",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+      },
+      {
+        "name": "Reorder List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "143",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reorder-list/"
+      },
+      {
+        "name": "Add Two Numbers",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "2",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/add-two-numbers/"
+      },
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "23",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/"
+      },
+      {
+        "name": "Reverse Nodes in k-Group",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "25",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/"
+      },
+      {
+        "name": "Copy List with Random Pointer",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "138",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+      }
+    ]
+  },
+  "Stack/Queue": {
+    "Stack/Queue": [
+      {
+        "name": "Valid Parentheses",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "20",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-parentheses/"
+      },
+      {
+        "name": "Min Stack",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "155",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/min-stack/"
+      },
+      {
+        "name": "Evaluate Reverse Polish Notation",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "150",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/"
+      },
+      {
+        "name": "Decode String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "394",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/decode-string/"
+      },
+      {
+        "name": "Daily Temperatures",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "739",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/daily-temperatures/"
+      },
+      {
+        "name": "Largest Rectangle in Histogram",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "84",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+      },
+      {
+        "name": "Car Fleet",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "853",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/car-fleet/"
+      },
+      {
+        "name": "Simplify Path",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "71",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/simplify-path/"
+      },
+      {
+        "name": "Implement Queue using Stacks",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "232",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/implement-queue-using-stacks/"
+      },
+      {
+        "name": "Implement Stack using Queues",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "225",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/implement-stack-using-queues/"
+      }
+    ]
+  },
+  "Binary Search": {
+    "Binary Search": [
+      {
+        "name": "Binary Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "704",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-search/"
+      },
+      {
+        "name": "Search Insert Position",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "35",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-insert-position/"
+      },
+      {
+        "name": "Search a 2D Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "74",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/"
+      },
+      {
+        "name": "Find Minimum in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "153",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Search in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "33",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+      },
+      {
+        "name": "Koko Eating Bananas",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "875",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/"
+      },
+      {
+        "name": "Capacity To Ship Packages Within D Days",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1011",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/"
+      },
+      {
+        "name": "Split Array Largest Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "410",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/split-array-largest-sum/"
+      },
+      {
+        "name": "Median of Two Sorted Arrays",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "4",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+      },
+      {
+        "name": "Find Peak Element",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "162",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-peak-element/"
+      }
+    ]
+  },
+  "Intervals": {
+    "Intervals": [
+      {
+        "name": "Merge Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "56",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-intervals/"
+      },
+      {
+        "name": "Insert Interval",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "57",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/insert-interval/"
+      },
+      {
+        "name": "Non-overlapping Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "435",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/"
+      },
+      {
+        "name": "Minimum Number of Arrows to Burst Balloons",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "452",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/"
+      },
+      {
+        "name": "Interval List Intersections",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "986",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/interval-list-intersections/"
+      },
+      {
+        "name": "Remove Covered Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1288",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-covered-intervals/"
+      },
+      {
+        "name": "Car Pooling",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1094",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/car-pooling/"
+      },
+      {
+        "name": "Corporate Flight Bookings",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1109",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/corporate-flight-bookings/"
+      },
+      {
+        "name": "Minimum Interval to Include Each Query",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1851",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-interval-to-include-each-query/"
+      },
+      {
+        "name": "My Calendar I",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "729",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/my-calendar-i/"
+      }
+    ]
+  },
+  "Trees/BST": {
+    "Trees/BST": [
+      {
+        "name": "Maximum Depth of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "104",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+      },
+      {
+        "name": "Same Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "100",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/same-tree/"
+      },
+      {
+        "name": "Invert Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "226",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/invert-binary-tree/"
+      },
+      {
+        "name": "Binary Tree Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "102",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+      },
+      {
+        "name": "Validate Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "98",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/"
+      },
+      {
+        "name": "Kth Smallest Element in a BST",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "230",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+      },
+      {
+        "name": "Lowest Common Ancestor of a Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "236",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+      },
+      {
+        "name": "Binary Tree Maximum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "124",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+      },
+      {
+        "name": "Serialize and Deserialize Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "297",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+      },
+      {
+        "name": "Find Mode in Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "501",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-mode-in-binary-search-tree/"
+      }
+    ]
+  },
+  "Heaps": {
+    "Heaps": [
+      {
+        "name": "Kth Largest Element in an Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "215",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+      },
+      {
+        "name": "K Closest Points to Origin",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "973",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/"
+      },
+      {
+        "name": "Kth Largest Element in a Stream",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "703",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+      },
+      {
+        "name": "Find Median from Data Stream",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "295",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/"
+      },
+      {
+        "name": "Task Scheduler",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "621",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/task-scheduler/"
+      },
+      {
+        "name": "Last Stone Weight",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1046",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/last-stone-weight/"
+      },
+      {
+        "name": "Reorganize String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "767",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reorganize-string/"
+      },
+      {
+        "name": "IPO",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "502",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/ipo/"
+      },
+      {
+        "name": "Find K Pairs with Smallest Sums",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "373",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/"
+      },
+      {
+        "name": "Top K Frequent Words",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "692",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/top-k-frequent-words/"
+      }
+    ]
+  },
+  "Backtracking": {
+    "Backtracking": [
+      {
+        "name": "Permutations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "46",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutations/"
+      },
+      {
+        "name": "Permutations II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "47",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutations-ii/"
+      },
+      {
+        "name": "Subsets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "78",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets/"
+      },
+      {
+        "name": "Subsets II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "90",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets-ii/"
+      },
+      {
+        "name": "Combination Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "39",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum/"
+      },
+      {
+        "name": "Combination Sum II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "40",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/"
+      },
+      {
+        "name": "Letter Combinations of a Phone Number",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "17",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+      },
+      {
+        "name": "Word Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "79",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search/"
+      },
+      {
+        "name": "Palindrome Partitioning",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "131",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/"
+      },
+      {
+        "name": "N-Queens",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "51",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/n-queens/"
+      }
+    ]
+  },
+  "Graph BFS/DFS": {
+    "Graph BFS/DFS": [
+      {
+        "name": "Number of Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "200",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-islands/"
+      },
+      {
+        "name": "Max Area of Island",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "695",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/max-area-of-island/"
+      },
+      {
+        "name": "Flood Fill",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "733",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/flood-fill/"
+      },
+      {
+        "name": "Rotting Oranges",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "994",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotting-oranges/"
+      },
+      {
+        "name": "Shortest Path in Binary Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1091",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-path-in-binary-matrix/"
+      },
+      {
+        "name": "Number of Closed Islands",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1254",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-closed-islands/"
+      },
+      {
+        "name": "Surrounded Regions",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "130",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/surrounded-regions/"
+      },
+      {
+        "name": "Clone Graph",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "133",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/clone-graph/"
+      },
+      {
+        "name": "Pacific Atlantic Water Flow",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "417",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/pacific-atlantic-water-flow/"
+      },
+      {
+        "name": "Is Graph Bipartite?",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "785",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/is-graph-bipartite/"
+      }
+    ]
+  },
+  "Topo Sort/DSU": {
+    "Topo Sort/DSU": [
+      {
+        "name": "Course Schedule",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "207",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule/"
+      },
+      {
+        "name": "Course Schedule II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "210",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/"
+      },
+      {
+        "name": "Find Eventual Safe States",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "802",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/"
+      },
+      {
+        "name": "Course Schedule IV",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1462",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/course-schedule-iv/"
+      },
+      {
+        "name": "Sort Items by Groups Respecting Dependencies",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1203",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/"
+      },
+      {
+        "name": "Number of Provinces",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "547",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-provinces/"
+      },
+      {
+        "name": "Redundant Connection",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "684",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/redundant-connection/"
+      },
+      {
+        "name": "Number of Operations to Make Network Connected",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1319",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/"
+      },
+      {
+        "name": "Remove Max Number of Edges to Keep Graph Fully Traversable",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1579",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/"
+      },
+      {
+        "name": "Satisfiability of Equality Equations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "990",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/satisfiability-of-equality-equations/"
+      }
+    ]
+  },
+  "Shortest Path": {
+    "Shortest Path": [
+      {
+        "name": "Network Delay Time",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "743",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/network-delay-time/"
+      },
+      {
+        "name": "Cheapest Flights Within K Stops",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "787",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+      },
+      {
+        "name": "Path with Maximum Probability",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1514",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-with-maximum-probability/"
+      },
+      {
+        "name": "Path With Minimum Effort",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1631",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/"
+      },
+      {
+        "name": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1334",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/"
+      },
+      {
+        "name": "Number of Ways to Arrive at Destination",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1976",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/"
+      },
+      {
+        "name": "Swim in Rising Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "778",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/swim-in-rising-water/"
+      },
+      {
+        "name": "Minimum Cost to Make at Least One Valid Path in a Grid",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1368",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/"
+      },
+      {
+        "name": "Minimum Obstacle Removal to Reach Corner",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "2290",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/"
+      },
+      {
+        "name": "Minimum Cost to Reach Destination in Time",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1928",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time/"
+      }
+    ]
+  },
+  "Greedy": {
+    "Greedy": [
+      {
+        "name": "Jump Game",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "55",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game/"
+      },
+      {
+        "name": "Jump Game II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "45",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game-ii/"
+      },
+      {
+        "name": "Gas Station",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "134",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/gas-station/"
+      },
+      {
+        "name": "Candy",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "135",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/candy/"
+      },
+      {
+        "name": "Partition Labels",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "763",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/partition-labels/"
+      },
+      {
+        "name": "Valid Parenthesis String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "678",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/"
+      },
+      {
+        "name": "Hand of Straights",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "846",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/hand-of-straights/"
+      },
+      {
+        "name": "Boats to Save People",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "881",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/"
+      },
+      {
+        "name": "Two City Scheduling",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1029",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-city-scheduling/"
+      },
+      {
+        "name": "Queue Reconstruction by Height",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "406",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/queue-reconstruction-by-height/"
+      }
+    ]
+  },
+  "1D DP": {
+    "1D DP": [
+      {
+        "name": "Climbing Stairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "70",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/climbing-stairs/"
+      },
+      {
+        "name": "House Robber",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "198",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber/"
+      },
+      {
+        "name": "House Robber II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "213",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber-ii/"
+      },
+      {
+        "name": "Coin Change",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "322",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/coin-change/"
+      },
+      {
+        "name": "Perfect Squares",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "279",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/perfect-squares/"
+      },
+      {
+        "name": "Longest Increasing Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "300",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/"
+      },
+      {
+        "name": "Maximum Product Subarray",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "152",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/"
+      },
+      {
+        "name": "Word Break",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "139",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-break/"
+      },
+      {
+        "name": "Decode Ways",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "91",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/decode-ways/"
+      },
+      {
+        "name": "Min Cost Climbing Stairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "746",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/"
+      }
+    ]
+  },
+  "2D/String DP": {
+    "2D/String DP": [
+      {
+        "name": "Unique Paths",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "62",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/unique-paths/"
+      },
+      {
+        "name": "Unique Paths II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "63",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/"
+      },
+      {
+        "name": "Minimum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "64",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/"
+      },
+      {
+        "name": "Maximal Square",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "221",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximal-square/"
+      },
+      {
+        "name": "Longest Common Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1143",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/"
+      },
+      {
+        "name": "Edit Distance",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "72",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/edit-distance/"
+      },
+      {
+        "name": "Distinct Subsequences",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "115",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/distinct-subsequences/"
+      },
+      {
+        "name": "Delete Operation for Two Strings",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "583",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/delete-operation-for-two-strings/"
+      },
+      {
+        "name": "Interleaving String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "97",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/interleaving-string/"
+      },
+      {
+        "name": "Minimum Insertion Steps to Make a String Palindrome",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1312",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/"
+      }
+    ]
+  },
+  "Tries/Bits": {
+    "Tries/Bits": [
+      {
+        "name": "Implement Trie (Prefix Tree)",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "208",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+      },
+      {
+        "name": "Design Add and Search Words Data Structure",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "211",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/design-add-and-search-words-data-structure/"
+      },
+      {
+        "name": "Word Search II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "212",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search-ii/"
+      },
+      {
+        "name": "Replace Words",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "648",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/replace-words/"
+      },
+      {
+        "name": "Map Sum Pairs",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "677",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/map-sum-pairs/"
+      },
+      {
+        "name": "Search Suggestions System",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "1268",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-suggestions-system/"
+      },
+      {
+        "name": "Single Number",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "136",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/single-number/"
+      },
+      {
+        "name": "Single Number II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "137",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/single-number-ii/"
+      },
+      {
+        "name": "Number of 1 Bits",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "191",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/"
+      },
+      {
+        "name": "Counting Bits",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_zero-to-hired-dsa-curriculum-all-free-resources-activity-7496448454378799104-Hbjw",
+        "leetcodeId": "338",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/counting-bits/"
+      }
+    ]
+  }
+}

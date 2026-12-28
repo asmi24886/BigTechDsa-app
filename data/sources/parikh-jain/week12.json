@@ -1,0 +1,806 @@
+{
+  "Arrays": {
+    "Arrays": [
+      {
+        "name": "First Missing Positive",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/first-missing-positive/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Rotate Array",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Product of Array Except Self",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Best Time to Buy and Sell Stock II",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Number of Zero-Filled Subarrays",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-zero-filled-subarrays/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Increasing Triplet Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/increasing-triplet-subsequence/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Strings": {
+    "Strings": [
+      {
+        "name": "Guess the Word",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/guess-the-word/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Zigzag Conversion",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/zigzag-conversion/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Reverse Words in a String",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Two Pointers": {
+    "Two Pointers": [
+      {
+        "name": "Trapping Rain Water",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Two Sum II - Input Array Is Sorted",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Container With Most Water",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/container-with-most-water/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "3Sum",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/3sum/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Sliding Window – Fixed Size": {
+    "Sliding Window – Fixed Size": [
+      {
+        "name": "Substring with Concatenation of All Words",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/substring-with-concatenation-of-all-words/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find All Anagrams in a String",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Permutation in String",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Sum of Distinct Subarrays With Length K",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Sliding Window – Dynamic Size": {
+    "Sliding Window – Dynamic Size": [
+      {
+        "name": "Minimum Window Substring",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Longest Substring Without Repeating Characters",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Repeating Character Replacement",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Minimum Size Subarray Sum",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Max Consecutive Ones III",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "LinkedList In-place Reversal": {
+    "LinkedList In-place Reversal": [
+      {
+        "name": "Reverse Nodes in k-Group",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Reverse Linked List II",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-linked-list-ii/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Stacks": {
+    "Stacks": [
+      {
+        "name": "Longest Valid Parentheses",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-valid-parentheses/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Min Stack",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/min-stack/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Remove Duplicate Letters",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-duplicate-letters/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Removing Stars From a String",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/removing-stars-from-a-string/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Evaluate Reverse Polish Notation",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Basic Calculator II",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/basic-calculator-ii/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Monotonic Stack": {
+    "Monotonic Stack": [
+      {
+        "name": "Number of Visible People in a Queue",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/number-of-visible-people-in-a-queue/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Largest Rectangle in Histogram",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Daily Temperatures",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Online Stock Span",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "132 Pattern",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/132-pattern/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Merge Sort": {
+    "Merge Sort": [
+      {
+        "name": "Reverse Pairs",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Sort List",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sort-list/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Binary Search": {
+    "Binary Search": [
+      {
+        "name": "Find in Mountain Array",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-in-mountain-array/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Median of Two Sorted Arrays",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Find First and Last Position of Element in Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Search in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find Peak Element",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-peak-element/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Random Pick with Weight",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/random-pick-with-weight/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Koko Eating Bananas",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Find Minimum in Rotated Sorted Array",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Search a 2D Matrix",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Backtracking": {
+    "Backtracking": [
+      {
+        "name": "N-Queens",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/n-queens/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Generate Parentheses",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/generate-parentheses/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Permutations",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutations/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Subsets",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Combination Sum",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Combination Sum II",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Letter Combinations of a Phone Number",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Palindrome Partitioning",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Tree Traversal – Pre Order": {
+    "Tree Traversal – Pre Order": [
+      {
+        "name": "Serialize and Deserialize Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Path Sum III",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/path-sum-iii/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum Difference Between Node and Ancestor",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Construct Binary Tree from Preorder and Inorder Traversal",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Construct Binary Tree from Inorder and Postorder Traversal",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Tries": {
+    "Tries": [
+      {
+        "name": "Word Search II",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search-ii/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Implement Trie (Prefix Tree)",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Design Add and Search Words Data Structure",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Search Suggestions System",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/search-suggestions-system/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Longest Word in Dictionary",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-word-in-dictionary/",
+        "difficulty": "Medium"
+      },
+      {
+        "name": "Maximum XOR of Two Numbers in an Array",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+        "difficulty": "Medium"
+      }
+    ]
+  },
+  "Two Heaps": {
+    "Two Heaps": [
+      {
+        "name": "Find Median from Data Stream",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "IPO",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/ipo/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Sliding Window Median",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sliding-window-median/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "K-Way Merge": {
+    "K-Way Merge": [
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Smallest Range Covering Elements from K Lists",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Data Structure Design": {
+    "Data Structure Design": [
+      {
+        "name": "Maximum Frequency Stack",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-frequency-stack/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Greedy": {
+    "Greedy": [
+      {
+        "name": "Minimum Cost to Hire K Workers",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-hire-k-workers/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Candy",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/candy/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Minimum Number of Refueling Stops",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-number-of-refueling-stops/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "DFS": {
+    "DFS": [
+      {
+        "name": "Making A Large Island",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/making-a-large-island/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "BFS": {
+    "BFS": [
+      {
+        "name": "Shortest Path in a Grid with Obstacles Elimination",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Bus Routes",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/bus-routes/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Word Ladder",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-ladder/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Topological Sort": {
+    "Topological Sort": [
+      {
+        "name": "Sort Items by Groups Respecting Dependencies",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Union Find": {
+    "Union Find": [
+      {
+        "name": "Minimize Malware Spread",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimize-malware-spread/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Shortest Path": {
+    "Shortest Path": [
+      {
+        "name": "Swim in Rising Water",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/swim-in-rising-water/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Eulerian Circuit": {
+    "Eulerian Circuit": [
+      {
+        "name": "Reconstruct Itinerary",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reconstruct-itinerary/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Cracking the Safe",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/cracking-the-safe/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "Longest Increasing Subsequence DP": {
+    "Longest Increasing Subsequence DP": [
+      {
+        "name": "Russian Doll Envelopes",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/russian-doll-envelopes/",
+        "difficulty": "Hard"
+      }
+    ]
+  },
+  "2D (Grid) DP": {
+    "2D (Grid) DP": [
+      {
+        "name": "Burst Balloons",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/burst-balloons/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Maximum Profit in Job Scheduling",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-profit-in-job-scheduling/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Cherry Pickup",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/cherry-pickup/",
+        "difficulty": "Hard"
+      },
+      {
+        "name": "Longest Increasing Path in a Matrix",
+        "leetcodeUrl": "",
+        "source": "https://docs.google.com/document/d/1C5Y08kF_4S0AwABwBQMM9EJmAUOnfbdceFVLEDmEb40/edit",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+        "difficulty": "Hard"
+      }
+    ]
+  }
+}

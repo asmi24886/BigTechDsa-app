@@ -1,0 +1,536 @@
+{
+  "Greedy": {
+    "Interval Merging & Scheduling": [
+      {
+        "name": "Merge Intervals",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-intervals/"
+      },
+      {
+        "name": "Insert Interval",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/insert-interval/"
+      },
+      {
+        "name": "Employee Free Time",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/employee-free-time/"
+      },
+      {
+        "name": "Interval List Intersections",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/interval-list-intersections/"
+      },
+      {
+        "name": "Divide Intervals Into Minimum Number of Groups",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/"
+      }
+    ],
+    "Minimum Jumps & Reachability": [
+      {
+        "name": "Jump Game II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game-ii/"
+      },
+      {
+        "name": "Jump Game",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/jump-game/"
+      }
+    ],
+    "Profitable Stock Trading": [
+      {
+        "name": "Best Time to Buy and Sell Stock",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+      },
+      {
+        "name": "Best Time to Buy and Sell Stock II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/"
+      }
+    ],
+    "Complete Gas Circuit": [
+      {
+        "name": "Gas Station",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/gas-station/"
+      },
+      {
+        "name": "Maximize the Topmost Element After K Moves",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximize-the-topmost-element-after-k-moves/"
+      }
+    ],
+    "Efficient Task Scheduling": [
+      {
+        "name": "Task Scheduler",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/task-scheduler/"
+      },
+      {
+        "name": "Reorganize String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reorganize-string/"
+      },
+      {
+        "name": "Distant Barcodes",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/distant-barcodes/"
+      }
+    ],
+    "Smart Sorting & Assignment": [
+      {
+        "name": "Assign Cookies",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/assign-cookies/"
+      },
+      {
+        "name": "Candy",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/candy/"
+      },
+      {
+        "name": "Queue Reconstruction by Height",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/queue-reconstruction-by-height/"
+      },
+      {
+        "name": "Two City Scheduling",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/two-city-scheduling/"
+      }
+    ]
+  },
+  "Backtracking": {
+    "Subsets by Including/Excluding Choices": [
+      {
+        "name": "Letter Combinations of a Phone Number",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+      },
+      {
+        "name": "Combinations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combinations/"
+      },
+      {
+        "name": "Subsets",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets/"
+      },
+      {
+        "name": "Subsets II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subsets-ii/"
+      }
+    ],
+    "All Possible Permutations": [
+      {
+        "name": "Next Permutation",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/next-permutation/"
+      },
+      {
+        "name": "Permutations",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutations/"
+      },
+      {
+        "name": "Permutation Sequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/permutation-sequence/"
+      }
+    ],
+    "Finding All Combinations That Add Up": [
+      {
+        "name": "Combination Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum/"
+      },
+      {
+        "name": "Combination Sum II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/combination-sum-ii/"
+      }
+    ],
+    "Generating Valid Parentheses": [
+      {
+        "name": "Generate Parentheses",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/generate-parentheses/"
+      },
+      {
+        "name": "Remove Invalid Parentheses",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-invalid-parentheses/"
+      }
+    ],
+    "Word Search & Pathfinding in Grids": [
+      {
+        "name": "Word Search",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search/"
+      },
+      {
+        "name": "Word Search II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/word-search-ii/"
+      },
+      {
+        "name": "Check if Word Can Be Placed In Crossword",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/check-if-word-can-be-placed-in-crossword/"
+      }
+    ],
+    "Solving Puzzles & Constraints": [
+      {
+        "name": "Sudoku Solver",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sudoku-solver/"
+      },
+      {
+        "name": "N-Queens",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/n-queens/"
+      }
+    ],
+    "Palindrome Partitioning": [
+      {
+        "name": "Palindrome Partitioning",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning/"
+      },
+      {
+        "name": "Palindrome Partitioning II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindrome-partitioning-ii/"
+      },
+      {
+        "name": "Pseudo-Palindromic Paths in a Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree/"
+      }
+    ]
+  },
+  "Tree Traversals": {
+    "Breadth-First Search (Level Order)": [
+      {
+        "name": "Binary Tree Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+      },
+      {
+        "name": "Binary Tree Zigzag Level Order Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+      },
+      {
+        "name": "Binary Tree Right Side View",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-right-side-view/"
+      },
+      {
+        "name": "Find Largest Value in Each Tree Row",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-largest-value-in-each-tree-row/"
+      },
+      {
+        "name": "Maximum Level Sum of a Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/"
+      }
+    ],
+    "Preorder Depth-First Search": [
+      {
+        "name": "Same Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/same-tree/"
+      },
+      {
+        "name": "Symmetric Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/symmetric-tree/"
+      },
+      {
+        "name": "Construct Binary Tree from Preorder and Inorder",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": ""
+      },
+      {
+        "name": "Flatten Binary Tree to Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/"
+      },
+      {
+        "name": "Invert Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/invert-binary-tree/"
+      },
+      {
+        "name": "Binary Tree Paths",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-paths/"
+      },
+      {
+        "name": "Smallest String Starting From Leaf",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/smallest-string-starting-from-leaf/"
+      }
+    ],
+    "Inorder Depth-First Search": [
+      {
+        "name": "Binary Tree Inorder Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/"
+      },
+      {
+        "name": "Validate Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/"
+      },
+      {
+        "name": "Binary Search Tree Iterator",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-search-tree-iterator/"
+      },
+      {
+        "name": "Kth Smallest Element in a BST",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+      },
+      {
+        "name": "Find Mode in Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-mode-in-binary-search-tree/"
+      },
+      {
+        "name": "Minimum Absolute Difference in BST",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-absolute-difference-in-bst/"
+      }
+    ],
+    "Postorder Depth-First Search": [
+      {
+        "name": "Maximum Depth of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+      },
+      {
+        "name": "Balanced Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/"
+      },
+      {
+        "name": "Binary Tree Maximum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+      },
+      {
+        "name": "Binary Tree Postorder Traversal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/"
+      },
+      {
+        "name": "House Robber III",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/house-robber-iii/"
+      },
+      {
+        "name": "Find Leaves of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-leaves-of-binary-tree/"
+      },
+      {
+        "name": "Diameter of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/"
+      },
+      {
+        "name": "All Nodes Distance K in Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/"
+      },
+      {
+        "name": "Delete Nodes And Return Forest",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/delete-nodes-and-return-forest/"
+      },
+      {
+        "name": "Height of Binary Tree After Subtree Removal",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": ""
+      }
+    ],
+    "Finding the Lowest Common Ancestor": [
+      {
+        "name": "Lowest Common Ancestor of a Binary Search Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+      },
+      {
+        "name": "Lowest Common Ancestor of a Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+      }
+    ],
+    "Tree Serialization & Structure Recognition": [
+      {
+        "name": "Serialize and Deserialize Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+      },
+      {
+        "name": "Subtree of Another Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/subtree-of-another-tree/"
+      },
+      {
+        "name": "Find Duplicate Subtrees",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_20-patterns-and-70-problems-that-will-help-activity-7373928961099120641-aTPp",
+        "leetcodeId": "",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-duplicate-subtrees/"
+      }
+    ]
+  }
+}

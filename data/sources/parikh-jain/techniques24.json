@@ -1,0 +1,388 @@
+{
+  "Arrays": {
+    "Difference arrays": [
+      {
+        "name": "Corporate Flight Bookings",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "1109",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/corporate-flight-bookings/"
+      },
+      {
+        "name": "Car Pooling",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "1094",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/car-pooling/"
+      }
+    ],
+    "In-place index marking": [
+      {
+        "name": "Find All Numbers Disappeared in an Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "448",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/"
+      },
+      {
+        "name": "Find All Duplicates in an Array",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "442",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/"
+      }
+    ],
+    "Prefix/suffix preprocessing": [
+      {
+        "name": "Product of Array Except Self",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "238",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/"
+      },
+      {
+        "name": "Trapping Rain Water",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "42",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/"
+      }
+    ]
+  },
+  "Strings": {
+    "Rolling hash": [
+      {
+        "name": "Repeated DNA Sequences",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "187",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/repeated-dna-sequences/"
+      },
+      {
+        "name": "Longest Duplicate Substring",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "1044",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-duplicate-substring/"
+      }
+    ],
+    "KMP prefix function": [
+      {
+        "name": "Find the Index of the First Occurrence in a String",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "28",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/"
+      },
+      {
+        "name": "Repeated Substring Pattern",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "459",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/repeated-substring-pattern/"
+      }
+    ],
+    "Expand around centre": [
+      {
+        "name": "Longest Palindromic Substring",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "5",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/"
+      },
+      {
+        "name": "Palindromic Substrings",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "647",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/palindromic-substrings/"
+      }
+    ]
+  },
+  "Linked lists": {
+    "Dummy nodes": [
+      {
+        "name": "Merge Two Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "21",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/"
+      },
+      {
+        "name": "Remove Linked List Elements",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "203",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/remove-linked-list-elements/"
+      }
+    ],
+    "Reverse a sublist": [
+      {
+        "name": "Reverse Linked List II",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "92",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-linked-list-ii/"
+      },
+      {
+        "name": "Reverse Nodes in k-Group",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "25",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/"
+      }
+    ],
+    "Split with fast/slow pointers": [
+      {
+        "name": "Middle of the Linked List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "876",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/"
+      },
+      {
+        "name": "Reorder List",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "143",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/reorder-list/"
+      }
+    ]
+  },
+  "Trees": {
+    "Postorder aggregation": [
+      {
+        "name": "Diameter of Binary Tree",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "543",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/"
+      },
+      {
+        "name": "Binary Tree Maximum Path Sum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "124",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+      }
+    ],
+    "Euler tour flattening": [
+      {
+        "name": "Height of Binary Tree After Subtree Removal Queries",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "2458",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/"
+      }
+    ],
+    "Binary lifting": [
+      {
+        "name": "Kth Ancestor of a Tree Node",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "1483",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/kth-ancestor-of-a-tree-node/"
+      }
+    ]
+  },
+  "Graphs": {
+    "Multi-source BFS": [
+      {
+        "name": "Rotting Oranges",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "994",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/rotting-oranges/"
+      },
+      {
+        "name": "01 Matrix",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "542",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/01-matrix/"
+      }
+    ],
+    "Reverse graph traversal": [
+      {
+        "name": "Find Eventual Safe States",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "802",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/"
+      },
+      {
+        "name": "Pacific Atlantic Water Flow",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "417",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/pacific-atlantic-water-flow/"
+      }
+    ],
+    "0-1 BFS": [
+      {
+        "name": "Minimum Cost to Make at Least One Valid Path in a Grid",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "1368",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/"
+      },
+      {
+        "name": "Minimum Obstacle Removal to Reach Corner",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "2290",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/"
+      }
+    ]
+  },
+  "Heaps": {
+    "Lazy deletion": [
+      {
+        "name": "Sliding Window Maximum",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "239",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/"
+      },
+      {
+        "name": "Sliding Window Median",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "480",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sliding-window-median/"
+      }
+    ],
+    "Two-heap balancing": [
+      {
+        "name": "Find Median from Data Stream",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "295",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/"
+      },
+      {
+        "name": "Sliding Window Median",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "480",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sliding-window-median/"
+      }
+    ],
+    "K-way merging": [
+      {
+        "name": "Merge k Sorted Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "23",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/"
+      },
+      {
+        "name": "Smallest Range Covering Elements from K Lists",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "632",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/"
+      }
+    ]
+  },
+  "Stacks": {
+    "Monotonic stacks": [
+      {
+        "name": "Next Greater Element I",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "496",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/"
+      },
+      {
+        "name": "Daily Temperatures",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "739",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/daily-temperatures/"
+      }
+    ],
+    "Contribution counting": [
+      {
+        "name": "Sum of Subarray Minimums",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "907",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-minimums/"
+      },
+      {
+        "name": "Sum of Subarray Ranges",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "2104",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/"
+      }
+    ],
+    "Sentinel boundaries": [
+      {
+        "name": "Largest Rectangle in Histogram",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "84",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+      },
+      {
+        "name": "Maximal Rectangle",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "85",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/"
+      }
+    ]
+  },
+  "Dynamic programming": {
+    "Bitmask states": [
+      {
+        "name": "Beautiful Arrangement",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "526",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/beautiful-arrangement/"
+      },
+      {
+        "name": "Smallest Sufficient Team",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "1125",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/smallest-sufficient-team/"
+      }
+    ],
+    "Rolling arrays": [
+      {
+        "name": "Unique Paths",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "62",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/unique-paths/"
+      },
+      {
+        "name": "Longest Common Subsequence",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "1143",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/"
+      }
+    ],
+    "Solution reconstruction": [
+      {
+        "name": "Largest Divisible Subset",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "368",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/largest-divisible-subset/"
+      },
+      {
+        "name": "Shortest Common Supersequence ",
+        "leetcodeUrl": "",
+        "source": "https://www.linkedin.com/posts/parikh-jain-79568798_24-dsa-techniques-beyond-the-basics-with-activity-7508764404696633344-u9Ay",
+        "leetcodeId": "1092",
+        "derivedLeetcodeUrl": "https://leetcode.com/problems/shortest-common-supersequence/"
+      }
+    ]
+  }
+}

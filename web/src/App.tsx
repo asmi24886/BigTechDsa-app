@@ -1,21 +1,21 @@
 import { useState, useEffect, useMemo } from 'react'
+import sources from './generated/sources.json'
 
 /* ── Types ── */
 interface Problem {
   name: string
   leetcodeUrl: string
   leetcodeId: string
+  otherUrl?: string
   sources: string[]
   difficulty: string
   alternatePatterns?: string[]
-  isBigTechDsa?: boolean
-  bigTechDsaTier?: 'Iron' | 'Gold' | 'Platinum'
+  mustSolve?: boolean
 }
 
 type MergedData = Record<string, Record<string, Problem[]>>
 
 type DifficultyFilter = 'All' | 'Easy' | 'Medium' | 'Hard' | 'Unknown'
-type CuratedFilter = 'All' | 'Curated' | 'Iron' | 'Gold' | 'Platinum'
 
 const DIFF_ORDER: Record<string, number> = {
   Easy: 0,
@@ -24,16 +24,9 @@ const DIFF_ORDER: Record<string, number> = {
   Unknown: 3,
 }
 
-const SOURCE_NAME: Record<string, string> = {
-  'https://neetcode.io': 'NeetCode',
-  'https://thita.io': 'Thita',
-  'https://algomaster.io': 'Algomaster',
-  'https://www.algoexpert.io/questions': 'AlgoExpert',
-  'https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z': 'Striver',
-  'https://www.educative.io/courses/grokking-coding-interview': 'Educative',
-  'https://www.educative.io/courses/grokking-dynamic-programming-interview': 'Educative DP',
-  'https://layrs.ai': 'Layrs',
-}
+const SOURCE_LISTS = new Map(
+  sources.flatMap(source => source.lists.map(list => [list.url, list] as const))
+)
 
 /* Source definitions for filtering */
 interface SourceDef {
@@ -43,15 +36,27 @@ interface SourceDef {
   color: string
 }
 
-const SOURCE_DEFS: SourceDef[] = [
-  { key: 'neetcode', label: 'NeetCode', matcher: s => s.includes('neetcode'), color: '#f59e0b' },
-  { key: 'thita', label: 'Thita', matcher: s => s.includes('thita'), color: '#10b981' },
-  { key: 'algomaster', label: 'AlgoMaster', matcher: s => s.includes('algomaster'), color: '#3b82f6' },
-  { key: 'algoexpert', label: 'AlgoExpert', matcher: s => s.includes('algoexpert'), color: '#ef4444' },
-  { key: 'educative', label: 'Educative', matcher: s => s.includes('educative') || s.includes('grokking'), color: '#ec4899' },
-  { key: 'striver', label: 'TUF (Striver)', matcher: s => s.includes('takeuforward'), color: '#8b5cf6' },
-  { key: 'layrs', label: 'Layrs', matcher: s => s.includes('layrs.ai'), color: '#eab308' },
-]
+const SOURCE_DEFS: SourceDef[] = sources.map(({ key, label, color, lists }) => ({
+  key,
+  label,
+  color,
+  matcher: s => lists.some(list => list.url === s),
+}))
+
+/* ── Helper: does problem match a source key? ── */
+const problemMatchesSource = (p: Problem, srcKey: string): boolean => {
+  const def = SOURCE_DEFS.find(s => s.key === srcKey)
+  if (!def) return false
+  return p.sources.some(def.matcher)
+}
+
+/* ── Helper: does problem name or any of its patterns match the search? ── */
+const problemMatchesSearch = (p: Problem, sub: string, q: string): boolean =>
+  !q || [p.name, sub, ...(p.alternatePatterns ?? [])].some(text => text.toLowerCase().includes(q))
+
+/* ── Helper: is this the problem's main or alternate sub-pattern? ── */
+const problemMatchesSub = (p: Problem, sub: string, subFilter: string): boolean =>
+  subFilter === 'All' || sub === subFilter || (p.alternatePatterns ?? []).includes(subFilter)
 
 function App() {
   const [data, setData] = useState<MergedData | null>(null)
@@ -59,24 +64,18 @@ function App() {
   const [openSubs, setOpenSubs] = useState<Set<string>>(new Set())
   const [diffFilter, setDiffFilter] = useState<DifficultyFilter>('All')
   const [catFilter, setCatFilter] = useState<string>('All')
+  const [subFilter, setSubFilter] = useState<string>('All')
   const [search, setSearch] = useState('')
   const [sourceFilter, setSourceFilter] = useState<Set<string>>(new Set())
-  const [curatedFilter, setCuratedFilter] = useState<CuratedFilter>('All')
+  const [mustSolveOnly, setMustSolveOnly] = useState(false)
 
   useEffect(() => {
-    // Adding a timestamp parameter to bust aggressive browser HTTP caching 
-    // so the new 3-tier structure loads immediately
-    fetch(`/merged_dsa.json?v=${new Date().getTime()}`)
+    // Adding a timestamp parameter to bust aggressive browser HTTP caching
+    // so that updated problem data loads immediately
+    fetch(`/problems.json?v=${new Date().getTime()}`)
       .then(r => r.json())
       .then(d => setData(d))
   }, [])
-
-  /* ── Helper: does problem match a source key? ── */
-  const problemMatchesSource = (p: Problem, srcKey: string): boolean => {
-    const def = SOURCE_DEFS.find(s => s.key === srcKey)
-    if (!def) return false
-    return p.sources.some(def.matcher)
-  }
 
   /* ── Global stats (unfiltered, for reference) ── */
   const globalStats = useMemo(() => {
@@ -102,15 +101,7 @@ function App() {
     return { total, srcCounts, multiSourceCount }
   }, [data])
 
-  /* ── Helper: does problem match the curated filter? ── */
-  const problemMatchesCurated = (p: Problem): boolean => {
-    if (curatedFilter === 'All') return true
-    if (!p.isBigTechDsa) return false
-    if (curatedFilter === 'Curated') return true
-    return p.bigTechDsaTier === curatedFilter
-  }
-
-  /* ── Base-filtered data: category + difficulty + search + curated, but NO source filter ── */
+  /* ── Base-filtered data: category + difficulty + search + Must Solve, but NO source filter ── */
   /* This is used to calculate how many problems each source would contribute */
   const baseFilteredProblems = useMemo(() => {
     if (!data) return [] as Problem[]
@@ -121,15 +112,16 @@ function App() {
       if (catFilter !== 'All' && cat !== catFilter) continue
       for (const sub in data[cat]) {
         for (const p of data[cat][sub]) {
+          if (!problemMatchesSub(p, sub, subFilter)) continue
           if (diffFilter !== 'All' && p.difficulty !== diffFilter) continue
-          if (q && !p.name.toLowerCase().includes(q)) continue
-          if (!problemMatchesCurated(p)) continue
+          if (!problemMatchesSearch(p, sub, q)) continue
+          if (mustSolveOnly && !p.mustSolve) continue
           result.push(p)
         }
       }
     }
     return result
-  }, [data, diffFilter, catFilter, search, curatedFilter])
+  }, [data, diffFilter, catFilter, subFilter, search, mustSolveOnly])
 
   /* ── Stats from base-filtered (for source chip counts) ── */
   const baseStats = useMemo(() => {
@@ -177,7 +169,7 @@ function App() {
 
       const filteredCat: Record<string, Problem[]> = {}
       for (const sub in data[cat]) {
-        let problems = data[cat][sub]
+        let problems = data[cat][sub].filter(p => problemMatchesSub(p, sub, subFilter))
 
         // Difficulty filter
         if (diffFilter !== 'All') {
@@ -194,12 +186,14 @@ function App() {
           })
         }
 
-        // Curated filter
-        problems = problems.filter(p => problemMatchesCurated(p))
+        // Must Solve filter
+        if (mustSolveOnly) {
+          problems = problems.filter(p => p.mustSolve)
+        }
 
         // Search filter
         if (q) {
-          problems = problems.filter(p => p.name.toLowerCase().includes(q))
+          problems = problems.filter(p => problemMatchesSearch(p, sub, q))
         }
 
         // Sort by difficulty
@@ -216,7 +210,7 @@ function App() {
       }
     }
     return result
-  }, [data, diffFilter, catFilter, search, sourceFilter, curatedFilter])
+  }, [data, diffFilter, catFilter, subFilter, search, sourceFilter, mustSolveOnly])
 
   /* ── Filtered count ── */
   const filteredCount = useMemo(() => {
@@ -253,37 +247,26 @@ function App() {
     return { total, easy, medium, hard, unknown, srcCounts }
   }, [filteredData])
 
-  /* ── Tier counts (computed from all data, respecting category + difficulty + search + source filters) ── */
-  const tierCounts = useMemo(() => {
-    if (!data) return { all: 0, curated: 0, iron: 0, gold: 0, platinum: 0 }
+  /* ── Must Solve count (respecting category + difficulty + search + source filters) ── */
+  const mustSolveCount = useMemo(() => {
+    if (!data) return 0
     const q = search.toLowerCase().trim()
-    let all = 0, curated = 0, iron = 0, gold = 0, platinum = 0
+    let count = 0
 
     for (const cat in data) {
       if (catFilter !== 'All' && cat !== catFilter) continue
       for (const sub in data[cat]) {
         for (const p of data[cat][sub]) {
+          if (!p.mustSolve) continue
+          if (!problemMatchesSub(p, sub, subFilter)) continue
           if (diffFilter !== 'All' && p.difficulty !== diffFilter) continue
-          if (q && !p.name.toLowerCase().includes(q)) continue
-          if (sourceFilter.size > 0) {
-            let matchesAll = true
-            for (const srcKey of sourceFilter) {
-              if (!problemMatchesSource(p, srcKey)) { matchesAll = false; break }
-            }
-            if (!matchesAll) continue
-          }
-          all++
-          if (p.isBigTechDsa) {
-            curated++
-            if (p.bigTechDsaTier === 'Iron') iron++
-            else if (p.bigTechDsaTier === 'Gold') gold++
-            else if (p.bigTechDsaTier === 'Platinum') platinum++
-          }
+          if (!problemMatchesSearch(p, sub, q)) continue
+          if (Array.from(sourceFilter).every(srcKey => problemMatchesSource(p, srcKey))) count++
         }
       }
     }
-    return { all, curated, iron, gold, platinum }
-  }, [data, diffFilter, catFilter, search, sourceFilter])
+    return count
+  }, [data, diffFilter, catFilter, subFilter, search, sourceFilter])
 
   /* ── Category counts for the dropdown (respecting current filters except category) ── */
   const categoryCounts = useMemo(() => {
@@ -296,7 +279,7 @@ function App() {
       for (const sub in data[cat]) {
         for (const p of data[cat][sub]) {
           if (diffFilter !== 'All' && p.difficulty !== diffFilter) continue
-          if (q && !p.name.toLowerCase().includes(q)) continue
+          if (!problemMatchesSearch(p, sub, q)) continue
           if (sourceFilter.size > 0) {
             let matchesAll = true
             for (const srcKey of sourceFilter) {
@@ -304,14 +287,35 @@ function App() {
             }
             if (!matchesAll) continue
           }
-          if (!problemMatchesCurated(p)) continue
+          if (mustSolveOnly && !p.mustSolve) continue
           catTotal++
         }
       }
       counts[cat] = catTotal
     }
     return counts
-  }, [data, diffFilter, search, sourceFilter, curatedFilter])
+  }, [data, diffFilter, search, sourceFilter, mustSolveOnly])
+
+  /* ── Sub-pattern counts for the dropdown (respecting current filters except sub-pattern) ── */
+  const subCounts = useMemo(() => {
+    if (!data || catFilter === 'All') return {} as Record<string, number>
+    const q = search.toLowerCase().trim()
+    const matching = Object.entries(data[catFilter]).flatMap(([sub, problems]) =>
+      problems
+        .filter(p =>
+          (diffFilter === 'All' || p.difficulty === diffFilter) &&
+          problemMatchesSearch(p, sub, q) &&
+          Array.from(sourceFilter).every(srcKey => problemMatchesSource(p, srcKey)) &&
+          (!mustSolveOnly || p.mustSolve)
+        )
+        .map(p => ({ p, sub }))
+    )
+    const counts: Record<string, number> = {}
+    for (const name in data[catFilter]) {
+      counts[name] = matching.filter(({ p, sub }) => problemMatchesSub(p, sub, name)).length
+    }
+    return counts
+  }, [data, diffFilter, catFilter, search, sourceFilter, mustSolveOnly])
 
   /* ── Categories List ── */
   const categoriesList = useMemo(() => {
@@ -357,7 +361,7 @@ function App() {
     setOpenSubs(new Set())
   }
 
-  const hasActiveFilters = diffFilter !== 'All' || search || sourceFilter.size > 0 || catFilter !== 'All' || curatedFilter !== 'All'
+  const hasActiveFilters = diffFilter !== 'All' || search || sourceFilter.size > 0 || catFilter !== 'All' || mustSolveOnly
 
   if (!data || !globalStats || !filteredData || !filteredStats || !baseStats) {
     return (
@@ -373,7 +377,7 @@ function App() {
       <header className="header">
         <h1>Big Tech DSA</h1>
         <p>
-          {hasActiveFilters ? `${filteredCount} of ${globalStats.total}` : globalStats.total} problems from 6 curated sources <br />
+          {hasActiveFilters ? `${filteredCount} of ${globalStats.total}` : globalStats.total} problems from {sources.length} curated sources <br />
           <span style={{ fontSize: '0.85rem', color: '#60a5fa', fontWeight: '500' }}>
             ({globalStats.multiSourceCount} problems appear in 2 or more sources)
           </span>
@@ -423,16 +427,42 @@ function App() {
 
       {/* Filters */}
       <div className="filter-bar">
+        <button
+          className={`filter-btn must-solve ${mustSolveOnly ? 'active' : ''}`}
+          onClick={() => setMustSolveOnly(prev => !prev)}
+          aria-pressed={mustSolveOnly}
+          title="Start here: the most important problems to practise first"
+        >
+          ★ Must Solve ({mustSolveCount})
+        </button>
+
         <select
           className="cat-select"
           value={catFilter}
-          onChange={e => setCatFilter(e.target.value)}
+          onChange={e => {
+            setCatFilter(e.target.value)
+            setSubFilter('All')
+          }}
         >
           <option value="All">All Categories ({Object.values(categoryCounts).reduce((a, b) => a + b, 0)})</option>
           {categoriesList.map(c => (
             <option key={c} value={c}>{c} ({categoryCounts[c] ?? 0})</option>
           ))}
         </select>
+
+        {catFilter !== 'All' && (
+          <select
+            className="cat-select"
+            aria-label="Sub-pattern"
+            value={subFilter}
+            onChange={e => setSubFilter(e.target.value)}
+          >
+            <option value="All">All Sub-patterns</option>
+            {Object.keys(data[catFilter]).map(s => (
+              <option key={s} value={s}>{s} ({subCounts[s] ?? 0})</option>
+            ))}
+          </select>
+        )}
 
         <div className="diff-buttons">
           {(['All', 'Easy', 'Medium', 'Hard', 'Unknown'] as DifficultyFilter[]).map(d => {
@@ -450,31 +480,6 @@ function App() {
             )
           })}
         </div>
-
-        {/* BigTechDsa Tier Filters */}
-        <div className="tier-buttons">
-          <button
-            className={`filter-btn iron ${curatedFilter === 'Iron' ? 'active' : ''}`}
-            onClick={() => setCuratedFilter(prev => prev === 'Iron' ? 'All' : 'Iron')}
-            title="Iron 300 — Must-do core problems"
-          >
-            🥉 Iron ({tierCounts.iron})
-          </button>
-          <button
-            className={`filter-btn gold ${curatedFilter === 'Gold' ? 'active' : ''}`}
-            onClick={() => setCuratedFilter(prev => prev === 'Gold' ? 'All' : 'Gold')}
-            title="Gold 250 — Level-up problems"
-          >
-            🥇 Gold ({tierCounts.gold})
-          </button>
-          <button
-            className={`filter-btn platinum ${curatedFilter === 'Platinum' ? 'active' : ''}`}
-            onClick={() => setCuratedFilter(prev => prev === 'Platinum' ? 'All' : 'Platinum')}
-            title="Platinum 100 — Senior/Staff bar-raiser problems"
-          >
-            💎 Platinum ({tierCounts.platinum})
-          </button>
-        </div>
       </div>
 
       {/* Search */}
@@ -482,7 +487,7 @@ function App() {
         <input
           className="search-input"
           type="text"
-          placeholder="Search problems…"
+          placeholder="Search problems or patterns…"
           value={search}
           onChange={e => setSearch(e.target.value)}
         />
@@ -550,22 +555,33 @@ function App() {
                                     {p.difficulty === 'Unknown' ? '?' : p.difficulty[0]}
                                   </span>
                                   <div className="problem-info">
-                                    {p.leetcodeUrl ? (
+                                    {p.leetcodeUrl || p.otherUrl ? (
                                       <a
                                         className="problem-name"
-                                        href={p.leetcodeUrl}
+                                        href={p.leetcodeUrl || p.otherUrl}
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         title={p.name}
                                       >
-                                        {p.isBigTechDsa && <span className={`pick-star ${p.bigTechDsaTier?.toLowerCase() || ''}-star`} title={`BigTechDsa ${p.bigTechDsaTier || ''}`}>★ </span>}
+                                        {p.mustSolve && <span className="pick-star" title="Must Solve">★ </span>}
                                         {p.name}
                                       </a>
                                     ) : (
                                       <span className="problem-name no-link" title={p.name}>
-                                        {p.isBigTechDsa && <span className={`pick-star ${p.bigTechDsaTier?.toLowerCase() || ''}-star`} title={`BigTechDsa ${p.bigTechDsaTier || ''}`}>★ </span>}
+                                        {p.mustSolve && <span className="pick-star" title="Must Solve">★ </span>}
                                         {p.name}
                                       </span>
+                                    )}
+                                    {p.leetcodeUrl && p.otherUrl && (
+                                      <a
+                                        className="free-link"
+                                        href={p.otherUrl}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        title="LeetCode needs Premium for this problem"
+                                      >
+                                        Free version
+                                      </a>
                                     )}
                                     {p.alternatePatterns && p.alternatePatterns.length > 0 && (
                                       <div className="pattern-tags">
@@ -579,14 +595,7 @@ function App() {
                                 </div>
                                 <div className="source-badges">
                                   {p.sources.map((s, j) => {
-                                    const shortName = s.includes('layrs') ? 'L' :
-                                      s.includes('neetcode') ? 'NC' :
-                                      s.includes('thita') ? 'TH' :
-                                        s.includes('algomaster') ? 'AM' :
-                                          s.includes('algoexpert') ? 'AE' :
-                                            s.includes('takeuforward') ? 'TU' :
-                                              s.includes('grokking-dynamic-programming') ? 'EDP' :
-                                                s.includes('educative') ? 'ED' : 'SRC';
+                                    const shortName = SOURCE_LISTS.get(s)?.badge ?? 'SRC'
                                     return (
                                       <a
                                         key={j}
@@ -594,7 +603,7 @@ function App() {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className={`source-badge ${shortName.toLowerCase()}`}
-                                        title={SOURCE_NAME[s] || s}
+                                        title={SOURCE_LISTS.get(s)?.name ?? s}
                                       >
                                         {shortName}
                                       </a>
@@ -621,7 +630,7 @@ function App() {
           <strong>Disclaimer:</strong> This project is a personal study tool and an aggregation
           of Data Structures and Algorithms problems that are freely available online. It does not contain
           paywalled or premium content, nor is it an act of piracy or theft. All rights and original
-          materials belong to their respective platforms (LeetCode, NeetCode, Striver/TUF, AlgoMaster, AlgoExpert, Thita, Educative).
+          materials belong to their respective platforms (LeetCode, NeetCode, Striver/TUF, AlgoMaster, AlgoExpert, Thita, Educative, Layrs, Parikh Jain).
         </p>
       </footer>
     </>
